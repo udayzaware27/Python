@@ -1,0 +1,1001 @@
+EmployeeID,FirstName,LastName,Gender,Age,City,Department,JobTitle,Education,EmploymentType,JoiningDate,ExperienceYears,MonthlySalaryINR,PerformanceRating,OvertimeHours,TrainingHours,LeaveDays,RemoteWork,EmployeeStatus,SatisfactionScore,Email
+EMP0522,Diya,Kulkarni,Female,45.0,Chennai,HR,Recruiter,Bachelor's,Full-time,2015-09-25,14.0,81159.0,2.9,23.0,18.0,17.0,Yes,Active,3.7,employee522@example.in
+EMP0738,Sai,Deshmukh,Female,34.0,Kolkata,Marketing,Marketing Executive,Master's,Full-time,2021-07-25,3.0,58839.0,,7.0,13.0,14.0,Yes,Active,5.0,employee738@example.in
+EMP0741,Myra,Deshmukh,Female,27.0,Bengaluru,Engineering,QA Engineer,Diploma,Full-time,2015-10-27,9.0,,2.5,16.0,11.0,13.0,Hybrid,Active,4.9,employee741@example.in
+EMP0661,Vivaan,Patel,Female,26.0,Pune,Marketing,Marketing Executive,Diploma,Full-time,2022-01-13,2.0,57744.0,3.0,13.0,20.0,17.0,Yes,Active,4.3,employee661@example.in
+EMP0412,Pooja,Rao,Male,33.0,Jaipur,IT,IT Manager,Master's,Full-time,2023-02-05,2.0,41841.0,3.9,29.0,1.0,7.0,Hybrid,Active,3.2,employee412@example.in
+EMP0679,Meera,Kulkarni,Non-binary,38.0,Mumbai,HR,HR Manager,Master's,Full-time,2014-01-09,11.0,72902.0,3.5,15.0,0.0,7.0,Hybrid,Active,4.5,employee679@example.in
+EMP0627,Aadhya,Shah,Female,35.0,Pune,Data,Data Scientist,Bachelor's,Full-time,2015-09-05,12.0,122406.0,2.4,12.0,7.0,17.0,No,Active,1.6,employee627@example.in
+EMP0514,Vikram,Nair,Female,32.0,Indore,Finance,Finance Manager,Master's,Full-time,2022-08-16,7.0,-inf,3.0,2.0,16.0,19.0,Hybrid,Active,2.8,employee514@example.in
+EMP0860,Kavya,Joshi,Male,36.0,Bengaluru,Sales,Sales Manager,Diploma,Full-time,2017-09-06,12.0,103067.0,4.2,13.0,12.0,10.0,No,Active,4.1,employee860@example.in
+EMP0137,Priya,Sharma,Male,33.0,Pune,Engineering,Engineering Manager,Master's,Full-time,2012-04-01,15.0,2500000.0,3.1,4.0,0.0,9.0,No,Active,5.0,employee137@example.in
+EMP0812,Aadhya,Deshmukh,Male,35.0,Kolkata,Marketing,Digital Marketing Specialist,Master's,Full-time,2022-07-20,4.0,62401.0,3.1,3.0,26.0,5.0,Yes,Resigned,4.6,employee812@example.in
+EMP0077,Vivaan,Patel,Male,43.0,Pune,HR,HR Manager,Master's,Full-time,2012-03-13,15.0,93540.0,3.4,14.0,4.0,11.0,No,Active,0.0,employee77@example.in
+EMP0637,Ishita,Patel,Male,,Jaipur,Engineering,QA Engineer,Bachelor's,Full-time,2022-06-26,5.0,,3.0,22.0,11.0,15.0,Yes,Active,4.4,employee637@example.in
+EMP0974,Kavya,Singh,Female,42.0,Ahmedabad,Marketing,Unknown,Bachelor's,Full-time,2018-04-06,9.0,,3.6,12.0,0.0,14.0,No,On Leave,4.4,employee974@example.in
+EMP0939,Aarav,Patel,Male,26.0,Indore,Operations,Operations Analyst,Master's,Full-time,2024-09-26,1.0,32299.0,3.5,0.0,8.0,16.0,Hybrid,Active,3.3,employee939@example.in
+EMP0900,Saanvi,Verma,Male,38.0,Hyderabad,Sales,Account Manager,Master's,Full-time,2019-09-06,9.0,74828.0,2.3,7.0,9.0,1.0,No,Active,4.3,employee900@example.in
+EMP0281,Aadhya,Mehta,Male,28.0,Kochi,Finance,Finance Manager,Bachelor's,Full-time,2017-01-19,8.0,,4.5,18.0,14.0,13.0,Yes,Active,2.7,employee281@example.in
+EMP0884,Diya,Mehta,Female,26.0,Nagpur,Sales,Sales Manager,Diploma,Full-time,Unknown,7.0,73433.0,,17.0,12.0,14.0,Hybrid,Active,3.0,employee884@example.in
+EMP0762,Aisha,Rao,Male,29.0,Hyderabad,Operations,Operations Manager,Bachelor's,Full-time,2022-06-10,7.0,69693.0,3.5,31.0,14.0,3.0,Hybrid,Active,3.4,employee762@example.in
+EMP0320,Krishna,Reddy,Male,29.0,Hyderabad,Data,BI Analyst,Bachelor's,Full-time,2021-07-07,8.0,114752.0,3.0,12.0,26.0,11.0,Hybrid,Active,3.2,employee320@example.in
+EMP0550,Kavya,Reddy,Male,30.0,Hyderabad,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2014-09-15,11.0,67807.0,4.8,0.0,22.0,12.0,Hybrid,Active,3.4,employee550@example.in
+EMP0175,Meera,Patel,Male,21.0,Mumbai,Engineering,Engineering Manager,Bachelor's,Full-time,2023-04-03,4.0,53732.0,3.4,9.0,16.0,13.0,Hybrid,Active,4.2,employee175@example.in
+EMP0372,Amit,Sharma,Male,29.0,Ahmedabad,Engineering,Senior Software Engineer,Bachelor's,Full-time,2020-02-01,4.0,76554.0,3.1,21.0,33.0,18.0,Yes,Active,5.0,employee372@example.in
+EMP0528,Neha,Verma,Male,41.0,Chennai,Product,Product Manager,Master's,Full-time,2018-08-06,7.0,72682.0,3.7,8.0,6.0,22.0,Yes,Active,4.3,employee528@example.in
+EMP0211,Rahul,Shah,Male,32.0,Kolkata,Sales,Sales Executive,Bachelor's,Full-time,2023-10-27,3.0,51076.0,2.9,16.0,10.0,6.0,Hybrid,Active,4.3,employee211@example.in
+EMP0236,Rahul,Kulkarni,Male,25.0,Kochi,Operations,Operations Analyst,Bachelor's,Contract,2025-02-11,0.0,31888.0,2.8,4.0,7.0,8.0,No,Active,3.7,employee236@example.in
+EMP0102,Nikhil,Reddy,Male,32.0,Unknown,Data,Data Engineer,Bachelor's,Full-time,2012-01-18,14.0,,4.1,10.0,12.0,0.0,No,Active,2.6,employee102@example.in
+EMP0987,Meera,Mehta,Female,30.0,Nagpur,Marketing,Marketing Executive,Master's,Full-time,2020-07-07,7.0,69724.0,2.4,4.0,30.0,10.0,No,Active,4.1,employee987@example.in
+EMP0903,Ananya,Verma,Female,36.0,Indore,Operations,Operations Executive,PhD,Full-time,2016-12-22,10.0,85994.0,3.1,17.0,0.0,17.0,Yes,Active,4.8,employee903@example.in
+EMP0948,Sai,Kulkarni,Non-binary,35.0,Indore,Data,Data Engineer,Diploma,Full-time,2021-03-08,8.0,0.0,3.4,13.0,7.0,7.0,Yes,Resigned,3.9,employee948@example.in
+EMP0347,Rohan,Rao,Female,31.0,Delhi,Engineering,Senior Software Engineer,Master's,Full-time,2021-01-21,4.0,76078.0,3.0,3.0,20.0,13.0,Yes,Active,1.7,employee347@example.in
+EMP0140,Aarav,Rao,Female,37.0,Hyderabad,Operations,Operations Manager,Bachelor's,Full-time,2017-08-17,10.0,,,11.0,19.0,6.0,Yes,Active,3.8,employee140@example.in
+EMP0622,Saanvi,Singh,Male,30.0,Nagpur,Engineering,Senior Software Engineer,Unknown,Part-time,2017-09-24,11.0,91970.0,2.2,1.0,10.0,15.0,Hybrid,Active,0.0,employee622@example.in
+EMP0500,Arjun,Rao,Male,40.0,Jaipur,Unknown,Support Specialist,Diploma,Part-time,2017-05-13,9.0,56318.0,4.3,9.0,10.0,10.0,No,Active,3.2,employee500@example.in
+EMP0371,Ishaan,Kumar,Male,33.0,Nagpur,Data,Data Scientist,Master's,Full-time,2024-03-24,1.0,56041.0,,11.0,26.0,8.0,Yes,Active,4.3,employee371@example.in
+EMP0199,Ishita,Sharma,Male,32.0,Nagpur,Data,Data Scientist,Bachelor's,Full-time,2015-02-11,11.0,110922.0,3.5,16.0,8.0,12.0,Hybrid,Active,2.8,employee199@example.in
+EMP0688,Nikhil,Patel,Male,39.0,Indore,Engineering,QA Engineer,Master's,Full-time,2023-03-07,4.0,93435.0,3.9,6.0,25.0,19.0,Hybrid,Active,3.9,employee688@example.in
+EMP0585,Riya,Joshi,Female,24.0,Jaipur,Marketing,Digital Marketing Specialist,Master's,Full-time,2020-06-01,6.0,46086.0,3.2,3.0,13.0,5.0,Yes,Active,3.4,employee585@example.in
+EMP0378,Reyansh,Sharma,Male,,Mumbai,Data,Data Engineer,Bachelor's,Full-time,2013-05-10,12.0,108803.0,3.6,0.0,25.0,12.0,No,Active,3.9,employee902@example.in
+EMP0060,Myra,Reddy,Female,27.0,Indore,Operations,Operations Executive,Master's,Full-time,2025-11-16,1.0,49969.0,,12.0,19.0,16.0,Hybrid,Active,3.1,employee60@example.in
+EMP0329,Sai,Gupta,Female,32.0,Jaipur,Engineering,QA Engineer,Bachelor's,Full-time,Unknown,7.0,109885.0,4.0,10.0,3.0,14.0,Yes,Active,3.5,employee329@example.in
+EMP0097,Reyansh,Shah,Unknown,25.0,Pune,Product,Product Manager,Bachelor's,Full-time,Unknown,12.0,-5000.0,3.5,21.0,0.0,19.0,Yes,On Leave,2.4,employee97@example.in
+EMP0313,Meera,Verma,Male,37.0,Hyderabad,IT,IT Manager,Bachelor's,Part-time,2012-03-06,15.0,88828.0,2.5,15.0,5.0,4.0,Hybrid,Active,4.3,employee313@example.in
+EMP0975,Vihaan,Patel,Female,34.0,Delhi,Customer Support,Support Specialist,Master's,Full-time,2023-04-27,6.0,53366.0,2.5,5.0,29.0,10.0,Hybrid,Active,2.9,employee975@example.in
+EMP0300,Riya,Kulkarni,Female,23.0,Bengaluru,Product,Associate Product Manager,Diploma,Full-time,2015-07-16,9.0,119392.0,3.9,5.0,1.0,6.0,Yes,Active,3.8,employee300@example.in
+EMP0278,Ira,Nair,Unknown,34.0,Delhi,Sales,Account Manager,Bachelor's,Full-time,2012-07-09,12.0,78261.0,5.0,19.0,31.0,15.0,Hybrid,Active,1.2,employee278@example.in
+EMP0925,Riya,Rao,Male,31.0,Jaipur,Finance,Finance Manager,Diploma,Full-time,2025-11-08,3.0,46765.0,3.9,20.0,27.0,14.0,Yes,Resigned,5.0,employee925@example.in
+EMP0602,Sai,Joshi,Female,33.0,Indore,Marketing,Digital Marketing Specialist,Master's,Full-time,Unknown,14.0,115798.0,3.6,0.0,19.0,5.0,No,Active,5.0,employee602@example.in
+EMP0440,Vikram,Patel,Female,26.0,Mumbai,Data,Data Scientist,Bachelor's,Contract,2023-12-01,2.0,54479.0,3.5,8.0,28.0,11.0,Hybrid,Active,2.2,employee440@example.in
+EMP0838,Kavya,Mehta,Male,30.0,Pune,Engineering,Senior Software Engineer,Unknown,Full-time,2020-08-25,8.0,71967.0,,0.0,21.0,12.0,Yes,Active,3.5,employee838@example.in
+EMP0571,Vivaan,Sharma,Female,40.0,Kolkata,Engineering,Software Engineer,Master's,Full-time,2017-03-02,8.0,87736.0,3.8,12.0,28.0,11.0,Hybrid,Active,2.9,employee571@example.in
+EMP0880,Amit,Patel,Unknown,34.0,Jaipur,Finance,Accountant,Bachelor's,Full-time,2017-12-23,0.0,68059.0,2.7,24.0,0.0,13.0,Yes,Active,0.0,employee880@example.in
+EMP0262,Saanvi,Patel,Female,29.0,Kochi,Data,Data Analyst,Bachelor's,Full-time,2017-10-13,12.0,88151.0,3.4,8.0,11.0,19.0,Hybrid,Active,3.0,employee262@example.in
+EMP0579,Sneha,Verma,Female,23.0,Ahmedabad,Operations,Operations Analyst,Diploma,Full-time,2021-08-07,6.0,67223.0,3.3,15.0,18.0,18.0,Hybrid,Active,4.2,employee579@example.in
+EMP0024,Sneha,Reddy,Male,35.0,Indore,Sales,Sales Executive,Bachelor's,Part-time,2016-01-03,11.0,67446.0,3.5,18.0,20.0,14.0,Yes,Active,3.7,employee24@example.in
+EMP0031,Ananya,Iyer,Female,,Kochi,HR,HR Manager,Master's,Full-time,2013-10-11,0.0,2500000.0,3.5,11.0,25.0,13.0,Yes,Active,4.3,employee31@example.in
+EMP0618,Vikram,Sharma,Female,33.0,Chennai,Engineering,QA Engineer,Master's,Contract,Unknown,11.0,3200000.0,4.9,17.0,20.0,7.0,No,Active,0.0,employee618@example.in
+EMP0011,Nikhil,Verma,Non-binary,37.0,Delhi,Marketing,Marketing Manager,Master's,Full-time,2015-11-25,14.0,84996.0,3.3,14.0,31.0,13.0,Hybrid,Active,3.9,employee11@example.in
+EMP0222,Arjun,Joshi,Female,40.0,Delhi,Operations,Operations Manager,Bachelor's,Full-time,2019-02-19,10.0,75960.0,5.0,9.0,18.0,9.0,Yes,Active,2.9,employee222@example.in
+EMP0821,Meera,Deshmukh,Female,29.0,Pune,Engineering,Senior Software Engineer,Master's,Full-time,2018-10-25,7.0,95794.0,3.2,23.0,25.0,14.0,Hybrid,On Leave,4.4,employee821@example.in
+EMP0297,Karan,Mehta,Female,37.0,Hyderabad,Finance,Finance Manager,Bachelor's,Part-time,2021-03-13,6.0,61477.0,3.7,15.0,20.0,9.0,Yes,Active,3.4,employee297@example.in
+EMP0055,Vihaan,Reddy,Male,,Hyderabad,Engineering,Engineering Manager,Unknown,Full-time,2025-01-13,1.0,50238.0,3.0,19.0,29.0,19.0,No,Active,1.8,employee55@example.in
+EMP0543,Amit,Verma,Male,34.0,Kolkata,Operations,Operations Executive,Bachelor's,Full-time,2013-12-02,11.0,76491.0,2.8,1.0,0.0,11.0,Hybrid,Active,1.7,employee543@example.in
+EMP0210,Krishna,Reddy,Female,29.0,Jaipur,Engineering,Engineering Manager,Bachelor's,Contract,Unknown,11.0,125925.0,3.3,22.0,21.0,14.0,Hybrid,Active,3.2,employee210@example.in
+EMP0605,Ishita,Nair,Male,,Kolkata,Data,Data Analyst,Bachelor's,Full-time,2020-09-18,9.0,99641.0,4.1,22.0,0.0,11.0,Hybrid,Resigned,2.9,employee605@example.in
+EMP0693,Ananya,Mehta,Female,34.0,Indore,Engineering,Engineering Manager,Bachelor's,Full-time,2014-04-08,12.0,105688.0,3.2,2.0,0.0,8.0,No,Active,3.7,employee693@example.in
+EMP0663,Sai,Verma,Unknown,33.0,Chennai,Data,Data Engineer,Bachelor's,Full-time,2021-09-05,0.0,75306.0,3.7,5.0,1.0,4.0,No,On Leave,3.2,employee663@example.in
+EMP0867,Aarav,Patel,Male,29.0,Mumbai,Engineering,Engineering Manager,Master's,Full-time,2022-04-23,3.0,68947.0,4.5,22.0,41.0,18.0,Yes,Active,4.1,employee867@example.in
+EMP0071,Amit,Kumar,Female,24.0,Chennai,Data,Data Engineer,Bachelor's,Full-time,2017-06-16,8.0,79606.0,2.8,17.0,17.0,5.0,Hybrid,Active,4.1,employee71@example.in
+EMP0544,Meera,Mehta,Male,33.0,Pune,Sales,Sales Manager,Bachelor's,Full-time,2019-01-16,5.0,54353.0,,17.0,7.0,11.0,Hybrid,Active,2.6,employee544@example.in
+EMP0108,Riya,Kumar,Male,,Bengaluru,HR,HR Executive,Bachelor's,Full-time,2016-06-23,10.0,73772.0,,0.0,0.0,11.0,No,Active,4.1,employee108@example.in
+EMP0494,Kavya,Nair,Female,30.0,Indore,Engineering,Engineering Manager,Master's,Full-time,2023-05-06,5.0,77154.0,2.9,15.0,16.0,19.0,No,Active,4.0,employee494@example.in
+EMP0591,Aarav,Joshi,Male,33.0,Kolkata,Marketing,Marketing Executive,Master's,Full-time,2024-02-10,4.0,57808.0,4.7,27.0,8.0,14.0,No,Active,3.2,employee591@example.in
+EMP0742,Aisha,Iyer,Male,35.0,Chennai,Customer Support,Support Associate,Master's,Full-time,2022-03-06,7.0,45714.0,2.8,5.0,16.0,21.0,No,Active,2.5,employee742@example.in
+EMP0293,Aarav,Gupta,Male,30.0,Ahmedabad,HR,Recruiter,Bachelor's,Contract,2012-10-06,12.0,84183.0,3.4,14.0,27.0,10.0,No,Active,2.3,employee293@example.in
+EMP0290,Sneha,Kulkarni,Female,28.0,Hyderabad,Engineering,QA Engineer,Bachelor's,Full-time,2023-08-18,2.0,49177.0,2.8,9.0,39.0,12.0,Hybrid,Active,2.3,employee290@example.in
+EMP0653,Ishita,Reddy,Female,33.0,Pune,Customer Support,Support Manager,Diploma,Contract,2013-12-11,12.0,,3.5,12.0,0.0,11.0,Yes,Active,4.9,employee653@example.in
+EMP0040,Aditya,Verma,Male,35.0,Delhi,Engineering,Software Engineer,Bachelor's,Full-time,2017-11-26,7.0,94067.0,3.4,4.0,14.0,11.0,Yes,Active,3.9,employee40@example.in
+EMP0590,Vihaan,Gupta,Male,,Mumbai,Engineering,Software Engineer,Master's,Full-time,2025-04-06,3.0,74909.0,3.7,11.0,3.0,11.0,Hybrid,Active,3.3,employee590@example.in
+EMP0308,Kavya,Gupta,Female,27.0,Hyderabad,Engineering,Software Engineer,Master's,Full-time,2022-12-21,5.0,55481.0,3.1,4.0,38.0,11.0,Yes,Active,1.9,employee308@example.in
+EMP0680,Saanvi,Nair,Female,33.0,Bengaluru,Sales,Sales Executive,Master's,Full-time,2020-10-10,4.0,55294.0,3.6,7.0,9.0,6.0,Hybrid,Active,2.7,employee680@example.in
+EMP0067,Karan,Reddy,Male,27.0,Hyderabad,Sales,Sales Executive,Master's,Full-time,2023-03-25,5.0,71544.0,3.5,12.0,29.0,10.0,Unknown,Active,3.9,employee67@example.in
+EMP0276,Riya,Iyer,Female,38.0,Kochi,Engineering,Senior Software Engineer,Diploma,Full-time,2013-07-12,12.0,133304.0,2.2,0.0,9.0,6.0,No,Active,1.0,employee276@example.in
+EMP0068,Neha,Gupta,Female,33.0,Kochi,Engineering,Software Engineer,Bachelor's,Part-time,2018-04-23,11.0,99636.0,3.2,6.0,31.0,11.0,Unknown,Active,3.5,employee68@example.in
+EMP0319,Vihaan,Nair,Non-binary,,Ahmedabad,Engineering,QA Engineer,Diploma,Full-time,2021-05-10,3.0,79735.0,2.0,11.0,13.0,11.0,Yes,Active,5.0,employee319@example.in
+EMP0549,Reyansh,Deshmukh,Female,21.0,Mumbai,Engineering,Senior Software Engineer,Master's,Part-time,2019-04-14,7.0,83167.0,4.9,0.0,30.0,12.0,No,Active,3.5,employee549@example.in
+EMP0327,Riya,Kumar,Male,34.0,Delhi,Operations,Operations Manager,Bachelor's,Full-time,2016-08-12,13.0,96657.0,2.9,9.0,0.0,10.0,Hybrid,Active,3.8,employee327@example.in
+EMP0715,Vikram,Kumar,Male,29.0,Mumbai,Engineering,Software Engineer,Bachelor's,Contract,2014-09-18,14.0,109692.0,3.6,10.0,26.0,7.0,Hybrid,Active,3.6,employee715@example.in
+EMP0754,Rahul,Patel,Male,31.0,Kochi,Operations,Operations Manager,Bachelor's,Full-time,2016-10-14,9.0,61281.0,,6.0,19.0,11.0,Yes,Active,4.0,employee754@example.in
+EMP0328,Aadhya,Kumar,Female,29.0,Pune,Engineering,Engineering Manager,Master's,Full-time,2016-02-20,9.0,89449.0,3.0,2.0,19.0,14.0,Hybrid,Active,2.1,employee328@example.in
+EMP0383,Saanvi,Sharma,Male,33.0,Unknown,Operations,Operations Executive,Bachelor's,Full-time,2014-09-19,12.0,,4.1,2.0,30.0,10.0,Unknown,Active,3.3,employee383@example.in
+EMP0452,Ishaan,Mehta,Female,34.0,Kolkata,Product,Associate Product Manager,Unknown,Full-time,2015-06-02,13.0,,2.1,20.0,13.0,0.0,No,Active,5.0,employee452@example.in
+EMP0523,Priya,Mehta,Male,30.0,Ahmedabad,Engineering,Software Engineer,Master's,Full-time,2024-12-21,4.0,1800000.0,3.8,2.0,21.0,12.0,Hybrid,Active,3.6,employee523@example.in
+EMP0219,Aisha,Verma,Female,26.0,Bengaluru,Product,Product Analyst,Master's,Full-time,2014-03-10,10.0,135392.0,3.8,13.0,13.0,6.0,Hybrid,Active,3.9,employee219@example.in
+EMP0788,Reyansh,Kulkarni,Female,31.0,Kolkata,Customer Support,Support Associate,Bachelor's,Full-time,2019-02-22,8.0,64815.0,,18.0,20.0,19.0,No,Active,3.1,employee788@example.in
+EMP0437,Ishita,Joshi,Female,37.0,Ahmedabad,IT,IT Manager,Master's,Full-time,2023-10-14,5.0,,5.0,9.0,37.0,11.0,Yes,Active,2.6,employee437@example.in
+EMP0765,Riya,Rao,Female,39.0,Ahmedabad,HR,Unknown,Master's,Full-time,2013-05-06,14.0,71644.0,2.9,17.0,11.0,11.0,Yes,Active,3.0,employee765@example.in
+EMP0089,Ishaan,Joshi,Male,37.0,Kochi,Engineering,Senior Software Engineer,Bachelor's,Full-time,2014-10-13,12.0,108638.0,3.6,13.0,11.0,11.0,No,Active,3.2,employee89@example.in
+EMP0064,Riya,Iyer,Female,36.0,Jaipur,Sales,Sales Manager,Bachelor's,Full-time,2015-04-24,12.0,85093.0,2.9,0.0,7.0,14.0,Hybrid,Active,3.3,employee64@example.in
+EMP0827,Sai,Shah,Male,,Jaipur,Product,Product Analyst,Master's,Part-time,2022-06-20,5.0,96963.0,3.3,19.0,18.0,6.0,Yes,Active,0.0,employee827@example.in
+EMP0717,Diya,Singh,Female,34.0,Jaipur,Sales,Sales Manager,Master's,Full-time,2021-04-06,3.0,62357.0,2.5,7.0,27.0,15.0,No,Active,0.0,employee717@example.in
+EMP0352,Krishna,Kumar,Male,34.0,Ahmedabad,Sales,Account Manager,Bachelor's,Full-time,2013-05-02,12.0,76003.0,3.3,16.0,21.0,12.0,Hybrid,Active,3.2,employee352@example.in
+EMP0937,Reyansh,Sharma,Male,37.0,Nagpur,Engineering,Engineering Manager,Bachelor's,Full-time,2012-09-01,17.0,114833.0,3.5,15.0,17.0,5.0,Yes,Active,2.9,employee937@example.in
+EMP0257,Vivaan,Kulkarni,Male,21.0,Hyderabad,Engineering,Senior Software Engineer,Bachelor's,Full-time,2017-04-01,10.0,104666.0,3.4,16.0,12.0,7.0,Yes,Active,3.6,employee257@example.in
+EMP0636,Myra,Nair,Female,32.0,Chennai,Operations,Operations Executive,Bachelor's,Full-time,2012-08-25,13.0,100281.0,3.2,0.0,19.0,14.0,Hybrid,Active,3.2,employee636@example.in
+EMP0645,Rohan,Mehta,Male,,Pune,Engineering,Software Engineer,Bachelor's,Full-time,2024-03-18,2.0,87115.0,3.8,7.0,28.0,7.0,Hybrid,Active,3.1,employee645@example.in
+EMP0555,Meera,Nair,Female,36.0,Unknown,Marketing,Marketing Manager,Bachelor's,Full-time,2013-06-26,16.0,88936.0,3.0,17.0,0.0,15.0,Yes,Unknown,3.0,employee555@example.in
+EMP0960,Reyansh,Singh,Male,24.0,Kochi,Sales,Sales Manager,Bachelor's,Full-time,2022-05-10,5.0,57947.0,3.1,17.0,26.0,18.0,Hybrid,Resigned,1.8,employee960@example.in
+EMP0169,Reyansh,Patel,Male,24.0,Chennai,Engineering,Senior Software Engineer,Bachelor's,Intern,2025-06-11,1.0,,3.3,20.0,23.0,15.0,No,Active,3.0,employee169@example.in
+EMP0918,Ishaan,Gupta,Female,42.0,Hyderabad,Sales,Sales Manager,PhD,Full-time,2015-06-14,0.0,89445.0,3.5,14.0,17.0,18.0,No,Active,0.0,employee918@example.in
+EMP0529,Saanvi,Singh,Female,41.0,Bengaluru,Engineering,QA Engineer,Diploma,Full-time,2016-08-23,12.0,80160.0,3.1,5.0,13.0,11.0,Yes,Active,3.9,employee529@example.in
+EMP0824,Riya,Mehta,Female,32.0,Nagpur,Marketing,Marketing Executive,Master's,Full-time,2014-01-22,15.0,87722.0,3.3,20.0,8.0,6.0,No,Active,0.0,employee824@example.in
+EMP0986,Aarav,Deshmukh,Male,29.0,Kolkata,Data,BI Analyst,Master's,Full-time,2013-12-27,14.0,114611.0,3.9,9.0,17.0,14.0,Hybrid,Active,1.7,employee986@example.in
+EMP0817,Krishna,Verma,Unknown,32.0,Ahmedabad,Customer Support,Support Manager,Bachelor's,Full-time,2021-07-20,3.0,40113.0,3.4,11.0,20.0,7.0,No,Active,4.7,employee817@example.in
+EMP0087,Aisha,Verma,Female,43.0,Delhi,Finance,Financial Analyst,Master's,Full-time,2012-09-22,15.0,97262.0,4.4,11.0,40.0,12.0,No,Active,4.4,employee87@example.in
+EMP0433,Vikram,Gupta,Female,35.0,Mumbai,Data,Data Engineer,Bachelor's,Full-time,2024-05-10,2.0,,3.0,16.0,36.0,14.0,No,Active,2.2,employee433@example.in
+EMP0185,Vikram,Sharma,Male,39.0,Ahmedabad,Finance,Financial Analyst,Bachelor's,Full-time,2012-10-05,12.0,89253.0,3.6,21.0,34.0,15.0,Yes,Active,2.9,employee185@example.in
+EMP0979,Saanvi,Singh,Male,28.0,Bengaluru,Sales,Sales Executive,Bachelor's,Contract,2018-04-17,6.0,70427.0,3.8,10.0,9.0,7.0,Unknown,Active,4.2,employee979@example.in
+EMP0535,Amit,Gupta,Male,23.0,Jaipur,Sales,Sales Manager,Bachelor's,Full-time,2025-02-08,0.0,31668.0,3.7,13.0,0.0,13.0,No,Active,2.9,employee535@example.in
+EMP0295,Sneha,Sharma,Female,33.0,Chennai,Data,Data Engineer,Bachelor's,Full-time,2014-05-10,11.0,126271.0,,11.0,0.0,17.0,No,Active,1.6,employee295@example.in
+EMP0893,Ishaan,Rao,Male,32.0,Hyderabad,Unknown,Associate Product Manager,Master's,Full-time,2016-04-16,13.0,127956.0,2.5,11.0,35.0,7.0,Hybrid,Active,2.2,employee893@example.in
+EMP0426,Rohan,Nair,Male,28.0,Chennai,IT,IT Support Engineer,Master's,Full-time,2018-02-27,10.0,88999.0,3.7,8.0,24.0,18.0,Hybrid,Active,4.3,employee426@example.in
+EMP0714,Aarav,Gupta,Female,33.0,Kolkata,Engineering,QA Engineer,Bachelor's,Full-time,2022-09-12,7.0,95575.0,2.1,0.0,27.0,19.0,Unknown,Active,3.1,employee714@example.in
+EMP0261,Aisha,Singh,Female,22.0,Kochi,Data,Data Scientist,Master's,Full-time,2023-04-21,3.0,70694.0,2.9,17.0,14.0,10.0,Hybrid,Terminated,4.9,employee261@example.in
+EMP0238,Sneha,Kumar,Female,31.0,Pune,Data,Data Engineer,Bachelor's,Full-time,2019-07-23,10.0,87583.0,2.5,14.0,26.0,13.0,Hybrid,Active,3.2,employee238@example.in
+EMP0560,Rahul,Verma,Female,29.0,Pune,Sales,Account Manager,Diploma,Full-time,2025-02-17,0.0,65733.0,4.0,7.0,24.0,5.0,Hybrid,Active,0.0,employee560@example.in
+EMP0584,Vihaan,Mehta,Male,32.0,Nagpur,IT,System Administrator,Bachelor's,Full-time,2015-11-20,9.0,82240.0,3.7,0.0,21.0,4.0,No,Active,3.7,employee584@example.in
+EMP0446,Aisha,Nair,Female,35.0,Mumbai,Marketing,Marketing Manager,Master's,Full-time,2017-06-18,8.0,58997.0,3.5,0.0,14.0,13.0,No,Active,3.3,employee446@example.in
+EMP0868,Vihaan,Kulkarni,Female,37.0,Kochi,Customer Support,Support Associate,Diploma,Full-time,2012-11-10,12.0,67504.0,3.5,13.0,37.0,10.0,Hybrid,Active,3.7,employee868@example.in
+EMP0801,Sai,Nair,Male,37.0,Ahmedabad,Customer Support,Support Manager,Diploma,Full-time,2018-02-24,10.0,73974.0,3.7,7.0,26.0,14.0,No,Active,3.7,employee801@example.in
+EMP0600,Krishna,Singh,Male,23.0,Ahmedabad,HR,HR Manager,Unknown,Full-time,2025-06-04,3.0,40995.0,3.9,13.0,21.0,3.0,No,Terminated,5.0,employee600@example.in
+EMP0850,Aisha,Shah,Male,28.0,Unknown,Sales,Sales Manager,Bachelor's,Full-time,2024-08-15,2.0,45677.0,2.1,26.0,32.0,7.0,Hybrid,On Leave,2.2,employee850@example.in
+EMP0266,Arjun,Shah,Male,31.0,Pune,Data,BI Analyst,Bachelor's,Full-time,2023-02-24,1.0,64771.0,3.2,31.0,9.0,13.0,Hybrid,Active,4.3,employee266@example.in
+EMP0595,Priya,Nair,Female,37.0,Pune,Engineering,Software Engineer,Master's,Full-time,2019-04-20,6.0,72133.0,3.9,22.0,22.0,2.0,Hybrid,Active,2.9,employee595@example.in
+EMP0530,Kavya,Rao,Unknown,41.0,Ahmedabad,Sales,Sales Executive,Master's,Full-time,2017-12-20,8.0,64658.0,4.3,19.0,30.0,11.0,Hybrid,Active,2.1,employee530@example.in
+EMP0056,Vikram,Verma,Male,26.0,Delhi,Engineering,Software Engineer,Bachelor's,Full-time,2025-05-04,0.0,,3.4,15.0,29.0,20.0,Yes,Active,2.5,employee56@example.in
+EMP0121,Pooja,Iyer,Unknown,25.0,Nagpur,Data,BI Analyst,Bachelor's,Intern,2019-03-06,9.0,101208.0,3.9,8.0,19.0,15.0,Hybrid,Active,2.6,employee121@example.in
+EMP0216,Amit,Rao,Male,39.0,Indore,Finance,Finance Manager,Master's,Part-time,2018-05-20,11.0,85825.0,3.9,21.0,0.0,11.0,No,Active,3.3,employee216@example.in
+EMP0026,Amit,Iyer,Male,33.0,Mumbai,Engineering,Engineering Manager,Bachelor's,Full-time,2019-02-20,8.0,81025.0,4.6,0.0,21.0,6.0,Yes,On Leave,1.9,employee26@example.in
+EMP0073,Ananya,Iyer,Male,37.0,Unknown,Sales,Sales Executive,Master's,Full-time,2012-10-03,15.0,102693.0,2.1,0.0,6.0,18.0,Hybrid,Active,3.9,employee73@example.in
+EMP0045,Aarav,Kumar,Male,32.0,Mumbai,Engineering,Software Engineer,Bachelor's,Full-time,2024-03-16,0.0,76540.0,2.1,12.0,27.0,20.0,Yes,Active,2.7,employee45@example.in
+EMP0248,Nikhil,Joshi,Female,35.0,Nagpur,Engineering,Engineering Manager,Master's,Full-time,Unknown,9.0,77259.0,3.8,20.0,24.0,12.0,Hybrid,Active,2.8,employee248@example.in
+EMP0722,Amit,Kumar,Female,34.0,Chennai,Sales,Account Manager,Bachelor's,Full-time,2019-09-16,6.0,52033.0,2.6,15.0,13.0,13.0,Hybrid,Active,3.2,employee722@example.in
+EMP0282,Ishaan,Sharma,Female,39.0,Hyderabad,Customer Support,Support Specialist,Bachelor's,Full-time,2017-09-21,10.0,62877.0,5.0,0.0,14.0,11.0,Yes,Resigned,4.2,employee282@example.in
+EMP0894,Arjun,Patel,Female,31.0,Delhi,IT,IT Manager,Bachelor's,Full-time,2019-01-05,9.0,,2.9,14.0,2.0,16.0,No,Active,4.5,employee894@example.in
+EMP0915,Ishita,Patel,Female,38.0,Indore,Data,Data Analyst,Diploma,Intern,2023-01-12,5.0,95211.0,,0.0,37.0,8.0,Yes,Active,1.3,employee915@example.in
+EMP0811,Rohan,Iyer,Female,28.0,Ahmedabad,Engineering,Senior Software Engineer,PhD,Full-time,2019-01-14,8.0,93516.0,3.1,15.0,30.0,20.0,Hybrid,Active,0.0,employee811@example.in
+EMP0245,Sai,Gupta,Male,33.0,Bengaluru,Operations,Operations Manager,Unknown,Full-time,2022-04-04,3.0,43984.0,2.9,6.0,11.0,15.0,Hybrid,Active,4.2,employee245@example.in
+EMP0823,Nikhil,Reddy,Female,26.0,Nagpur,Marketing,Marketing Executive,Unknown,Contract,2020-03-23,6.0,46407.0,4.1,33.0,49.0,3.0,Hybrid,Active,4.0,employee823@example.in
+EMP0322,Rohan,Nair,Male,37.0,Nagpur,Data,BI Analyst,Bachelor's,Part-time,2024-05-21,5.0,55451.0,3.6,21.0,2.0,12.0,Hybrid,Active,4.2,employee322@example.in
+EMP0644,Reyansh,Nair,Female,30.0,Pune,Data,BI Analyst,Bachelor's,Full-time,2022-07-08,2.0,61422.0,3.1,0.0,19.0,13.0,No,Active,5.0,employee644@example.in
+EMP0159,Sai,Verma,Female,25.0,Mumbai,Sales,Sales Manager,Master's,Full-time,2017-09-09,9.0,69595.0,,23.0,13.0,14.0,Yes,Active,4.9,employee159@example.in
+EMP0978,Aarav,Nair,Female,28.0,Ahmedabad,HR,HR Executive,Diploma,Full-time,2024-03-07,3.0,51544.0,3.5,17.0,23.0,16.0,Hybrid,Active,1.9,employee978@example.in
+EMP0430,Vihaan,Singh,Female,31.0,Hyderabad,Operations,Operations Analyst,Bachelor's,Full-time,2019-11-24,9.0,60819.0,,11.0,9.0,15.0,No,Active,3.3,employee430@example.in
+EMP0942,Aditya,Nair,Male,21.0,Hyderabad,Engineering,Engineering Manager,Master's,Full-time,2013-07-11,13.0,98332.0,4.1,20.0,7.0,0.0,Hybrid,Active,2.8,employee942@example.in
+EMP0463,Vikram,Mehta,Female,26.0,Kolkata,Finance,Finance Manager,Bachelor's,Full-time,2020-04-26,5.0,,3.6,11.0,30.0,9.0,Yes,Active,3.4,Unknown
+EMP0310,Pooja,Nair,Male,30.0,Mumbai,Engineering,QA Engineer,Master's,Full-time,2020-02-10,9.0,93359.0,3.2,0.0,7.0,10.0,No,Active,4.2,employee310@example.in
+EMP0698,Krishna,Iyer,Female,,Bengaluru,Product,Associate Product Manager,Bachelor's,Full-time,2019-08-26,6.0,74062.0,3.8,9.0,17.0,4.0,No,Active,3.9,employee698@example.in
+EMP0061,Aditya,Joshi,Female,39.0,Jaipur,Sales,Sales Executive,Bachelor's,Full-time,2013-02-22,15.0,91036.0,2.2,3.0,7.0,12.0,No,Active,4.1,employee61@example.in
+EMP0885,Sai,Gupta,Female,42.0,Hyderabad,Customer Support,Support Manager,Bachelor's,Full-time,2015-11-26,14.0,74192.0,4.2,10.0,42.0,6.0,No,Active,0.0,employee885@example.in
+EMP0596,Amit,Singh,Female,39.0,Unknown,Sales,Account Manager,Master's,Full-time,2019-07-10,10.0,,3.2,18.0,18.0,19.0,No,Active,4.2,employee596@example.in
+EMP0768,Sneha,Patel,Female,27.0,Jaipur,IT,System Administrator,Unknown,Full-time,2018-08-03,6.0,78653.0,3.4,15.0,0.0,8.0,No,Active,3.5,employee768@example.in
+EMP0650,Krishna,Verma,Male,38.0,Hyderabad,Customer Support,Support Specialist,Master's,Full-time,2014-10-01,11.0,63217.0,3.3,0.0,14.0,13.0,Hybrid,Active,4.5,employee650@example.in
+EMP0651,Aadhya,Mehta,Female,28.0,Jaipur,HR,Recruiter,Diploma,Full-time,2019-03-24,9.0,77569.0,3.8,14.0,13.0,12.0,Yes,Active,3.9,employee651@example.in
+EMP0866,Arjun,Deshmukh,Female,32.0,Delhi,Finance,Accountant,Bachelor's,Full-time,2016-09-15,0.0,93693.0,2.9,20.0,25.0,7.0,Hybrid,Resigned,5.0,employee866@example.in
+EMP0669,Rahul,Patel,Male,32.0,Indore,HR,Recruiter,Bachelor's,Full-time,2013-11-03,16.0,91291.0,3.7,10.0,22.0,4.0,No,Active,1.5,employee669@example.in
+EMP0299,Reyansh,Nair,Female,27.0,Pune,Data,BI Analyst,Bachelor's,Part-time,2014-09-17,13.0,130339.0,4.0,5.0,28.0,9.0,Hybrid,On Leave,1.1,employee299@example.in
+EMP0690,Saanvi,Shah,Female,31.0,Bengaluru,Marketing,Digital Marketing Specialist,Unknown,Full-time,2018-03-10,9.0,73291.0,3.7,0.0,35.0,15.0,No,Active,2.8,employee690@example.in
+EMP0315,Arjun,Singh,Male,27.0,Hyderabad,Operations,Operations Analyst,Bachelor's,Full-time,2016-09-20,8.0,74792.0,4.6,15.0,9.0,13.0,No,Active,4.8,employee315@example.in
+EMP0311,Ishaan,Kulkarni,Male,26.0,Nagpur,Finance,Accountant,Bachelor's,Full-time,2023-09-20,2.0,,4.3,15.0,28.0,13.0,Hybrid,Active,3.8,employee311@example.in
+EMP0362,Reyansh,Deshmukh,Female,37.0,Ahmedabad,Sales,Account Manager,Bachelor's,Full-time,2018-03-13,11.0,,,5.0,0.0,13.0,Yes,Active,2.3,employee362@example.in
+EMP0480,Nikhil,Sharma,Female,,Indore,Sales,Sales Manager,Bachelor's,Full-time,2012-06-11,12.0,,3.8,9.0,0.0,8.0,Hybrid,Active,4.7,employee480@example.in
+EMP0111,Vivaan,Mehta,Male,37.0,Pune,Finance,Finance Manager,Bachelor's,Full-time,2015-03-13,13.0,86193.0,2.6,23.0,28.0,13.0,Unknown,Active,4.1,employee111@example.in
+EMP0418,Ananya,Rao,Female,23.0,Hyderabad,Sales,Account Manager,Bachelor's,Full-time,2021-05-15,5.0,56414.0,3.5,6.0,32.0,14.0,Hybrid,Active,3.6,employee418@example.in
+EMP0487,Saanvi,Singh,Female,24.0,Indore,Engineering,Engineering Manager,Master's,Full-time,2024-04-04,2.0,82101.0,3.1,6.0,10.0,0.0,Hybrid,Unknown,2.4,employee487@example.in
+EMP0364,Sneha,Rao,Female,29.0,Delhi,Sales,Sales Executive,Master's,Full-time,Unknown,3.0,75100.0,2.9,15.0,32.0,5.0,Hybrid,Active,3.1,employee364@example.in
+EMP0255,Sai,Rao,Female,29.0,Ahmedabad,Engineering,Senior Software Engineer,Bachelor's,Full-time,2022-02-23,6.0,,,8.0,13.0,20.0,No,Active,3.4,employee255@example.in
+EMP0260,Rohan,Mehta,Female,42.0,Mumbai,Sales,Account Manager,Bachelor's,Intern,2017-11-07,9.0,76756.0,3.7,10.0,16.0,15.0,No,Active,2.5,employee260@example.in
+EMP0803,Priya,Nair,Male,30.0,Kolkata,Sales,Sales Executive,Bachelor's,Full-time,2025-04-17,2.0,39556.0,3.9,7.0,19.0,11.0,Yes,Active,3.1,employee803@example.in
+EMP0678,Sneha,Nair,Female,26.0,Pune,Operations,Operations Analyst,Bachelor's,Full-time,2021-03-05,4.0,41726.0,2.9,23.0,9.0,14.0,No,Active,2.3,employee678@example.in
+EMP0495,Aarav,Singh,Male,34.0,Jaipur,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2012-08-07,17.0,95630.0,3.8,0.0,24.0,9.0,No,Resigned,0.0,employee495@example.in
+EMP0671,Reyansh,Kulkarni,Male,38.0,Pune,IT,System Administrator,Diploma,Contract,2018-01-22,8.0,76270.0,3.0,14.0,20.0,17.0,No,Active,4.2,employee671@example.in
+EMP0378,Saanvi,Joshi,Female,24.0,Nagpur,Engineering,Engineering Manager,Bachelor's,Part-time,2018-12-21,7.0,63249.0,2.8,16.0,9.0,0.0,No,Active,3.3,employee378@example.in
+EMP0527,Krishna,Kulkarni,Female,33.0,Chennai,Data,Data Analyst,Bachelor's,Contract,2012-07-22,14.0,90477.0,4.3,20.0,16.0,0.0,Yes,Active,4.6,employee527@example.in
+EMP0846,Karan,Kulkarni,Male,31.0,Indore,Data,Data Scientist,Bachelor's,Full-time,2014-02-06,13.0,107955.0,,0.0,21.0,8.0,Hybrid,Active,2.9,employee846@example.in
+EMP0138,Arjun,Verma,Male,33.0,Delhi,Marketing,Marketing Manager,Master's,Full-time,2025-10-08,1.0,45957.0,3.7,0.0,15.0,14.0,No,Active,3.5,employee138@example.in
+EMP0356,Diya,Iyer,Female,,Pune,Sales,Sales Executive,Bachelor's,Full-time,2022-03-10,4.0,68054.0,2.9,23.0,15.0,15.0,Yes,Active,3.4,employee356@example.in
+EMP0366,Vikram,Mehta,Non-binary,40.0,Nagpur,IT,IT Support Engineer,Bachelor's,Full-time,2016-04-22,10.0,96579.0,3.0,6.0,0.0,18.0,No,Active,2.9,employee366@example.in
+EMP0943,Saanvi,Reddy,Male,27.0,Mumbai,Product,Product Analyst,Master's,Contract,2022-06-05,4.0,90937.0,2.8,7.0,0.0,13.0,No,Active,4.4,employee943@example.in
+EMP0750,Aarav,Reddy,Male,37.0,Chennai,Product,Product Analyst,Bachelor's,Full-time,2013-09-09,15.0,146812.0,4.2,23.0,22.0,23.0,Hybrid,Active,4.2,employee750@example.in
+EMP0949,Priya,Verma,Female,28.0,Ahmedabad,Data,BI Analyst,Bachelor's,Full-time,2018-09-08,10.0,81585.0,3.6,11.0,10.0,15.0,Unknown,Resigned,4.8,employee949@example.in
+EMP0830,Aadhya,Patel,Female,30.0,Kolkata,HR,Unknown,Master's,Full-time,2020-01-25,4.0,47836.0,4.1,12.0,43.0,7.0,Hybrid,Active,4.9,employee830@example.in
+EMP0657,Rohan,Nair,Female,40.0,Ahmedabad,Engineering,Software Engineer,Master's,Full-time,2017-05-26,12.0,122918.0,4.4,7.0,32.0,19.0,No,Active,4.2,employee657@example.in
+EMP0200,Krishna,Rao,Female,35.0,Hyderabad,Marketing,Marketing Manager,Diploma,Full-time,2025-04-08,1.0,38885.0,2.8,15.0,5.0,12.0,No,Active,3.6,employee200@example.in
+EMP0214,Vikram,Verma,Female,37.0,Hyderabad,Sales,Sales Manager,Master's,Full-time,2023-12-12,5.0,76141.0,2.2,23.0,27.0,24.0,Hybrid,Active,3.6,employee214@example.in
+EMP0409,Ishita,Kulkarni,Female,32.0,Bengaluru,HR,HR Executive,Bachelor's,Full-time,2015-07-17,12.0,80095.0,2.5,24.0,18.0,10.0,Hybrid,Active,3.6,employee409@example.in
+EMP0333,Aditya,Verma,Female,26.0,Pune,Customer Support,Support Associate,Master's,Full-time,2025-10-24,0.0,31042.0,3.5,19.0,21.0,14.0,No,On Leave,2.9,employee333@example.in
+EMP0209,Neha,Sharma,Male,35.0,Hyderabad,Sales,Sales Executive,Diploma,Full-time,2018-06-27,10.0,82043.0,3.6,9.0,22.0,11.0,No,Active,2.8,employee209@example.in
+EMP0614,Arjun,Mehta,Male,,Nagpur,Product,Product Analyst,Bachelor's,Full-time,2018-07-15,10.0,115197.0,3.0,8.0,3.0,14.0,Hybrid,On Leave,3.3,Unknown
+EMP0079,Vihaan,Patel,Female,36.0,Hyderabad,Sales,Sales Executive,Master's,Full-time,Unknown,7.0,60261.0,2.4,21.0,10.0,9.0,No,Active,3.7,employee79@example.in
+EMP0030,Rohan,Singh,Female,25.0,Nagpur,Marketing,Marketing Executive,Bachelor's,Full-time,2023-06-05,2.0,52857.0,4.1,0.0,0.0,2.0,Hybrid,Active,4.3,employee30@example.in
+EMP0536,Nikhil,Sharma,Male,38.0,Pune,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2014-04-07,13.0,61592.0,2.3,23.0,19.0,12.0,Yes,Active,2.5,employee536@example.in
+EMP0696,Aadhya,Gupta,Female,34.0,Nagpur,Finance,Financial Analyst,Diploma,Intern,2013-04-23,15.0,98023.0,3.3,11.0,18.0,12.0,Yes,Active,3.7,employee696@example.in
+EMP0558,Arjun,Kulkarni,Male,29.0,Pune,Engineering,Software Engineer,Diploma,Full-time,2019-07-23,8.0,135314.0,2.9,22.0,25.0,11.0,Hybrid,Active,4.3,employee558@example.in
+EMP0837,Sneha,Mehta,Female,29.0,Indore,Product,Associate Product Manager,Bachelor's,Full-time,2025-10-08,2.0,92350.0,3.9,9.0,3.0,6.0,No,Active,2.2,employee837@example.in
+EMP0597,Vivaan,Patel,Male,37.0,Indore,Engineering,QA Engineer,Bachelor's,Full-time,2017-03-09,11.0,91861.0,3.2,15.0,17.0,9.0,Hybrid,Resigned,3.2,employee597@example.in
+EMP0166,Reyansh,Deshmukh,Male,37.0,Pune,Sales,Sales Manager,Bachelor's,Full-time,2015-04-12,13.0,97349.0,3.1,23.0,16.0,8.0,Hybrid,Active,0.0,employee166@example.in
+EMP0919,Vihaan,Kumar,Non-binary,,Pune,Engineering,QA Engineer,Bachelor's,Full-time,2021-07-01,7.0,102598.0,3.1,0.0,31.0,6.0,Yes,Terminated,4.5,employee919@example.in
+EMP0496,Arjun,Nair,Female,31.0,Jaipur,HR,Recruiter,Master's,Full-time,2025-05-04,0.0,42009.0,2.1,17.0,12.0,14.0,Hybrid,Active,2.8,employee496@example.in
+EMP0825,Nikhil,Nair,Female,39.0,Kolkata,Customer Support,Support Specialist,Bachelor's,Full-time,2022-08-21,7.0,1800000.0,2.8,10.0,36.0,11.0,Hybrid,Active,4.8,employee825@example.in
+EMP0066,Kavya,Gupta,Unknown,33.0,Jaipur,Engineering,Software Engineer,PhD,Full-time,2017-02-03,10.0,111367.0,3.7,19.0,30.0,17.0,No,Active,0.0,employee66@example.in
+EMP0142,Rahul,Sharma,Male,34.0,Kochi,Operations,Operations Executive,Bachelor's,Full-time,2012-12-19,12.0,80256.0,3.0,0.0,24.0,17.0,Hybrid,Terminated,4.1,employee142@example.in
+EMP0926,Ananya,Kumar,Female,31.0,Kochi,Sales,Sales Manager,Bachelor's,Full-time,2020-04-14,9.0,70434.0,3.3,5.0,5.0,8.0,Hybrid,Active,2.9,employee926@example.in
+EMP0828,Ishaan,Deshmukh,Male,32.0,Nagpur,Marketing,Marketing Manager,Unknown,Full-time,2013-05-12,16.0,100507.0,4.4,23.0,23.0,10.0,Hybrid,Active,4.5,employee828@example.in
+EMP0656,Kavya,Reddy,Male,31.0,Mumbai,HR,HR Manager,Unknown,Full-time,2024-05-06,2.0,50613.0,3.6,15.0,27.0,7.0,Yes,Active,3.4,employee656@example.in
+EMP0332,Aditya,Kulkarni,Female,23.0,Ahmedabad,Engineering,Senior Software Engineer,Master's,Part-time,2023-10-02,1.0,66722.0,4.2,11.0,22.0,9.0,Hybrid,Active,3.8,employee332@example.in
+EMP0665,Amit,Gupta,Male,29.0,Kochi,Marketing,Marketing Executive,Unknown,Full-time,2025-07-18,0.0,41157.0,5.0,4.0,29.0,4.0,Yes,Active,3.7,Unknown
+EMP0250,Aditya,Iyer,Unknown,41.0,Chennai,Engineering,Senior Software Engineer,Bachelor's,Full-time,2012-04-19,13.0,98443.0,2.0,16.0,39.0,18.0,Yes,Active,4.3,employee250@example.in
+EMP0908,Vihaan,Deshmukh,Female,35.0,Mumbai,Engineering,Senior Software Engineer,Bachelor's,Full-time,2021-01-15,0.0,79004.0,3.4,7.0,42.0,10.0,Yes,Active,5.0,employee908@example.in
+EMP0709,Ishaan,Gupta,Female,25.0,Unknown,Sales,Sales Manager,Bachelor's,Contract,2025-12-09,2.0,49670.0,,9.0,12.0,12.0,No,Active,4.5,employee709@example.in
+EMP0306,Karan,Rao,Female,33.0,Jaipur,Engineering,Senior Software Engineer,Bachelor's,Full-time,2015-12-18,9.0,96686.0,3.0,15.0,16.0,0.0,Yes,Active,2.0,employee306@example.in
+EMP0735,Priya,Patel,Male,38.0,Ahmedabad,Engineering,QA Engineer,Bachelor's,Intern,2013-08-20,15.0,105712.0,3.6,13.0,23.0,15.0,No,Active,3.3,employee735@example.in
+EMP0976,Nikhil,Deshmukh,Male,35.0,Bengaluru,Unknown,HR Manager,Bachelor's,Full-time,2013-06-17,12.0,74210.0,2.6,9.0,21.0,22.0,Hybrid,Active,4.3,employee976@example.in
+EMP0050,Sai,Reddy,Male,36.0,Delhi,Engineering,Senior Software Engineer,Master's,Full-time,2025-05-14,0.0,,4.2,0.0,21.0,19.0,Yes,On Leave,2.8,employee50@example.in
+EMP0897,Karan,Rao,Female,28.0,Hyderabad,Engineering,Senior Software Engineer,Bachelor's,Full-time,2024-08-19,0.0,72373.0,3.1,13.0,0.0,0.0,No,Active,0.0,employee897@example.in
+EMP0003,Vihaan,Deshmukh,Female,30.0,Kolkata,Sales,Sales Manager,Master's,Full-time,2014-02-09,12.0,76381.0,2.9,13.0,19.0,13.0,Hybrid,Active,4.1,employee3@example.in
+EMP0545,Rohan,Deshmukh,Female,21.0,Jaipur,Operations,Operations Executive,Bachelor's,Full-time,2021-01-18,4.0,56165.0,3.6,12.0,16.0,6.0,Hybrid,Active,3.7,employee545@example.in
+EMP0351,Sai,Shah,Female,33.0,Mumbai,Engineering,Engineering Manager,PhD,Part-time,2024-06-25,1.0,92894.0,,25.0,22.0,14.0,Yes,Active,0.0,employee351@example.in
+EMP0905,Aditya,Nair,Male,33.0,Mumbai,IT,IT Support Engineer,Diploma,Full-time,2025-11-26,0.0,47528.0,4.3,12.0,12.0,9.0,Hybrid,Active,4.1,employee905@example.in
+EMP0537,Neha,Singh,Female,25.0,Hyderabad,IT,IT Manager,Master's,Full-time,2025-12-23,0.0,19916.0,4.4,10.0,13.0,12.0,Yes,Active,3.9,employee537@example.in
+EMP0345,Kavya,Joshi,Male,29.0,Kochi,Operations,Operations Manager,Diploma,Intern,2016-08-07,9.0,82295.0,3.7,30.0,20.0,8.0,No,Active,2.2,employee345@example.in
+EMP0013,Rahul,Singh,Male,23.0,Kolkata,Data,Data Engineer,Bachelor's,Full-time,2013-01-20,11.0,99835.0,2.5,12.0,13.0,10.0,Unknown,Active,4.7,employee13@example.in
+EMP0482,Diya,Gupta,Female,37.0,Indore,Operations,Operations Manager,Bachelor's,Full-time,2015-06-11,12.0,102279.0,3.4,20.0,0.0,14.0,Hybrid,Active,0.0,employee482@example.in
+EMP0576,Sneha,Sharma,Male,,Pune,Operations,Operations Manager,Bachelor's,Part-time,2012-07-18,12.0,80662.0,2.9,19.0,24.0,17.0,Yes,Active,3.5,employee576@example.in
+EMP0034,Sneha,Reddy,Male,28.0,Chennai,Customer Support,Support Specialist,Bachelor's,Full-time,2019-01-11,7.0,47687.0,3.6,12.0,10.0,16.0,Yes,Active,2.9,employee34@example.in
+EMP0032,Pooja,Nair,Female,38.0,Delhi,IT,IT Manager,Diploma,Full-time,2019-01-12,6.0,64105.0,4.5,9.0,8.0,9.0,Yes,Unknown,4.1,employee32@example.in
+EMP0232,Krishna,Iyer,Male,21.0,Bengaluru,Sales,Sales Executive,PhD,Intern,2020-11-27,5.0,49739.0,3.6,17.0,24.0,4.0,Yes,Active,5.0,employee232@example.in
+EMP0964,Aisha,Reddy,Male,26.0,Indore,Sales,Account Manager,Bachelor's,Full-time,2013-11-06,15.0,98036.0,4.2,25.0,2.0,5.0,Yes,Active,3.9,employee964@example.in
+EMP0193,Ishaan,Singh,Female,36.0,Mumbai,Marketing,Marketing Manager,Bachelor's,Full-time,2020-12-12,6.0,50865.0,3.6,5.0,4.0,16.0,No,Active,3.5,employee193@example.in
+EMP0334,Nikhil,Sharma,Female,41.0,Nagpur,Product,Associate Product Manager,Master's,Full-time,2014-11-22,12.0,121745.0,3.6,15.0,27.0,8.0,Hybrid,Resigned,4.2,employee334@example.in
+EMP0004,Riya,Deshmukh,Male,23.0,Delhi,Engineering,QA Engineer,Bachelor's,Full-time,2023-06-19,5.0,,4.1,0.0,14.0,12.0,No,Active,0.0,employee4@example.in
+EMP0205,Myra,Deshmukh,Male,,Chennai,Marketing,Marketing Manager,Bachelor's,Full-time,2022-12-05,5.0,74943.0,3.1,19.0,12.0,11.0,No,Active,5.0,employee205@example.in
+EMP0515,Arjun,Verma,Male,35.0,Kochi,Finance,Accountant,Master's,Full-time,2014-10-22,0.0,96985.0,2.1,15.0,0.0,11.0,No,Active,3.3,employee515@example.in
+EMP0800,Aadhya,Reddy,Male,33.0,Nagpur,Product,Associate Product Manager,Bachelor's,Full-time,2020-05-26,5.0,86697.0,3.3,0.0,7.0,12.0,Hybrid,Active,3.5,employee800@example.in
+EMP0307,Nikhil,Mehta,Female,32.0,Nagpur,Product,Product Analyst,Master's,Full-time,2018-12-20,8.0,77918.0,2.8,6.0,22.0,8.0,Hybrid,Active,0.0,employee307@example.in
+EMP0110,Riya,Mehta,Unknown,31.0,Chennai,HR,HR Executive,Bachelor's,Full-time,2019-07-23,8.0,78358.0,2.5,0.0,18.0,6.0,Yes,Active,2.9,employee110@example.in
+EMP0431,Nikhil,Nair,Male,37.0,Bengaluru,Marketing,Marketing Manager,Master's,Full-time,2012-02-17,12.0,73753.0,,21.0,34.0,12.0,No,Active,4.5,employee431@example.in
+EMP0078,Saanvi,Patel,Male,31.0,Indore,Engineering,Senior Software Engineer,Bachelor's,Full-time,2022-12-24,2.0,84090.0,1.9,16.0,25.0,10.0,Hybrid,Active,4.6,employee78@example.in
+EMP0085,Pooja,Patel,Female,38.0,Mumbai,Operations,Operations Manager,Bachelor's,Contract,2020-11-11,7.0,75236.0,3.2,10.0,21.0,19.0,Hybrid,Active,4.2,employee85@example.in
+EMP0287,Priya,Mehta,Male,29.0,Jaipur,Engineering,Engineering Manager,Bachelor's,Full-time,2018-08-05,7.0,88559.0,1.7,27.0,16.0,14.0,Hybrid,Active,2.9,employee287@example.in
+EMP0083,Vikram,Gupta,Female,40.0,Delhi,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2019-03-11,10.0,,4.3,3.0,21.0,7.0,Hybrid,Active,3.0,employee83@example.in
+EMP0278,Ira,Nair,Unknown,,Delhi,Sales,Account Manager,Bachelor's,Full-time,2012-07-09,12.0,78261.0,5.0,19.0,31.0,15.0,Hybrid,Active,1.2,employee278@example.in
+EMP0790,Aisha,Patel,Female,39.0,Pune,Engineering,Unknown,Master's,Full-time,2019-04-19,5.0,62443.0,4.2,13.0,13.0,11.0,Hybrid,Active,2.5,employee790@example.in
+EMP0895,Pooja,Sharma,Male,44.0,Nagpur,Finance,Finance Manager,Master's,Full-time,Unknown,13.0,86177.0,3.0,15.0,17.0,5.0,Hybrid,Active,4.3,employee895@example.in
+EMP0399,Reyansh,Mehta,Female,43.0,Nagpur,Data,Data Analyst,Bachelor's,Full-time,2016-04-10,11.0,97113.0,,8.0,14.0,16.0,Hybrid,Active,2.3,employee399@example.in
+EMP0324,Vihaan,Gupta,Male,35.0,Bengaluru,Product,Product Analyst,Bachelor's,Full-time,2017-07-24,10.0,88267.0,3.6,15.0,17.0,5.0,No,Active,4.5,employee324@example.in
+EMP0520,Nikhil,Singh,Female,31.0,Jaipur,Sales,Sales Executive,Unknown,Contract,2022-08-22,6.0,49153.0,4.3,6.0,21.0,0.0,Hybrid,Active,4.4,employee520@example.in
+EMP0917,Vihaan,Singh,Male,24.0,Ahmedabad,Sales,Sales Manager,Bachelor's,Full-time,2025-08-05,2.0,57572.0,2.9,16.0,14.0,10.0,Hybrid,Active,3.6,employee917@example.in
+EMP0923,Ishita,Deshmukh,Female,35.0,Indore,Finance,Finance Manager,Bachelor's,Full-time,2019-01-27,9.0,65130.0,2.6,6.0,16.0,5.0,No,Resigned,3.9,employee923@example.in
+EMP0006,Ira,Rao,Male,29.0,Mumbai,Engineering,QA Engineer,Bachelor's,Full-time,2022-03-09,6.0,86178.0,3.3,0.0,3.0,5.0,Hybrid,On Leave,2.7,employee6@example.in
+EMP0732,Amit,Nair,Unknown,41.0,Bengaluru,Data,Data Engineer,Bachelor's,Intern,2016-12-13,13.0,95494.0,3.2,14.0,18.0,0.0,Unknown,Active,2.8,employee732@example.in
+EMP0466,Aarav,Iyer,Male,36.0,Ahmedabad,Product,Associate Product Manager,Master's,Full-time,2015-04-27,11.0,94121.0,2.7,15.0,31.0,12.0,Yes,Active,4.9,employee466@example.in
+EMP0098,Vihaan,Patel,Female,32.0,Kolkata,HR,Recruiter,Master's,Full-time,2022-12-21,5.0,64566.0,3.8,0.0,24.0,4.0,No,Active,4.6,employee98@example.in
+EMP0267,Neha,Joshi,Male,29.0,Unknown,Engineering,Engineering Manager,Bachelor's,Contract,2021-01-18,6.0,,3.4,6.0,34.0,6.0,Yes,Active,5.0,employee267@example.in
+EMP0358,Priya,Mehta,Female,22.0,Delhi,Operations,Operations Manager,Bachelor's,Full-time,2023-04-01,2.0,44382.0,2.8,0.0,28.0,4.0,No,On Leave,3.4,employee358@example.in
+EMP0869,Aarav,Kumar,Male,42.0,Bengaluru,HR,Recruiter,Bachelor's,Full-time,2017-11-21,10.0,70427.0,3.4,21.0,24.0,14.0,Unknown,Active,4.8,employee869@example.in
+EMP0799,Aisha,Verma,Male,30.0,Mumbai,Engineering,QA Engineer,Bachelor's,Full-time,2020-02-03,6.0,93391.0,3.6,0.0,8.0,3.0,No,Active,0.0,employee799@example.in
+EMP0381,Ishaan,Patel,Female,,Nagpur,Marketing,Marketing Executive,Unknown,Full-time,2022-06-24,7.0,77572.0,3.7,11.0,37.0,10.0,No,Active,2.6,employee381@example.in
+EMP0632,Ishita,Shah,Male,26.0,Hyderabad,Sales,Sales Executive,Master's,Full-time,2017-02-14,7.0,68547.0,,11.0,15.0,3.0,No,Active,4.0,employee632@example.in
+EMP0382,Meera,Gupta,Male,32.0,Nagpur,Sales,Sales Manager,Bachelor's,Full-time,2021-04-17,7.0,,2.9,26.0,18.0,6.0,Hybrid,Active,2.6,employee382@example.in
+EMP0491,Aarav,Iyer,Male,33.0,Jaipur,IT,System Administrator,Master's,Full-time,2020-05-22,5.0,61535.0,3.6,15.0,19.0,6.0,No,Active,4.8,Unknown
+EMP0119,Vihaan,Verma,Male,35.0,Pune,Sales,Unknown,Master's,Full-time,2017-10-22,11.0,85538.0,3.3,7.0,40.0,9.0,No,Active,3.7,employee119@example.in
+EMP0901,Karan,Shah,Female,31.0,Pune,Operations,Operations Executive,Bachelor's,Full-time,2012-07-11,13.0,85270.0,3.0,11.0,15.0,9.0,No,Active,5.0,employee901@example.in
+EMP0251,Ishita,Shah,Male,30.0,Hyderabad,Sales,Sales Manager,Diploma,Full-time,2025-06-26,0.0,47117.0,3.7,25.0,14.0,20.0,No,Active,0.0,employee251@example.in
+EMP0524,Nikhil,Patel,Male,42.0,Unknown,Sales,Sales Executive,Master's,Full-time,2017-01-14,11.0,,3.6,13.0,31.0,18.0,No,Active,3.2,employee524@example.in
+EMP0010,Rahul,Rao,Female,35.0,Kochi,Marketing,Marketing Executive,Master's,Full-time,2013-03-02,14.0,,2.9,29.0,9.0,16.0,No,Resigned,3.8,employee10@example.in
+EMP0197,Sneha,Deshmukh,Male,32.0,Kolkata,Data,Data Analyst,Master's,Full-time,2024-02-08,2.0,78602.0,3.5,20.0,26.0,11.0,Hybrid,Resigned,4.2,employee197@example.in
+EMP0604,Krishna,Sharma,Male,29.0,Bengaluru,Marketing,Marketing Executive,Master's,Full-time,2025-05-07,2.0,53992.0,3.5,13.0,27.0,16.0,Yes,Active,3.6,employee604@example.in
+EMP0082,Vivaan,Gupta,Female,25.0,Unknown,Sales,Sales Manager,Master's,Full-time,2018-09-24,11.0,88464.0,4.1,0.0,26.0,14.0,Hybrid,Active,3.8,employee82@example.in
+EMP0784,Meera,Rao,Male,,Jaipur,Marketing,Marketing Executive,Diploma,Full-time,2014-06-16,14.0,93372.0,3.2,4.0,28.0,6.0,Hybrid,Active,5.0,employee784@example.in
+EMP0588,Vikram,Mehta,Female,,Indore,Engineering,Engineering Manager,Bachelor's,Intern,2020-10-21,4.0,86357.0,2.6,5.0,20.0,15.0,No,Resigned,1.9,employee588@example.in
+EMP0798,Rohan,Nair,Female,36.0,Bengaluru,Engineering,QA Engineer,Master's,Full-time,2014-07-03,10.0,117634.0,3.5,0.0,21.0,8.0,No,Resigned,3.0,employee798@example.in
+EMP0240,Saanvi,Deshmukh,Female,,Nagpur,Customer Support,Support Manager,PhD,Full-time,2016-01-15,11.0,72689.0,3.8,6.0,19.0,22.0,Hybrid,Active,3.3,employee240@example.in
+EMP0291,Sai,Deshmukh,Female,39.0,Jaipur,HR,HR Executive,Master's,Full-time,2015-08-05,14.0,,3.2,15.0,14.0,13.0,Hybrid,Active,4.6,employee291@example.in
+EMP0212,Aarav,Iyer,Male,37.0,Pune,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2015-04-07,13.0,78228.0,4.6,17.0,6.0,14.0,Yes,Active,4.2,employee212@example.in
+EMP0718,Vihaan,Rao,Male,21.0,Bengaluru,Sales,Account Manager,Bachelor's,Full-time,2017-09-16,7.0,68870.0,3.4,10.0,22.0,16.0,Yes,Active,2.4,employee718@example.in
+EMP0360,Priya,Joshi,Male,44.0,Jaipur,Finance,Finance Manager,Unknown,Full-time,2014-11-06,10.0,82346.0,3.0,18.0,16.0,8.0,Yes,Active,5.0,employee360@example.in
+EMP0450,Arjun,Kumar,Female,29.0,Chennai,Data,BI Analyst,Unknown,Full-time,2020-07-20,6.0,74992.0,3.7,14.0,24.0,12.0,No,Active,3.6,employee450@example.in
+EMP0228,Diya,Singh,Male,31.0,Ahmedabad,Customer Support,Support Associate,Bachelor's,Full-time,2017-11-24,0.0,63311.0,4.9,10.0,10.0,19.0,No,Active,3.4,employee228@example.in
+EMP0951,Aadhya,Shah,Female,26.0,Jaipur,Finance,Financial Analyst,Bachelor's,Full-time,2020-01-14,4.0,,2.9,10.0,16.0,18.0,No,Active,3.1,employee951@example.in
+EMP0947,Sai,Verma,Female,25.0,Pune,Unknown,Sales Executive,Bachelor's,Full-time,2023-05-03,6.0,75836.0,4.3,8.0,28.0,12.0,Hybrid,Active,4.4,employee947@example.in
+EMP0797,Kavya,Shah,Female,31.0,Mumbai,Marketing,Digital Marketing Specialist,Unknown,Full-time,2016-12-05,9.0,60863.0,3.5,3.0,18.0,15.0,Yes,Active,1.5,employee797@example.in
+EMP0502,Nikhil,Kulkarni,Female,,Kolkata,Engineering,QA Engineer,Diploma,Full-time,2022-08-25,2.0,85390.0,3.6,21.0,17.0,14.0,Yes,Active,5.0,employee502@example.in
+EMP0465,Nikhil,Nair,Male,29.0,Nagpur,Operations,Operations Manager,Master's,Full-time,2014-05-24,14.0,83048.0,3.8,19.0,16.0,5.0,Yes,Resigned,2.4,employee465@example.in
+EMP0363,Pooja,Sharma,Female,26.0,Bengaluru,Sales,Sales Manager,Master's,Full-time,Unknown,3.0,54521.0,4.1,5.0,27.0,11.0,Hybrid,Active,3.0,employee363@example.in
+EMP0469,Nikhil,Reddy,Male,26.0,Hyderabad,Product,Associate Product Manager,Master's,Full-time,2021-02-07,7.0,78726.0,4.0,11.0,28.0,11.0,Yes,Active,3.5,employee469@example.in
+EMP0936,Diya,Iyer,Male,26.0,Unknown,Engineering,Engineering Manager,Bachelor's,Full-time,2020-07-02,6.0,96665.0,3.2,2.0,37.0,8.0,No,Active,0.0,employee936@example.in
+EMP0429,Ishaan,Patel,Male,25.0,Kochi,Unknown,Associate Product Manager,Bachelor's,Full-time,2024-12-26,2.0,66236.0,4.0,17.0,23.0,12.0,Hybrid,Active,4.7,employee429@example.in
+EMP0008,Riya,Gupta,Male,25.0,Pune,HR,Unknown,Bachelor's,Full-time,2020-09-03,4.0,53498.0,2.6,6.0,8.0,10.0,No,Active,3.3,employee8@example.in
+EMP0156,Saanvi,Patel,Male,29.0,Delhi,Sales,Sales Executive,Master's,Full-time,2017-08-22,9.0,73430.0,4.5,13.0,12.0,11.0,Hybrid,Active,2.8,employee156@example.in
+EMP0542,Meera,Deshmukh,Male,,Nagpur,Sales,Sales Executive,Bachelor's,Full-time,2015-10-07,14.0,100943.0,3.1,11.0,32.0,14.0,Hybrid,Unknown,2.8,employee542@example.in
+EMP0441,Sneha,Mehta,Female,26.0,Chennai,Engineering,QA Engineer,Master's,Full-time,2025-11-22,2.0,77462.0,2.9,12.0,19.0,19.0,Hybrid,Active,5.0,employee441@example.in
+EMP0483,Rahul,Sharma,Female,32.0,Hyderabad,Sales,Sales Manager,Bachelor's,Full-time,2012-02-11,14.0,,2.6,22.0,17.0,3.0,Hybrid,Active,1.3,employee483@example.in
+EMP0423,Sneha,Deshmukh,Female,23.0,Indore,Data,Data Engineer,Unknown,Full-time,2020-03-21,6.0,94346.0,3.3,15.0,30.0,5.0,Hybrid,Active,3.3,employee423@example.in
+EMP0779,Aarav,Gupta,Male,31.0,Kolkata,Finance,Financial Analyst,Master's,Full-time,2020-12-21,7.0,76414.0,,26.0,17.0,6.0,Yes,Active,3.8,employee779@example.in
+EMP0677,Priya,Kulkarni,Male,,Nagpur,Sales,Sales Manager,Bachelor's,Full-time,2014-12-26,12.0,92886.0,3.6,18.0,16.0,15.0,Hybrid,Active,1.3,employee950@example.in
+EMP0335,Amit,Verma,Female,32.0,Jaipur,Engineering,QA Engineer,Bachelor's,Full-time,2017-01-02,8.0,99759.0,4.3,15.0,0.0,15.0,No,Active,4.9,employee335@example.in
+EMP0577,Kavya,Mehta,Female,32.0,Unknown,HR,HR Executive,Bachelor's,Contract,2021-03-07,3.0,54582.0,4.2,5.0,0.0,13.0,Yes,On Leave,4.6,employee577@example.in
+EMP0935,Ira,Kulkarni,Male,27.0,Kochi,Operations,Operations Manager,Bachelor's,Intern,2020-07-20,9.0,73088.0,3.6,18.0,0.0,21.0,Hybrid,Active,3.5,employee935@example.in
+EMP0568,Vihaan,Reddy,Female,28.0,Hyderabad,Product,Product Manager,Bachelor's,Full-time,2023-12-21,4.0,87055.0,3.2,10.0,0.0,11.0,Yes,Active,3.9,employee568@example.in
+EMP0595,Priya,Nair,Female,37.0,Pune,Engineering,Software Engineer,Master's,Full-time,2019-04-20,6.0,72133.0,3.9,22.0,22.0,2.0,Hybrid,Active,2.9,employee595@example.in
+EMP0531,Pooja,Rao,Male,33.0,Jaipur,Marketing,Marketing Executive,Bachelor's,Contract,2018-10-24,8.0,76793.0,2.5,16.0,28.0,11.0,Hybrid,Active,3.3,employee531@example.in
+EMP0582,Ananya,Reddy,Female,21.0,Chennai,Data,Data Engineer,Bachelor's,Full-time,2016-02-11,10.0,94340.0,3.7,0.0,29.0,17.0,Yes,Active,3.3,employee582@example.in
+EMP0708,Vikram,Kulkarni,Female,37.0,Kolkata,Marketing,Digital Marketing Specialist,Master's,Full-time,2012-07-04,14.0,85686.0,2.4,9.0,18.0,0.0,Hybrid,Active,5.0,employee708@example.in
+EMP0449,Aadhya,Gupta,Male,,Pune,Sales,Account Manager,Master's,Full-time,2022-06-12,6.0,58750.0,2.4,24.0,22.0,14.0,Hybrid,Active,2.3,employee449@example.in
+EMP0454,Vikram,Rao,Male,34.0,Bengaluru,Operations,Operations Executive,Bachelor's,Full-time,2015-02-07,14.0,84524.0,4.0,9.0,31.0,15.0,Yes,Active,3.8,employee454@example.in
+EMP0229,Meera,Kulkarni,Female,32.0,Delhi,Product,Product Manager,Bachelor's,Full-time,Unknown,9.0,106058.0,4.0,5.0,23.0,8.0,Hybrid,Active,3.6,employee229@example.in
+EMP0353,Vikram,Sharma,Female,28.0,Hyderabad,Sales,Sales Manager,Master's,Full-time,2016-06-01,13.0,75862.0,3.8,6.0,15.0,11.0,No,Active,2.5,employee353@example.in
+EMP0729,Reyansh,Nair,Male,37.0,Ahmedabad,Finance,Finance Manager,Bachelor's,Full-time,2012-06-03,17.0,101060.0,2.9,8.0,27.0,17.0,Yes,Active,3.1,employee729@example.in
+EMP0213,Vikram,Singh,Male,30.0,Nagpur,Engineering,QA Engineer,Master's,Full-time,2017-04-12,11.0,76359.0,4.8,12.0,17.0,13.0,No,Active,3.7,employee213@example.in
+EMP0080,Reyansh,Nair,Female,32.0,Chennai,Sales,Sales Manager,Master's,Full-time,2019-03-22,10.0,83856.0,4.7,15.0,24.0,25.0,Hybrid,Active,3.9,employee80@example.in
+EMP0149,Riya,Deshmukh,Female,21.0,Kolkata,Marketing,Marketing Executive,Bachelor's,Full-time,2018-11-01,6.0,56176.0,4.3,19.0,0.0,13.0,Hybrid,Active,3.0,employee149@example.in
+EMP0303,Sai,Kulkarni,Female,30.0,Pune,Data,Data Scientist,Master's,Full-time,2014-09-02,15.0,105789.0,2.9,0.0,38.0,13.0,No,Active,3.5,employee303@example.in
+EMP0629,Krishna,Iyer,Male,29.0,Ahmedabad,Customer Support,Support Associate,Bachelor's,Full-time,2013-07-07,15.0,86098.0,,13.0,2.0,9.0,Hybrid,Active,4.2,employee629@example.in
+EMP0778,Amit,Reddy,Female,38.0,Bengaluru,Product,Associate Product Manager,Bachelor's,Full-time,2022-08-05,6.0,78770.0,3.3,18.0,1.0,12.0,Yes,Active,3.0,employee778@example.in
+EMP0507,Aadhya,Kulkarni,Female,31.0,Pune,Sales,Account Manager,Master's,Full-time,2018-05-22,6.0,64937.0,2.4,0.0,14.0,6.0,Yes,Active,2.9,employee507@example.in
+EMP0343,Nikhil,Deshmukh,Female,29.0,Unknown,Customer Support,Support Manager,Master's,Full-time,2013-02-23,11.0,70074.0,,7.0,37.0,10.0,Yes,Active,5.0,employee343@example.in
+EMP0486,Myra,Kumar,Female,29.0,Pune,Sales,Account Manager,Master's,Contract,2023-09-22,2.0,46747.0,4.2,14.0,7.0,11.0,Yes,On Leave,4.0,employee486@example.in
+EMP0712,Rahul,Kumar,Male,34.0,Kolkata,Sales,Sales Executive,Diploma,Full-time,2025-06-01,3.0,54320.0,3.4,11.0,33.0,12.0,Hybrid,Active,2.8,employee712@example.in
+EMP0134,Priya,Kulkarni,Female,22.0,Hyderabad,Data,Data Analyst,Master's,Full-time,2025-11-01,0.0,74856.0,4.2,0.0,17.0,0.0,No,Active,2.4,employee134@example.in
+EMP0704,Rahul,Kumar,Female,31.0,Jaipur,Customer Support,Support Associate,Diploma,Full-time,2016-02-14,8.0,59638.0,5.0,8.0,21.0,26.0,No,Active,2.6,employee704@example.in
+EMP0312,Meera,Verma,Male,27.0,Kochi,Product,Product Analyst,Diploma,Full-time,2024-10-25,3.0,111990.0,,18.0,11.0,15.0,Hybrid,Active,3.6,employee312@example.in
+EMP0723,Meera,Joshi,Male,32.0,Nagpur,Engineering,QA Engineer,Bachelor's,Contract,2021-07-25,0.0,91784.0,3.4,12.0,15.0,9.0,No,Active,3.4,employee723@example.in
+EMP0630,Krishna,Rao,Female,38.0,Mumbai,Operations,Operations Executive,Bachelor's,Full-time,2022-03-18,2.0,,2.4,8.0,30.0,14.0,Hybrid,Active,4.0,employee630@example.in
+EMP0001,Pooja,Nair,Male,37.0,Indore,Operations,Operations Analyst,Unknown,Full-time,2018-11-13,8.0,50260.0,4.0,0.0,0.0,17.0,No,Active,3.8,employee1@example.in
+EMP0317,Karan,Verma,Female,38.0,Indore,Engineering,Software Engineer,Master's,Full-time,2013-09-15,13.0,129517.0,2.8,12.0,34.0,22.0,Yes,Resigned,4.0,employee317@example.in
+EMP0707,Vikram,Iyer,Male,31.0,Kochi,Data,Data Analyst,Master's,Full-time,2023-07-18,2.0,59642.0,2.2,15.0,19.0,16.0,No,Active,4.4,employee707@example.in
+EMP0548,Saanvi,Singh,Female,32.0,Jaipur,Finance,Accountant,Bachelor's,Full-time,2020-08-26,8.0,56322.0,,3.0,20.0,7.0,No,Resigned,3.1,employee548@example.in
+EMP0873,Riya,Joshi,Female,35.0,Nagpur,Operations,Operations Executive,Bachelor's,Part-time,2025-08-25,3.0,44273.0,3.6,15.0,23.0,13.0,Unknown,Active,0.0,employee873@example.in
+EMP0533,Vihaan,Joshi,Male,26.0,Ahmedabad,Sales,Sales Executive,Bachelor's,Contract,2017-09-13,8.0,,1.8,9.0,13.0,17.0,Hybrid,Active,2.3,employee533@example.in
+EMP0478,Ananya,Joshi,Male,34.0,Delhi,Sales,Sales Manager,Master's,Full-time,2017-03-07,11.0,,2.9,23.0,3.0,15.0,Hybrid,Active,4.1,employee478@example.in
+EMP0405,Ananya,Iyer,Female,26.0,Chennai,Sales,Sales Executive,Unknown,Full-time,2024-11-05,1.0,52378.0,4.7,9.0,21.0,0.0,Yes,Resigned,4.4,employee405@example.in
+EMP0173,Ishaan,Shah,Male,27.0,Delhi,Marketing,Digital Marketing Specialist,Bachelor's,Contract,2016-12-14,13.0,94486.0,2.6,16.0,13.0,21.0,Hybrid,Active,3.8,employee173@example.in
+EMP0126,Pooja,Rao,Female,28.0,Chennai,Operations,Operations Manager,Bachelor's,Full-time,2020-12-11,7.0,65313.0,,12.0,19.0,13.0,No,Active,3.5,employee126@example.in
+EMP0395,Diya,Kulkarni,Male,42.0,Ahmedabad,Operations,Operations Executive,Bachelor's,Full-time,2023-12-06,3.0,52867.0,2.9,14.0,14.0,9.0,No,Active,3.3,employee395@example.in
+EMP0421,Ishita,Nair,Male,31.0,Jaipur,Engineering,Engineering Manager,Master's,Full-time,2017-02-08,11.0,124886.0,4.5,15.0,27.0,1.0,Hybrid,Active,3.7,employee421@example.in
+EMP0553,Nikhil,Joshi,Female,32.0,Pune,Product,Product Manager,Diploma,Full-time,2017-10-27,9.0,86644.0,2.2,23.0,0.0,11.0,Yes,Active,3.5,employee553@example.in
+EMP0904,Ishaan,Iyer,Male,30.0,Bengaluru,Sales,Sales Manager,Diploma,Full-time,2014-09-12,12.0,74905.0,3.4,11.0,11.0,15.0,Hybrid,Active,3.8,employee904@example.in
+EMP0091,Krishna,Reddy,Male,35.0,Delhi,Data,BI Analyst,Master's,Intern,2017-06-17,12.0,,3.2,10.0,13.0,17.0,Yes,Active,1.6,employee91@example.in
+EMP0940,Pooja,Kulkarni,Male,34.0,Chennai,Sales,Account Manager,Master's,Full-time,2012-04-05,15.0,100559.0,3.8,8.0,0.0,8.0,Hybrid,Active,2.4,employee940@example.in
+EMP0182,Sai,Kulkarni,Male,,Unknown,Sales,Unknown,Bachelor's,Contract,2014-07-03,14.0,90299.0,3.2,21.0,19.0,24.0,Yes,Active,3.5,employee182@example.in
+EMP0275,Ishaan,Gupta,Male,27.0,Chennai,Sales,Sales Executive,Bachelor's,Full-time,2019-10-12,9.0,85484.0,2.9,7.0,34.0,0.0,Hybrid,Active,4.0,employee275@example.in
+EMP0896,Vivaan,Shah,Male,,Nagpur,Data,BI Analyst,Bachelor's,Full-time,2025-01-07,3.0,76285.0,4.2,25.0,0.0,19.0,No,Active,4.0,employee896@example.in
+EMP0070,Aisha,Kulkarni,Male,21.0,Bengaluru,Sales,Sales Executive,Bachelor's,Full-time,2024-01-16,5.0,46400.0,,31.0,36.0,9.0,Yes,Active,0.0,employee70@example.in
+EMP0292,Priya,Mehta,Male,31.0,Ahmedabad,Marketing,Marketing Executive,Bachelor's,Full-time,2014-08-25,15.0,,1.9,12.0,18.0,12.0,Hybrid,Active,4.2,employee292@example.in
+EMP0132,Neha,Rao,Non-binary,34.0,Kolkata,Marketing,Marketing Executive,Bachelor's,Full-time,2024-06-16,5.0,53679.0,3.4,12.0,17.0,8.0,Unknown,Active,2.8,employee132@example.in
+EMP0301,Amit,Mehta,Male,37.0,Jaipur,Operations,Operations Analyst,Diploma,Full-time,2017-11-02,8.0,57997.0,2.9,12.0,17.0,10.0,Hybrid,Active,3.5,employee301@example.in
+EMP0425,Vikram,Mehta,Female,32.0,Delhi,Sales,Sales Manager,Master's,Full-time,2021-03-11,3.0,48882.0,3.3,8.0,14.0,24.0,No,Active,5.0,employee425@example.in
+EMP0327,Riya,Kumar,Male,34.0,Delhi,Operations,Operations Manager,Bachelor's,Full-time,2016-08-12,13.0,96657.0,2.9,9.0,0.0,10.0,Hybrid,Active,3.8,employee327@example.in
+EMP0145,Myra,Shah,Male,38.0,Chennai,Sales,Sales Manager,Bachelor's,Full-time,2025-10-22,1.0,3200000.0,2.7,14.0,27.0,11.0,Hybrid,Active,2.6,employee145@example.in
+EMP0424,Sneha,Verma,Female,31.0,Ahmedabad,Engineering,Software Engineer,Bachelor's,Full-time,2025-02-23,0.0,73026.0,3.3,13.0,6.0,10.0,Yes,On Leave,3.6,employee424@example.in
+EMP0581,Riya,Reddy,Female,24.0,Nagpur,IT,System Administrator,Bachelor's,Full-time,2016-09-01,11.0,92426.0,4.5,17.0,24.0,5.0,Unknown,Active,5.0,employee581@example.in
+EMP0136,Aisha,Patel,Male,27.0,Ahmedabad,Engineering,Senior Software Engineer,Bachelor's,Full-time,2015-04-23,11.0,130472.0,3.6,15.0,21.0,15.0,No,Active,2.1,employee136@example.in
+EMP0451,Kavya,Deshmukh,Male,32.0,Unknown,Operations,Operations Manager,Bachelor's,Contract,2020-08-23,4.0,56551.0,2.9,14.0,30.0,14.0,No,Active,3.0,employee451@example.in
+EMP0165,Reyansh,Patel,Female,28.0,Bengaluru,Operations,Operations Executive,Bachelor's,Part-time,2018-10-19,7.0,47872.0,3.2,10.0,0.0,0.0,Yes,Active,3.9,employee165@example.in
+EMP0029,Kavya,Deshmukh,Female,29.0,Jaipur,Data,Data Analyst,Master's,Full-time,2020-03-12,6.0,79121.0,,32.0,20.0,19.0,Hybrid,Resigned,3.4,employee29@example.in
+EMP0774,Krishna,Kumar,Male,34.0,Nagpur,Engineering,Senior Software Engineer,Bachelor's,Intern,2025-07-21,0.0,70277.0,3.5,9.0,33.0,0.0,No,Active,3.2,employee774@example.in
+EMP0194,Ishaan,Iyer,Unknown,31.0,Chennai,Data,Data Analyst,Bachelor's,Contract,2025-10-08,1.0,56668.0,3.6,24.0,13.0,13.0,Yes,Active,0.0,employee194@example.in
+EMP0389,Kavya,Gupta,Male,33.0,Unknown,Product,Associate Product Manager,Master's,Full-time,2024-01-08,2.0,93507.0,4.3,0.0,15.0,10.0,Yes,Active,2.2,employee389@example.in
+EMP0853,Riya,Shah,Female,36.0,Indore,Finance,Accountant,Master's,Contract,2022-12-18,4.0,63464.0,2.8,27.0,25.0,3.0,Yes,Active,4.9,employee853@example.in
+EMP0170,Ira,Shah,Female,29.0,Nagpur,Marketing,Marketing Executive,Master's,Intern,2021-07-01,3.0,63092.0,3.5,9.0,9.0,4.0,Hybrid,Active,5.0,employee170@example.in
+EMP0706,Priya,Kulkarni,Male,33.0,Chennai,Data,Data Analyst,Bachelor's,Contract,2017-06-27,8.0,71389.0,,19.0,13.0,6.0,Hybrid,Active,2.8,employee706@example.in
+EMP0141,Rahul,Kumar,Male,24.0,Ahmedabad,Data,Data Scientist,Bachelor's,Full-time,2025-12-15,2.0,64195.0,2.8,18.0,6.0,10.0,Unknown,Active,3.2,employee141@example.in
+EMP0174,Vivaan,Rao,Female,26.0,Ahmedabad,Engineering,Engineering Manager,Bachelor's,Full-time,2020-12-23,5.0,95543.0,4.0,18.0,20.0,5.0,Hybrid,Active,4.3,employee174@example.in
+EMP0007,Neha,Gupta,Female,32.0,Hyderabad,Data,BI Analyst,Master's,Full-time,2025-09-06,0.0,49265.0,3.7,0.0,12.0,4.0,Hybrid,Active,3.7,employee7@example.in
+EMP0746,Riya,Shah,Male,43.0,Indore,Engineering,Engineering Manager,Bachelor's,Full-time,2014-01-18,13.0,118054.0,3.8,10.0,25.0,4.0,Hybrid,Active,4.2,employee746@example.in
+EMP0479,Ishaan,Kumar,Male,30.0,Mumbai,Data,Data Analyst,Bachelor's,Full-time,2024-07-06,1.0,72686.0,3.3,0.0,20.0,20.0,Hybrid,Active,4.2,employee479@example.in
+EMP0074,Aadhya,Patel,Male,38.0,Ahmedabad,IT,System Administrator,Bachelor's,Intern,2012-04-14,13.0,84791.0,3.5,14.0,10.0,12.0,No,Active,0.0,employee74@example.in
+EMP0911,Priya,Kumar,Female,35.0,Chennai,Operations,Operations Manager,Bachelor's,Full-time,2024-05-01,1.0,36010.0,3.7,10.0,17.0,14.0,Hybrid,Active,2.4,employee911@example.in
+EMP0814,Karan,Verma,Female,30.0,Pune,Finance,Accountant,Bachelor's,Full-time,2015-02-08,10.0,84947.0,4.2,0.0,21.0,18.0,No,Active,4.3,employee814@example.in
+EMP0239,Kavya,Joshi,Unknown,37.0,Mumbai,Data,Data Scientist,Master's,Contract,2021-06-15,5.0,84432.0,4.5,19.0,14.0,12.0,Hybrid,Active,2.3,employee239@example.in
+EMP0146,Saanvi,Gupta,Male,,Indore,Engineering,Engineering Manager,Bachelor's,Full-time,2023-08-26,5.0,75949.0,2.8,8.0,18.0,16.0,No,Active,1.8,employee146@example.in
+EMP0793,Sneha,Verma,Male,38.0,Kolkata,Sales,Account Manager,Bachelor's,Full-time,2016-05-27,13.0,68191.0,3.3,7.0,0.0,16.0,Hybrid,Terminated,2.8,employee793@example.in
+EMP0235,Vihaan,Mehta,Female,34.0,Nagpur,Finance,Accountant,Master's,Full-time,2019-07-21,9.0,86923.0,3.4,6.0,41.0,11.0,Yes,Active,4.4,employee235@example.in
+EMP0221,Kavya,Nair,Female,32.0,Kochi,Engineering,QA Engineer,Bachelor's,Full-time,2014-04-06,10.0,96020.0,2.8,18.0,22.0,14.0,Hybrid,Active,4.1,employee221@example.in
+EMP0823,Priya,Shah,Female,27.0,Nagpur,Operations,Operations Executive,PhD,Full-time,2013-02-03,11.0,65590.0,4.8,18.0,16.0,15.0,Yes,Resigned,4.8,employee924@example.in
+EMP0501,Aisha,Rao,Male,,Bengaluru,Engineering,Software Engineer,Bachelor's,Full-time,2016-04-05,10.0,93159.0,3.9,12.0,1.0,17.0,Hybrid,Active,4.1,employee501@example.in
+EMP0133,Vikram,Joshi,Male,31.0,Bengaluru,Operations,Operations Analyst,Bachelor's,Full-time,2023-01-06,4.0,54294.0,2.5,24.0,8.0,6.0,Hybrid,Active,2.7,employee133@example.in
+EMP0208,Arjun,Verma,Female,26.0,Hyderabad,Data,Data Analyst,Master's,Full-time,2022-09-21,7.0,73469.0,4.2,10.0,23.0,10.0,Hybrid,On Leave,2.4,employee208@example.in
+EMP0775,Riya,Patel,Male,33.0,Nagpur,Marketing,Digital Marketing Specialist,Bachelor's,Contract,2021-11-05,7.0,77830.0,3.3,10.0,23.0,0.0,Yes,Active,3.0,employee775@example.in
+EMP0186,Rahul,Shah,Female,33.0,Ahmedabad,Engineering,Software Engineer,Bachelor's,Contract,2019-07-21,7.0,92152.0,3.7,6.0,21.0,15.0,No,Active,2.9,employee186@example.in
+EMP0042,Neha,Verma,Male,27.0,Mumbai,Customer Support,Support Manager,Master's,Full-time,2024-12-12,1.0,,4.1,0.0,9.0,8.0,Yes,Active,2.7,employee42@example.in
+EMP0697,Krishna,Singh,Male,24.0,Hyderabad,Operations,Operations Manager,Bachelor's,Full-time,2015-09-07,11.0,72509.0,3.9,21.0,36.0,8.0,Yes,Active,3.5,employee697@example.in
+EMP0109,Riya,Verma,Male,21.0,Bengaluru,IT,IT Support Engineer,Master's,Full-time,2019-12-12,7.0,77115.0,4.5,4.0,15.0,15.0,No,Active,3.9,employee109@example.in
+EMP0589,Ishaan,Iyer,Female,40.0,Pune,Sales,Account Manager,Master's,Full-time,2017-04-13,0.0,92514.0,3.0,23.0,7.0,8.0,Yes,Active,2.9,employee589@example.in
+EMP0057,Vihaan,Singh,Male,36.0,Jaipur,Data,BI Analyst,Bachelor's,Full-time,2012-08-06,0.0,123090.0,1.3,15.0,0.0,3.0,Yes,Resigned,2.5,employee57@example.in
+EMP0406,Sai,Kulkarni,Male,29.0,Indore,Engineering,Engineering Manager,Bachelor's,Full-time,2023-12-09,6.0,101614.0,3.4,3.0,20.0,12.0,Yes,Active,3.6,employee406@example.in
+EMP0443,Neha,Reddy,Female,,Chennai,Data,Unknown,Master's,Full-time,2024-07-19,2.0,75718.0,4.4,18.0,8.0,1.0,Yes,Active,2.8,employee443@example.in
+EMP0758,Ishita,Mehta,Female,44.0,Bengaluru,Sales,Sales Manager,Master's,Full-time,2018-08-11,11.0,82022.0,5.0,9.0,9.0,0.0,Yes,Active,3.1,employee758@example.in
+EMP0525,Vikram,Kumar,Male,28.0,Nagpur,Sales,Sales Manager,Bachelor's,Full-time,2021-11-23,0.0,62971.0,3.0,27.0,22.0,14.0,Hybrid,Active,3.4,employee525@example.in
+EMP0025,Riya,Kumar,Male,28.0,Pune,Engineering,Software Engineer,Master's,Full-time,2024-04-23,0.0,66819.0,2.9,17.0,15.0,12.0,Hybrid,Active,3.4,employee25@example.in
+EMP0468,Saanvi,Deshmukh,Female,36.0,Bengaluru,Customer Support,Support Manager,Master's,Full-time,2018-06-26,6.0,57567.0,4.3,28.0,1.0,10.0,Hybrid,Active,3.5,employee468@example.in
+EMP0540,Vikram,Singh,Male,25.0,Indore,Customer Support,Support Specialist,Bachelor's,Full-time,2024-09-24,1.0,32711.0,2.9,19.0,27.0,19.0,Hybrid,Active,4.2,employee540@example.in
+EMP0532,Aadhya,Iyer,Male,34.0,Kolkata,Engineering,Software Engineer,Bachelor's,Full-time,2022-12-04,2.0,76462.0,2.9,19.0,3.0,7.0,Yes,Active,4.4,Unknown
+EMP0619,Ishita,Gupta,Male,28.0,Indore,Engineering,Senior Software Engineer,Bachelor's,Full-time,2023-09-27,4.0,69358.0,3.3,16.0,10.0,14.0,Hybrid,Active,3.8,employee619@example.in
+EMP0695,Neha,Nair,Male,26.0,Jaipur,Operations,Operations Executive,Bachelor's,Contract,2023-11-27,3.0,51757.0,2.5,3.0,10.0,10.0,Yes,Active,3.1,employee695@example.in
+EMP0927,Aadhya,Mehta,Male,40.0,Hyderabad,Engineering,Software Engineer,Master's,Full-time,2017-04-23,9.0,,2.1,10.0,21.0,11.0,Hybrid,Active,4.2,employee927@example.in
+EMP0339,Priya,Nair,Male,38.0,Mumbai,Finance,Accountant,Bachelor's,Full-time,2023-07-22,3.0,72978.0,4.4,17.0,40.0,13.0,No,Active,1.8,employee339@example.in
+EMP0052,Diya,Verma,Female,33.0,Kolkata,Engineering,Senior Software Engineer,Master's,Full-time,2017-03-03,9.0,101313.0,3.4,12.0,11.0,16.0,Yes,Active,0.0,employee52@example.in
+EMP0508,Priya,Iyer,Non-binary,33.0,Indore,Operations,Operations Executive,Bachelor's,Full-time,Unknown,11.0,,4.5,9.0,17.0,24.0,Hybrid,Active,4.1,employee508@example.in
+EMP0517,Rohan,Kulkarni,Unknown,36.0,Bengaluru,Operations,Operations Analyst,Master's,Contract,2012-10-18,16.0,101441.0,3.3,0.0,14.0,0.0,Hybrid,Active,0.0,employee517@example.in
+EMP0921,Aarav,Rao,Male,26.0,Jaipur,Operations,Operations Manager,Bachelor's,Intern,2023-12-03,1.0,35985.0,3.6,24.0,21.0,10.0,Hybrid,Active,0.0,employee921@example.in
+EMP0782,Neha,Iyer,Female,42.0,Delhi,Marketing,Digital Marketing Specialist,PhD,Full-time,2017-03-05,11.0,80133.0,,0.0,0.0,18.0,Hybrid,Active,2.7,employee782@example.in
+EMP0265,Krishna,Shah,Male,23.0,Pune,Data,Data Scientist,Diploma,Full-time,2025-05-07,0.0,63381.0,2.9,10.0,4.0,14.0,Hybrid,Terminated,2.9,employee265@example.in
+EMP0818,Pooja,Nair,Male,29.0,Kochi,Product,Associate Product Manager,Master's,Full-time,2016-05-08,9.0,106772.0,4.8,5.0,13.0,14.0,No,Active,2.7,employee818@example.in
+EMP0711,Ishita,Kumar,Female,26.0,Jaipur,Customer Support,Support Associate,Bachelor's,Full-time,2022-05-05,4.0,45766.0,3.2,8.0,8.0,15.0,No,Active,3.0,employee711@example.in
+EMP0683,Rohan,Joshi,Male,30.0,Delhi,Marketing,Digital Marketing Specialist,Master's,Full-time,2020-06-24,5.0,51992.0,3.4,0.0,0.0,6.0,Hybrid,Active,2.5,employee683@example.in
+EMP0833,Riya,Reddy,Male,30.0,Indore,HR,Recruiter,Bachelor's,Intern,2025-10-12,3.0,46492.0,4.7,17.0,22.0,10.0,No,Resigned,2.9,employee833@example.in
+EMP0519,Diya,Gupta,Female,35.0,Chennai,Sales,Sales Manager,Bachelor's,Full-time,2015-12-06,14.0,102109.0,3.0,1.0,12.0,0.0,Yes,Active,4.6,employee519@example.in
+EMP0448,Meera,Shah,Male,29.0,Mumbai,Data,Data Engineer,Unknown,Full-time,2015-12-15,10.0,,3.3,18.0,16.0,0.0,No,Active,3.8,employee448@example.in
+EMP0019,Ananya,Kumar,Female,31.0,Kolkata,Data,Data Engineer,Unknown,Contract,2017-11-13,10.0,96163.0,4.2,15.0,35.0,14.0,Hybrid,Active,3.6,employee19@example.in
+EMP0716,Neha,Reddy,Male,27.0,Kolkata,Engineering,Senior Software Engineer,Bachelor's,Full-time,2019-02-18,5.0,61729.0,3.3,0.0,6.0,11.0,Yes,Active,3.5,employee716@example.in
+EMP0484,Rohan,Rao,Male,26.0,Bengaluru,IT,IT Manager,Master's,Part-time,2024-09-09,1.0,40261.0,3.9,14.0,27.0,9.0,Hybrid,On Leave,2.1,employee484@example.in
+EMP0569,Krishna,Iyer,Female,30.0,Mumbai,Sales,Unknown,Master's,Full-time,2019-05-15,10.0,71843.0,,21.0,45.0,9.0,Hybrid,Active,2.9,employee569@example.in
+EMP0434,Karan,Deshmukh,Male,42.0,Delhi,Marketing,Digital Marketing Specialist,Diploma,Contract,2022-07-26,5.0,55271.0,3.4,0.0,23.0,0.0,No,Active,4.4,employee434@example.in
+EMP0368,Vihaan,Mehta,Male,21.0,Nagpur,Sales,Sales Manager,Bachelor's,Full-time,2024-06-12,1.0,42603.0,2.9,12.0,0.0,6.0,No,Active,1.8,employee368@example.in
+EMP0084,Aisha,Kulkarni,Male,36.0,Indore,Engineering,QA Engineer,Bachelor's,Full-time,2014-05-05,11.0,100890.0,,7.0,24.0,13.0,No,Active,4.0,employee84@example.in
+EMP0062,Reyansh,Gupta,Male,33.0,Unknown,Finance,Finance Manager,Bachelor's,Full-time,2024-01-09,4.0,39740.0,4.2,13.0,12.0,14.0,No,On Leave,4.4,employee62@example.in
+EMP0639,Vikram,Iyer,Female,34.0,Jaipur,Sales,Sales Executive,Bachelor's,Full-time,Unknown,6.0,,,5.0,13.0,12.0,Yes,Active,2.5,employee639@example.in
+EMP0273,Pooja,Joshi,Male,34.0,Bengaluru,Data,Data Engineer,Master's,Full-time,2018-05-19,8.0,77751.0,3.5,22.0,0.0,14.0,Hybrid,Active,2.0,employee273@example.in
+EMP0286,Vihaan,Singh,Female,38.0,Indore,Finance,Financial Analyst,Master's,Full-time,2015-02-19,13.0,92483.0,3.1,8.0,18.0,14.0,Hybrid,Active,3.1,employee286@example.in
+EMP0361,Kavya,Mehta,Female,35.0,Kolkata,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2018-02-23,7.0,59775.0,3.5,15.0,34.0,13.0,No,Active,2.5,employee361@example.in
+EMP0355,Arjun,Deshmukh,Male,27.0,Nagpur,Marketing,Marketing Executive,Bachelor's,Contract,2020-03-27,6.0,67868.0,3.4,0.0,30.0,8.0,No,Active,4.9,employee355@example.in
+EMP0457,Reyansh,Joshi,Male,38.0,Nagpur,Marketing,Marketing Manager,Bachelor's,Full-time,2016-10-22,10.0,69531.0,4.0,29.0,20.0,18.0,Hybrid,Active,3.5,employee457@example.in
+EMP0279,Aarav,Nair,Female,34.0,Hyderabad,Finance,Financial Analyst,Unknown,Full-time,2018-09-23,10.0,96948.0,3.5,7.0,11.0,8.0,No,Active,0.0,employee279@example.in
+EMP0013,Rahul,Singh,Male,23.0,Kolkata,Data,Data Engineer,Bachelor's,Full-time,2013-01-20,11.0,99835.0,2.5,12.0,13.0,10.0,Unknown,Active,4.7,employee13@example.in
+EMP0183,Aisha,Iyer,Male,,Jaipur,Data,Data Scientist,Master's,Part-time,2014-04-05,12.0,115717.0,3.4,0.0,0.0,17.0,Yes,Active,3.7,employee183@example.in
+EMP0369,Vikram,Reddy,Female,32.0,Delhi,Engineering,Unknown,Bachelor's,Contract,2021-06-20,6.0,86943.0,3.2,8.0,16.0,16.0,No,Active,2.6,employee369@example.in
+EMP0882,Vivaan,Kulkarni,Female,31.0,Indore,HR,HR Executive,Bachelor's,Full-time,2019-03-03,9.0,,2.8,6.0,10.0,16.0,Yes,Resigned,2.8,employee882@example.in
+EMP0616,Neha,Gupta,Male,35.0,Mumbai,Customer Support,Support Specialist,Bachelor's,Full-time,2021-10-13,5.0,48423.0,4.0,8.0,33.0,4.0,Yes,Active,2.6,employee616@example.in
+EMP0224,Myra,Nair,Female,24.0,Bengaluru,HR,HR Executive,Bachelor's,Full-time,2025-12-10,0.0,55319.0,3.4,21.0,27.0,14.0,No,Active,0.0,employee224@example.in
+EMP0573,Sai,Nair,Male,39.0,Indore,Customer Support,Support Specialist,Bachelor's,Full-time,2012-12-18,15.0,,,14.0,12.0,13.0,No,Active,3.4,employee573@example.in
+EMP0971,Krishna,Shah,Male,27.0,Mumbai,Engineering,Engineering Manager,Bachelor's,Full-time,2025-09-15,0.0,,2.6,12.0,28.0,0.0,No,On Leave,2.0,employee971@example.in
+EMP0654,Priya,Shah,Non-binary,31.0,Pune,Data,Unknown,Diploma,Part-time,2016-07-20,13.0,133997.0,4.1,21.0,18.0,1.0,Yes,Active,3.4,employee654@example.in
+EMP0546,Rahul,Mehta,Non-binary,40.0,Bengaluru,Unknown,Associate Product Manager,Bachelor's,Full-time,2013-02-05,11.0,97196.0,2.8,9.0,29.0,16.0,No,Active,3.7,employee546@example.in
+EMP0583,Sai,Patel,Female,21.0,Ahmedabad,Sales,Sales Executive,Bachelor's,Contract,2025-11-03,0.0,25091.0,3.5,13.0,19.0,17.0,Yes,Active,4.2,employee583@example.in
+EMP0634,Myra,Gupta,Female,,Pune,Product,Associate Product Manager,Bachelor's,Part-time,2015-01-13,9.0,101754.0,3.6,22.0,9.0,12.0,Yes,Active,3.8,employee634@example.in
+EMP0177,Ishita,Deshmukh,Female,31.0,Jaipur,IT,IT Support Engineer,Master's,Full-time,2021-06-13,7.0,,2.9,10.0,11.0,23.0,Hybrid,Active,3.3,employee177@example.in
+EMP0666,Priya,Joshi,Female,32.0,Ahmedabad,Engineering,Software Engineer,Bachelor's,Full-time,Unknown,14.0,118673.0,4.4,10.0,14.0,7.0,No,Active,3.3,employee666@example.in
+EMP0674,Karan,Kumar,Male,21.0,Nagpur,Sales,Sales Manager,Diploma,Full-time,2020-11-06,5.0,48000.0,3.7,16.0,11.0,12.0,No,Active,1.2,employee674@example.in
+EMP0586,Vikram,Iyer,Male,23.0,Pune,Operations,Operations Analyst,Master's,Full-time,2025-04-26,3.0,46172.0,2.4,6.0,14.0,12.0,No,Active,3.3,employee586@example.in
+EMP0874,Ananya,Kulkarni,Male,38.0,Kochi,Data,Data Scientist,Bachelor's,Full-time,2023-04-26,2.0,73507.0,3.1,18.0,20.0,14.0,Hybrid,Active,2.8,employee874@example.in
+EMP0394,Aisha,Mehta,Male,33.0,Chennai,HR,HR Manager,Bachelor's,Full-time,2018-04-11,11.0,76014.0,3.4,0.0,23.0,12.0,No,Active,3.0,employee394@example.in
+EMP0164,Arjun,Iyer,Female,34.0,Pune,Operations,Operations Manager,Bachelor's,Full-time,2014-10-17,15.0,97932.0,2.6,17.0,21.0,15.0,Yes,Resigned,2.0,employee164@example.in
+EMP0249,Vivaan,Singh,Male,37.0,Hyderabad,Customer Support,Support Associate,Diploma,Full-time,2014-02-17,15.0,,3.4,15.0,21.0,10.0,Yes,Terminated,4.4,employee249@example.in
+EMP0635,Saanvi,Gupta,Female,21.0,Kolkata,Data,Data Scientist,Master's,Contract,2017-04-20,9.0,104839.0,4.7,16.0,21.0,13.0,Hybrid,Active,1.3,employee635@example.in
+EMP0886,Riya,Joshi,Male,26.0,Kochi,Engineering,QA Engineer,Bachelor's,Full-time,2021-01-19,4.0,65989.0,3.4,6.0,15.0,10.0,Yes,Active,4.2,employee886@example.in
+EMP0670,Myra,Gupta,Male,31.0,Jaipur,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2017-06-01,11.0,69736.0,3.2,8.0,0.0,15.0,Yes,Active,2.8,employee670@example.in
+EMP0376,Krishna,Reddy,Male,26.0,Bengaluru,Operations,Operations Executive,Master's,Part-time,2022-10-11,6.0,68500.0,,0.0,23.0,18.0,Yes,Active,4.0,employee376@example.in
+EMP0413,Krishna,Mehta,Male,,Hyderabad,Marketing,Marketing Executive,Diploma,Full-time,2016-05-02,8.0,,3.5,0.0,26.0,12.0,Hybrid,Active,3.1,employee413@example.in
+EMP0075,Ananya,Mehta,Male,29.0,Jaipur,Customer Support,Support Associate,Master's,Full-time,2020-10-09,7.0,61396.0,4.1,24.0,10.0,13.0,No,Active,4.2,employee75@example.in
+EMP0114,Sneha,Singh,Male,29.0,Kochi,Product,Product Manager,Master's,Intern,2012-03-15,13.0,115998.0,3.8,0.0,29.0,0.0,No,Active,3.2,employee114@example.in
+EMP0599,Ira,Verma,Male,22.0,Bengaluru,Finance,Accountant,Master's,Full-time,2023-07-04,5.0,57527.0,4.1,12.0,9.0,5.0,Yes,Active,3.8,employee599@example.in
+EMP0962,Ishaan,Deshmukh,Female,35.0,Mumbai,Sales,Sales Manager,Bachelor's,Full-time,2023-10-21,6.0,70047.0,,0.0,30.0,14.0,No,Active,4.3,employee962@example.in
+EMP0391,Aadhya,Sharma,Female,33.0,Chennai,Sales,Sales Executive,Bachelor's,Full-time,2017-01-16,9.0,1200000.0,3.7,8.0,30.0,14.0,Yes,Resigned,3.2,employee391@example.in
+EMP0105,Sneha,Shah,Male,28.0,Hyderabad,Engineering,Senior Software Engineer,Bachelor's,Full-time,2021-02-17,6.0,77911.0,3.4,2.0,10.0,8.0,Yes,Active,3.4,employee105@example.in
+EMP0115,Priya,Joshi,Female,26.0,Ahmedabad,Operations,Operations Manager,Unknown,Full-time,2013-01-10,15.0,,3.9,0.0,13.0,7.0,Hybrid,Active,4.9,employee115@example.in
+EMP0418,Ananya,Rao,Female,23.0,Hyderabad,Sales,Account Manager,Bachelor's,Full-time,2021-05-15,5.0,56414.0,3.5,6.0,32.0,14.0,Hybrid,Active,3.6,employee418@example.in
+EMP0526,Aditya,Iyer,Male,39.0,Chennai,Customer Support,Support Manager,Bachelor's,Full-time,2012-07-25,15.0,85271.0,3.9,0.0,24.0,3.0,Yes,Active,4.8,employee526@example.in
+EMP0458,Ira,Mehta,Male,30.0,Jaipur,Marketing,Marketing Executive,Diploma,Full-time,2022-12-08,6.0,55489.0,2.1,6.0,2.0,13.0,Hybrid,Resigned,2.8,employee458@example.in
+EMP0410,Diya,Nair,Male,34.0,Hyderabad,IT,IT Manager,Bachelor's,Full-time,2025-12-12,0.0,43008.0,,12.0,0.0,10.0,No,Active,3.3,employee410@example.in
+EMP0093,Ishaan,Gupta,Unknown,34.0,Pune,Sales,Sales Manager,Bachelor's,Part-time,2019-01-19,8.0,55520.0,2.9,18.0,26.0,11.0,Hybrid,Active,2.8,employee93@example.in
+EMP0931,Vikram,Nair,Female,25.0,Pune,HR,Recruiter,Master's,Full-time,2018-09-08,6.0,49131.0,3.2,18.0,12.0,16.0,No,Active,2.9,employee931@example.in
+EMP0090,Amit,Iyer,Female,34.0,Kochi,Marketing,Marketing Executive,Bachelor's,Full-time,2022-03-13,5.0,47102.0,3.7,0.0,17.0,21.0,No,Active,4.0,employee90@example.in
+EMP0337,Karan,Patel,Female,35.0,Kolkata,Customer Support,Support Manager,Bachelor's,Full-time,2023-02-17,5.0,51467.0,3.5,15.0,20.0,10.0,No,Active,3.4,employee337@example.in
+EMP0156,Saanvi,Patel,Male,29.0,Delhi,Sales,Sales Executive,Master's,Full-time,2017-08-22,9.0,73430.0,4.5,13.0,12.0,11.0,Hybrid,Active,2.8,employee156@example.in
+EMP0922,Diya,Rao,Male,27.0,Nagpur,Marketing,Marketing Executive,Bachelor's,Full-time,2020-01-10,7.0,52101.0,2.7,1.0,20.0,20.0,Yes,On Leave,4.7,employee922@example.in
+EMP0934,Saanvi,Singh,Female,28.0,Mumbai,IT,IT Manager,Bachelor's,Part-time,2020-09-07,4.0,52214.0,,10.0,7.0,7.0,No,Active,3.2,employee934@example.in
+EMP0606,Reyansh,Nair,Male,25.0,Hyderabad,Marketing,Marketing Manager,Diploma,Full-time,2020-09-14,4.0,49850.0,3.1,5.0,28.0,0.0,Unknown,Active,3.9,employee606@example.in
+EMP0594,Rahul,Gupta,Male,34.0,Jaipur,Product,Product Manager,Bachelor's,Full-time,2013-08-19,13.0,111793.0,4.2,10.0,0.0,11.0,No,Active,2.9,employee594@example.in
+EMP0612,Aarav,Iyer,Female,37.0,Kochi,HR,HR Manager,Bachelor's,Contract,2013-06-05,13.0,87192.0,4.2,9.0,31.0,20.0,Hybrid,Active,3.3,employee612@example.in
+EMP0095,Karan,Reddy,Female,29.0,Kolkata,Engineering,QA Engineer,Bachelor's,Full-time,2019-07-12,9.0,94793.0,2.4,0.0,16.0,8.0,Hybrid,Active,3.8,employee95@example.in
+EMP0012,Nikhil,Patel,Female,,Kochi,Operations,Operations Analyst,Bachelor's,Full-time,2015-09-24,9.0,84664.0,4.4,4.0,24.0,10.0,No,Active,3.8,employee12@example.in
+EMP0397,Meera,Kulkarni,Male,34.0,Nagpur,Marketing,Digital Marketing Specialist,Master's,Full-time,2012-07-17,16.0,94103.0,3.3,6.0,15.0,9.0,Yes,Active,2.7,employee397@example.in
+EMP0534,Ishita,Verma,Male,24.0,Bengaluru,Marketing,Marketing Executive,Diploma,Full-time,2017-05-25,12.0,,2.3,27.0,28.0,10.0,Yes,Active,2.5,employee534@example.in
+EMP0044,Neha,Shah,Female,27.0,Hyderabad,Data,Data Engineer,Bachelor's,Full-time,2018-05-07,9.0,92188.0,3.6,18.0,6.0,6.0,Unknown,Active,4.0,employee44@example.in
+EMP0043,Vivaan,Gupta,Male,27.0,Pune,Marketing,Marketing Manager,Bachelor's,Full-time,2016-06-11,8.0,67498.0,3.9,11.0,25.0,6.0,Yes,Active,2.4,employee43@example.in
+EMP0330,Krishna,Joshi,Male,33.0,Kochi,Engineering,QA Engineer,Master's,Full-time,2021-08-15,8.0,98107.0,,14.0,24.0,5.0,Hybrid,Active,5.0,employee330@example.in
+EMP0168,Arjun,Verma,Male,27.0,Hyderabad,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2012-06-26,12.0,88862.0,,12.0,16.0,21.0,Hybrid,Active,5.0,employee168@example.in
+EMP0498,Neha,Mehta,Male,23.0,Mumbai,Unknown,Recruiter,Master's,Full-time,2021-11-24,4.0,53992.0,4.6,0.0,35.0,22.0,No,Active,3.2,employee498@example.in
+EMP0877,Pooja,Patel,Male,28.0,Nagpur,IT,System Administrator,Master's,Full-time,2023-12-24,2.0,60308.0,4.1,18.0,5.0,14.0,Yes,Active,3.3,employee877@example.in
+EMP0598,Aadhya,Nair,Female,36.0,Kochi,Data,BI Analyst,Master's,Part-time,2016-11-17,12.0,112177.0,2.9,0.0,18.0,18.0,No,Active,5.0,employee598@example.in
+EMP0757,Karan,Shah,Male,34.0,Chennai,Sales,Sales Executive,Bachelor's,Full-time,2014-01-20,11.0,79552.0,3.2,0.0,14.0,17.0,No,Active,3.6,employee757@example.in
+EMP0101,Vivaan,Gupta,Female,35.0,Pune,HR,Recruiter,Master's,Full-time,2018-05-21,8.0,61499.0,3.3,0.0,12.0,5.0,No,Active,5.0,employee101@example.in
+EMP0427,Riya,Joshi,Male,23.0,Nagpur,Sales,Sales Manager,Bachelor's,Part-time,2024-03-02,1.0,44667.0,3.9,13.0,0.0,20.0,No,Active,3.2,employee427@example.in
+EMP0179,Karan,Sharma,Female,38.0,Nagpur,Engineering,Engineering Manager,Bachelor's,Full-time,2025-10-08,0.0,42865.0,3.9,30.0,14.0,9.0,Hybrid,Active,3.0,employee179@example.in
+EMP0445,Rahul,Reddy,Female,31.0,Chennai,Data,Data Scientist,Unknown,Full-time,2021-11-07,7.0,91286.0,3.7,8.0,26.0,12.0,Hybrid,Active,3.8,employee445@example.in
+EMP0417,Priya,Iyer,Male,30.0,Pune,Product,Product Analyst,Bachelor's,Full-time,2017-03-18,9.0,106685.0,2.7,12.0,22.0,4.0,Hybrid,Active,3.3,employee417@example.in
+EMP0871,Karan,Deshmukh,Female,36.0,Kolkata,Engineering,Senior Software Engineer,Bachelor's,Full-time,2018-01-10,8.0,94698.0,3.7,5.0,17.0,15.0,Yes,Active,4.2,employee871@example.in
+EMP0883,Neha,Shah,Female,34.0,Jaipur,Engineering,Engineering Manager,Bachelor's,Full-time,2020-02-21,8.0,110742.0,,12.0,10.0,6.0,Hybrid,Active,4.2,employee883@example.in
+EMP0681,Riya,Kumar,Female,27.0,Bengaluru,Data,Data Engineer,Bachelor's,Part-time,Unknown,6.0,103860.0,3.0,17.0,0.0,13.0,Hybrid,Unknown,3.5,employee681@example.in
+EMP0178,Saanvi,Mehta,Female,40.0,Bengaluru,Operations,Operations Analyst,Bachelor's,Full-time,2020-02-07,9.0,72306.0,3.4,31.0,13.0,8.0,Yes,Active,4.2,employee178@example.in
+EMP0396,Nikhil,Gupta,Female,34.0,Bengaluru,Operations,Operations Manager,Bachelor's,Full-time,2019-09-14,5.0,61242.0,,12.0,8.0,3.0,Hybrid,Active,2.7,employee396@example.in
+EMP0799,Rohan,Deshmukh,Male,34.0,Bengaluru,Operations,Operations Analyst,Master's,Full-time,2023-03-27,5.0,68934.0,3.0,9.0,14.0,9.0,Hybrid,Active,2.4,employee912@example.in
+EMP0794,Rohan,Rao,Male,32.0,Unknown,HR,HR Manager,Master's,Full-time,2022-06-21,5.0,61948.0,2.6,11.0,19.0,2.0,Yes,Active,2.3,employee794@example.in
+EMP0961,Diya,Nair,Male,21.0,Ahmedabad,IT,System Administrator,Bachelor's,Full-time,2019-03-20,7.0,65652.0,3.5,4.0,18.0,20.0,Yes,Active,5.0,employee961@example.in
+EMP0685,Meera,Nair,Female,35.0,Pune,Sales,Sales Executive,Master's,Full-time,2016-06-16,9.0,,3.4,11.0,33.0,11.0,No,Active,0.0,employee685@example.in
+EMP0384,Arjun,Kulkarni,Female,38.0,Nagpur,Engineering,QA Engineer,Bachelor's,Full-time,2015-06-20,11.0,119128.0,3.3,12.0,35.0,20.0,Yes,Active,4.8,employee384@example.in
+EMP0957,Priya,Mehta,Female,38.0,Kolkata,Engineering,Senior Software Engineer,Bachelor's,Full-time,2025-03-04,3.0,67804.0,3.2,12.0,8.0,16.0,Hybrid,Active,2.0,Unknown
+EMP0752,Amit,Deshmukh,Male,22.0,Pune,Engineering,Unknown,Bachelor's,Full-time,2024-11-26,1.0,53751.0,3.2,19.0,17.0,20.0,No,Active,3.2,employee752@example.in
+EMP0258,Krishna,Mehta,Male,31.0,Nagpur,Engineering,Engineering Manager,Bachelor's,Full-time,2013-01-16,11.0,118444.0,4.5,20.0,23.0,7.0,Yes,Active,3.5,employee258@example.in
+EMP0539,Priya,Kumar,Male,36.0,Bengaluru,Data,Data Analyst,Master's,Full-time,2016-08-12,11.0,117321.0,5.0,15.0,10.0,5.0,Yes,Active,3.9,employee539@example.in
+EMP0336,Vikram,Verma,Female,21.0,Bengaluru,Operations,Operations Manager,Master's,Full-time,2023-05-20,1.0,46327.0,3.9,25.0,29.0,2.0,Hybrid,Active,2.1,employee336@example.in
+EMP0016,Rohan,Deshmukh,Female,28.0,Mumbai,Engineering,Software Engineer,Bachelor's,Full-time,2023-07-01,2.0,83115.0,3.2,13.0,12.0,14.0,Hybrid,Active,3.8,employee16@example.in
+EMP0325,Amit,Deshmukh,Male,37.0,Hyderabad,Finance,Accountant,Master's,Contract,2023-03-16,5.0,67199.0,3.8,0.0,30.0,15.0,Hybrid,Active,3.4,employee325@example.in
+EMP0759,Krishna,Verma,Female,35.0,Chennai,Sales,Sales Executive,Bachelor's,Full-time,2018-10-19,0.0,67104.0,3.2,0.0,3.0,3.0,Hybrid,Active,5.0,employee759@example.in
+EMP0223,Nikhil,Iyer,Unknown,25.0,Jaipur,Unknown,Data Analyst,Bachelor's,Full-time,2016-01-12,12.0,112617.0,4.3,0.0,11.0,11.0,Hybrid,Active,3.1,employee223@example.in
+EMP0180,Sneha,Patel,Female,22.0,Delhi,Sales,Sales Manager,Diploma,Full-time,Unknown,9.0,62177.0,3.0,17.0,4.0,7.0,Hybrid,Active,4.0,employee180@example.in
+EMP0984,Myra,Sharma,Female,34.0,Nagpur,HR,HR Executive,Master's,Full-time,2016-12-09,10.0,65350.0,4.2,4.0,38.0,12.0,Hybrid,Terminated,2.9,employee984@example.in
+EMP0023,Diya,Mehta,Female,38.0,Indore,Operations,Operations Analyst,Master's,Full-time,2018-02-04,6.0,67351.0,,8.0,19.0,18.0,Hybrid,Active,2.1,employee23@example.in
+EMP0357,Rohan,Kulkarni,Female,22.0,Bengaluru,Operations,Operations Executive,Bachelor's,Full-time,2015-10-05,10.0,81912.0,4.5,13.0,4.0,13.0,Hybrid,Active,4.0,employee357@example.in
+EMP0667,Kavya,Gupta,Female,27.0,Chennai,Data,Data Engineer,Master's,Full-time,2021-10-07,5.0,85388.0,3.1,7.0,17.0,9.0,No,Active,3.1,employee667@example.in
+EMP0862,Riya,Kumar,Unknown,25.0,Kochi,Customer Support,Support Specialist,Diploma,Full-time,2017-08-08,10.0,,,27.0,32.0,11.0,Yes,Active,3.6,employee862@example.in
+EMP0341,Meera,Rao,Male,32.0,Hyderabad,Engineering,Engineering Manager,Diploma,Full-time,2023-09-20,6.0,97400.0,3.0,21.0,4.0,1.0,Yes,Active,3.5,employee341@example.in
+EMP0432,Saanvi,Joshi,Female,29.0,Indore,Engineering,Software Engineer,Bachelor's,Contract,2015-12-23,13.0,,3.1,0.0,16.0,12.0,No,Active,2.9,employee432@example.in
+EMP0552,Ananya,Singh,Female,32.0,Kochi,Engineering,Unknown,Master's,Contract,2013-07-10,16.0,129188.0,2.0,11.0,6.0,11.0,Hybrid,Active,2.7,employee552@example.in
+EMP0834,Ishita,Singh,Male,33.0,Kolkata,HR,Recruiter,Bachelor's,Full-time,2022-09-18,7.0,59352.0,2.2,8.0,30.0,13.0,Yes,Active,2.4,employee834@example.in
+EMP0204,Riya,Gupta,Male,41.0,Delhi,HR,Recruiter,Master's,Full-time,2012-07-26,15.0,82320.0,4.0,0.0,32.0,10.0,Hybrid,Active,4.0,employee204@example.in
+EMP0631,Aditya,Singh,Male,39.0,Mumbai,Finance,Financial Analyst,Master's,Full-time,2016-02-07,0.0,83151.0,3.7,22.0,0.0,8.0,Yes,Active,3.4,employee631@example.in
+EMP0094,Ishaan,Sharma,Female,29.0,Delhi,Customer Support,Support Specialist,Bachelor's,Full-time,2015-08-21,14.0,80069.0,3.4,0.0,5.0,12.0,No,Terminated,3.8,employee94@example.in
+EMP0559,Riya,Mehta,Male,39.0,Chennai,Engineering,Software Engineer,Bachelor's,Full-time,2024-10-06,1.0,72092.0,3.9,14.0,11.0,13.0,No,Unknown,5.0,employee559@example.in
+EMP0069,Ira,Kulkarni,Male,21.0,Bengaluru,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2022-05-05,6.0,43386.0,4.1,20.0,19.0,0.0,Yes,Active,4.1,employee69@example.in
+EMP0623,Pooja,Verma,Male,30.0,Mumbai,HR,Recruiter,Bachelor's,Full-time,2024-07-27,0.0,36049.0,4.3,15.0,12.0,17.0,No,Unknown,3.8,employee623@example.in
+EMP0285,Ishaan,Sharma,Male,36.0,Bengaluru,Data,Data Engineer,Unknown,Full-time,2018-09-14,9.0,81905.0,2.8,14.0,18.0,4.0,No,On Leave,5.0,employee285@example.in
+EMP0845,Rahul,Kulkarni,Male,32.0,Jaipur,Product,Product Analyst,Master's,Contract,2020-02-18,9.0,114424.0,3.3,0.0,27.0,10.0,Yes,Active,4.8,employee845@example.in
+EMP0435,Diya,Iyer,Female,34.0,Hyderabad,Sales,Sales Manager,Master's,Full-time,2018-04-25,8.0,62078.0,,13.0,12.0,9.0,No,Active,3.1,employee435@example.in
+EMP0154,Sai,Rao,Male,35.0,Unknown,Engineering,Software Engineer,Bachelor's,Contract,2023-05-20,3.0,74256.0,3.6,16.0,9.0,22.0,No,Active,2.1,employee154@example.in
+EMP0076,Arjun,Mehta,Male,39.0,Bengaluru,Sales,Account Manager,Master's,Full-time,2013-07-23,12.0,850000.0,3.9,17.0,23.0,19.0,Hybrid,Active,3.8,employee76@example.in
+EMP0731,Amit,Iyer,Female,29.0,Pune,Marketing,Marketing Executive,Bachelor's,Full-time,2018-12-17,8.0,71070.0,3.3,5.0,21.0,10.0,No,Active,3.6,employee731@example.in
+EMP0447,Sneha,Kulkarni,Female,22.0,Kolkata,Data,Data Scientist,Master's,Full-time,2025-09-23,0.0,,2.1,19.0,0.0,9.0,Unknown,Active,3.7,employee447@example.in
+EMP0189,Vihaan,Verma,Male,37.0,Kochi,Product,Associate Product Manager,Bachelor's,Intern,2016-07-15,8.0,108604.0,3.5,17.0,21.0,7.0,Yes,Active,4.0,employee189@example.in
+EMP0272,Ishaan,Rao,Female,34.0,Pune,Sales,Account Manager,Master's,Full-time,2024-01-04,4.0,49217.0,3.5,17.0,22.0,11.0,Hybrid,Terminated,2.3,employee272@example.in
+EMP0237,Sneha,Iyer,Female,33.0,Jaipur,Unknown,Data Scientist,Bachelor's,Full-time,2021-10-11,7.0,90765.0,3.1,1.0,9.0,0.0,No,Active,4.6,employee237@example.in
+EMP0488,Aadhya,Verma,Female,,Mumbai,Customer Support,Support Specialist,Bachelor's,Full-time,2017-02-27,9.0,63032.0,4.6,3.0,24.0,13.0,No,Active,4.0,employee488@example.in
+EMP0118,Aarav,Verma,Female,,Jaipur,Marketing,Marketing Executive,Diploma,Full-time,2015-05-13,11.0,66704.0,3.5,7.0,0.0,10.0,No,Active,3.7,employee118@example.in
+EMP0944,Ishaan,Kulkarni,Male,30.0,Hyderabad,Data,BI Analyst,Bachelor's,Full-time,2014-07-26,13.0,103182.0,2.5,12.0,18.0,2.0,Unknown,Active,3.5,Unknown
+EMP0513,Neha,Rao,Non-binary,31.0,Kochi,Marketing,Marketing Manager,Bachelor's,Contract,2012-08-26,12.0,81477.0,2.7,29.0,12.0,9.0,Hybrid,Active,3.2,employee513@example.in
+EMP0826,Karan,Patel,Male,40.0,Delhi,Marketing,Marketing Manager,Bachelor's,Full-time,2019-02-25,9.0,73130.0,3.2,7.0,25.0,6.0,Hybrid,Active,3.3,employee826@example.in
+EMP0592,Kavya,Mehta,Male,25.0,Nagpur,HR,Recruiter,Master's,Full-time,2017-05-14,10.0,78390.0,4.0,10.0,3.0,14.0,Hybrid,Active,2.6,employee592@example.in
+EMP0127,Myra,Kulkarni,Female,34.0,Ahmedabad,Sales,Account Manager,Master's,Full-time,2015-09-27,11.0,100888.0,3.1,14.0,10.0,10.0,No,Active,0.0,employee127@example.in
+EMP0117,Pooja,Shah,Female,36.0,Jaipur,Customer Support,Support Manager,Master's,Full-time,2019-04-04,6.0,43062.0,3.2,6.0,22.0,13.0,Yes,Active,4.2,employee117@example.in
+EMP0474,Rohan,Reddy,Female,33.0,Hyderabad,Engineering,Senior Software Engineer,Bachelor's,Full-time,2022-12-07,3.0,76103.0,3.6,8.0,1.0,11.0,No,Active,3.3,employee474@example.in
+EMP0694,Ishaan,Deshmukh,Male,21.0,Kochi,Unknown,Support Specialist,PhD,Full-time,2024-08-21,1.0,38223.0,2.7,15.0,18.0,5.0,No,Active,0.0,employee694@example.in
+EMP0058,Neha,Kulkarni,Female,,Kochi,Engineering,QA Engineer,Master's,Full-time,2016-04-18,8.0,92972.0,,1.0,15.0,8.0,No,Active,3.2,employee58@example.in
+EMP0864,Vikram,Kulkarni,Female,33.0,Nagpur,Engineering,Senior Software Engineer,Master's,Full-time,2018-01-17,6.0,103426.0,4.3,7.0,10.0,7.0,No,Active,4.2,employee864@example.in
+EMP0913,Karan,Verma,Female,31.0,Ahmedabad,Data,BI Analyst,Bachelor's,Full-time,2016-06-01,9.0,91982.0,1.8,21.0,16.0,15.0,Yes,Active,3.5,employee913@example.in
+EMP0370,Saanvi,Singh,Female,29.0,Ahmedabad,Product,Product Analyst,Master's,Full-time,2019-08-12,10.0,107235.0,4.1,7.0,11.0,18.0,Hybrid,Active,4.2,employee370@example.in
+EMP0269,Ishaan,Deshmukh,Male,33.0,Delhi,Sales,Unknown,Bachelor's,Contract,2016-10-18,11.0,92255.0,3.2,0.0,7.0,13.0,No,Active,4.4,employee269@example.in
+EMP0047,Priya,Patel,Male,40.0,Nagpur,Engineering,Engineering Manager,Bachelor's,Full-time,2022-09-19,7.0,108936.0,3.7,0.0,4.0,11.0,Yes,Terminated,4.3,employee47@example.in
+EMP0350,Aarav,Joshi,Female,32.0,Pune,Operations,Operations Manager,Master's,Full-time,2021-09-26,8.0,56022.0,4.2,9.0,17.0,11.0,Hybrid,On Leave,3.8,employee350@example.in
+EMP0196,Rohan,Reddy,Female,29.0,Mumbai,HR,HR Executive,Master's,Full-time,2016-11-24,12.0,78184.0,3.7,11.0,13.0,12.0,Hybrid,Active,0.0,employee196@example.in
+EMP0404,Meera,Mehta,Unknown,,Kolkata,Marketing,Digital Marketing Specialist,Master's,Contract,2019-12-17,6.0,58676.0,4.5,21.0,17.0,6.0,No,Unknown,0.0,employee404@example.in
+EMP0835,Vihaan,Rao,Female,,Chennai,Engineering,QA Engineer,Bachelor's,Full-time,2012-08-12,14.0,123096.0,,14.0,16.0,12.0,Hybrid,Resigned,5.0,employee835@example.in
+EMP0737,Rohan,Shah,Male,38.0,Mumbai,Unknown,Product Manager,Bachelor's,Full-time,2013-02-08,15.0,117203.0,3.8,1.0,14.0,6.0,Yes,Resigned,2.7,employee737@example.in
+EMP0264,Neha,Mehta,Male,26.0,Delhi,Data,BI Analyst,Diploma,Full-time,2019-06-24,9.0,90925.0,3.5,27.0,26.0,9.0,Hybrid,Active,2.6,employee264@example.in
+EMP0444,Sneha,Nair,Male,32.0,Ahmedabad,Engineering,Software Engineer,Master's,Full-time,2025-05-04,2.0,56075.0,3.4,0.0,6.0,15.0,No,Active,3.8,employee444@example.in
+EMP0676,Sai,Patel,Female,35.0,Chennai,Data,BI Analyst,Diploma,Full-time,2025-04-15,2.0,66154.0,3.7,14.0,8.0,10.0,No,Active,3.2,employee676@example.in
+EMP0305,Sai,Kulkarni,Female,40.0,Ahmedabad,Operations,Operations Analyst,Bachelor's,Full-time,2020-11-08,8.0,72023.0,2.4,9.0,17.0,9.0,Yes,Active,4.7,employee305@example.in
+EMP0342,Arjun,Deshmukh,Female,38.0,Jaipur,Data,Data Scientist,Master's,Full-time,Unknown,13.0,83197.0,3.8,18.0,0.0,4.0,Yes,Active,3.8,employee342@example.in
+EMP0967,Myra,Rao,Male,22.0,Bengaluru,Data,BI Analyst,Master's,Full-time,2015-09-07,11.0,92766.0,3.4,24.0,18.0,1.0,Unknown,Active,3.2,employee967@example.in
+EMP0150,Aisha,Kulkarni,Male,30.0,Kochi,Engineering,Senior Software Engineer,Bachelor's,Full-time,2021-04-19,3.0,67112.0,4.6,10.0,0.0,21.0,Yes,Active,3.2,employee150@example.in
+EMP0125,Amit,Kumar,Male,33.0,Delhi,Data,Data Analyst,Master's,Full-time,2022-01-26,2.0,70798.0,,24.0,20.0,3.0,Hybrid,Active,3.2,employee125@example.in
+EMP0787,Arjun,Verma,Female,33.0,Kochi,Engineering,Software Engineer,Bachelor's,Full-time,2021-04-14,3.0,70571.0,2.9,2.0,1.0,8.0,No,Active,2.1,Unknown
+EMP0051,Reyansh,Shah,Female,43.0,Indore,Operations,Operations Analyst,Master's,Contract,2013-08-11,11.0,74617.0,3.7,37.0,26.0,8.0,Hybrid,Resigned,3.1,employee51@example.in
+EMP0354,Meera,Joshi,Male,25.0,Kochi,Unknown,Software Engineer,Bachelor's,Full-time,2012-01-20,12.0,85784.0,2.8,20.0,50.0,0.0,Hybrid,Active,2.9,employee354@example.in
+EMP0928,Karan,Iyer,Male,31.0,Mumbai,HR,Recruiter,Bachelor's,Full-time,2024-11-26,0.0,37031.0,3.0,11.0,13.0,15.0,Hybrid,Active,4.0,employee928@example.in
+EMP0143,Saanvi,Nair,Male,,Chennai,Engineering,Engineering Manager,Bachelor's,Full-time,2019-08-20,7.0,83180.0,3.6,6.0,9.0,3.0,No,Active,1.4,employee143@example.in
+EMP0471,Ira,Gupta,Female,31.0,Pune,Product,Product Analyst,PhD,Full-time,2014-01-24,13.0,95139.0,4.2,7.0,10.0,15.0,Unknown,Active,2.5,employee471@example.in
+EMP0400,Myra,Joshi,Female,31.0,Kolkata,Sales,Sales Executive,Diploma,Full-time,2015-06-11,11.0,77323.0,2.9,4.0,6.0,9.0,No,Active,3.5,employee400@example.in
+EMP0626,Rohan,Deshmukh,Male,,Bengaluru,Sales,Account Manager,Bachelor's,Part-time,2014-09-14,10.0,83166.0,3.0,15.0,22.0,7.0,Yes,Active,3.6,employee626@example.in
+EMP0321,Meera,Patel,Female,26.0,Delhi,Sales,Sales Manager,Bachelor's,Intern,2023-08-05,1.0,,2.7,9.0,34.0,4.0,Yes,Active,2.8,employee321@example.in
+EMP0020,Reyansh,Rao,Female,33.0,Jaipur,Data,Data Analyst,Master's,Full-time,2022-07-26,2.0,66399.0,3.4,2.0,12.0,19.0,Hybrid,Active,2.6,employee20@example.in
+EMP0810,Rahul,Rao,Male,,Pune,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2016-12-13,0.0,67046.0,4.4,3.0,20.0,2.0,Yes,Terminated,3.5,employee810@example.in
+EMP0791,Kavya,Sharma,Male,25.0,Indore,IT,IT Support Engineer,Bachelor's,Full-time,2021-05-08,5.0,69916.0,3.0,13.0,15.0,6.0,No,Active,3.8,employee791@example.in
+EMP0809,Myra,Nair,Male,,Nagpur,Marketing,Marketing Manager,Bachelor's,Contract,2016-07-25,11.0,61164.0,3.3,20.0,21.0,12.0,No,Active,3.7,employee809@example.in
+EMP0408,Aisha,Gupta,Male,35.0,Bengaluru,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2013-07-01,16.0,111612.0,3.2,0.0,0.0,18.0,No,Active,3.2,employee408@example.in
+EMP0538,Rohan,Patel,Male,40.0,Unknown,Product,Associate Product Manager,Bachelor's,Full-time,2013-07-01,12.0,95502.0,3.4,31.0,32.0,17.0,No,Active,2.2,employee538@example.in
+EMP0621,Neha,Deshmukh,Female,21.0,Hyderabad,Finance,Financial Analyst,Bachelor's,Full-time,2025-10-06,0.0,66956.0,2.7,5.0,19.0,15.0,No,Active,3.5,employee621@example.in
+EMP0039,Vikram,Joshi,Male,28.0,Chennai,Sales,Sales Executive,Master's,Intern,2015-08-09,12.0,89355.0,3.2,10.0,24.0,3.0,No,On Leave,5.0,employee39@example.in
+EMP0176,Rohan,Deshmukh,Unknown,33.0,Delhi,Product,Product Analyst,Bachelor's,Full-time,2013-05-08,14.0,80252.0,4.8,1.0,17.0,13.0,Yes,Active,2.1,employee176@example.in
+EMP0246,Arjun,Joshi,Female,32.0,Jaipur,Engineering,Engineering Manager,Bachelor's,Full-time,2016-09-27,10.0,86025.0,3.0,23.0,20.0,6.0,Yes,Active,5.0,employee246@example.in
+EMP0829,Sneha,Deshmukh,Female,,Bengaluru,Operations,Operations Executive,Bachelor's,Contract,2017-08-16,11.0,,3.4,10.0,9.0,13.0,Hybrid,Active,4.2,employee829@example.in
+EMP0668,Aadhya,Verma,Female,27.0,Kochi,Customer Support,Support Associate,Bachelor's,Full-time,2022-01-03,7.0,46885.0,4.1,14.0,24.0,22.0,Hybrid,Active,2.1,employee668@example.in
+EMP0755,Aadhya,Patel,Male,29.0,Mumbai,Data,Data Analyst,Master's,Full-time,2015-11-14,0.0,87555.0,3.2,29.0,12.0,6.0,Yes,Active,2.8,employee755@example.in
+EMP0859,Nikhil,Reddy,Male,35.0,Delhi,Operations,Operations Executive,Master's,Full-time,2019-02-08,8.0,72107.0,4.4,11.0,5.0,13.0,No,On Leave,3.9,employee859@example.in
+EMP0155,Diya,Gupta,Male,21.0,Bengaluru,Sales,Sales Manager,Bachelor's,Full-time,2024-07-07,1.0,55093.0,2.8,4.0,16.0,16.0,No,Active,4.2,employee155@example.in
+EMP0288,Karan,Mehta,Male,29.0,Jaipur,IT,IT Manager,Bachelor's,Full-time,2019-08-07,8.0,68519.0,2.6,5.0,1.0,8.0,Yes,Active,4.6,employee288@example.in
+EMP0603,Saanvi,Shah,Male,29.0,Delhi,Customer Support,Unknown,Bachelor's,Full-time,2015-02-19,11.0,63781.0,3.1,5.0,26.0,3.0,Yes,Active,4.1,employee603@example.in
+EMP0570,Reyansh,Iyer,Female,32.0,Bengaluru,Marketing,Digital Marketing Specialist,Bachelor's,Contract,2021-08-07,7.0,62895.0,2.6,17.0,15.0,16.0,Hybrid,Active,3.1,employee570@example.in
+EMP0744,Arjun,Shah,Female,26.0,Kolkata,Data,Data Engineer,Bachelor's,Full-time,2020-11-09,6.0,81014.0,3.6,2.0,15.0,16.0,Hybrid,Active,3.4,employee744@example.in
+EMP0018,Karan,Kulkarni,Female,30.0,Kochi,Product,Product Analyst,Bachelor's,Full-time,2025-12-24,0.0,,1.6,10.0,19.0,13.0,Yes,Active,3.8,employee18@example.in
+EMP0128,Sneha,Reddy,Female,46.0,Kolkata,HR,HR Executive,Bachelor's,Full-time,2015-01-02,9.0,72795.0,,11.0,25.0,0.0,Hybrid,On Leave,0.0,employee128@example.in
+EMP0323,Ishaan,Gupta,Female,39.0,Kolkata,HR,HR Executive,Bachelor's,Full-time,2019-04-10,8.0,52262.0,2.6,10.0,17.0,15.0,No,Active,3.6,employee323@example.in
+EMP0256,Ananya,Iyer,Female,26.0,Kochi,Marketing,Marketing Executive,Master's,Full-time,2021-10-21,3.0,61775.0,3.3,8.0,28.0,8.0,Hybrid,Active,3.5,employee256@example.in
+EMP0658,Priya,Verma,Male,31.0,Jaipur,Marketing,Digital Marketing Specialist,PhD,Contract,2023-10-23,6.0,50075.0,3.6,7.0,16.0,11.0,Yes,Active,3.7,employee658@example.in
+EMP0195,Amit,Rao,Male,29.0,Ahmedabad,Data,Data Scientist,Master's,Full-time,2012-01-14,13.0,116999.0,3.3,19.0,20.0,7.0,Hybrid,Active,4.0,employee965@example.in
+EMP0191,Rohan,Nair,Female,33.0,Pune,Marketing,Digital Marketing Specialist,Diploma,Full-time,2019-11-18,5.0,54482.0,,17.0,7.0,17.0,No,Active,4.6,employee191@example.in
+EMP0116,Krishna,Patel,Male,27.0,Hyderabad,Sales,Sales Executive,PhD,Full-time,2023-06-03,5.0,47722.0,2.9,4.0,9.0,22.0,Unknown,Active,1.9,employee116@example.in
+EMP0617,Aadhya,Mehta,Male,29.0,Bengaluru,Operations,Operations Analyst,Diploma,Contract,2020-03-20,9.0,54810.0,3.3,20.0,34.0,2.0,Hybrid,Resigned,3.6,employee617@example.in
+EMP0607,Krishna,Iyer,Male,38.0,Mumbai,Engineering,Software Engineer,Bachelor's,Full-time,2017-04-01,10.0,104750.0,3.4,8.0,44.0,9.0,Hybrid,Active,2.8,employee607@example.in
+EMP0181,Sai,Joshi,Male,33.0,Hyderabad,Data,Data Scientist,Bachelor's,Full-time,2021-06-18,5.0,81397.0,2.8,8.0,20.0,10.0,Yes,Active,4.3,employee181@example.in
+EMP0302,Pooja,Iyer,Male,33.0,Nagpur,Finance,Financial Analyst,Bachelor's,Full-time,2012-09-04,12.0,,3.1,11.0,37.0,10.0,No,Active,3.9,employee302@example.in
+EMP0760,Neha,Joshi,Female,21.0,Indore,Operations,Operations Analyst,Bachelor's,Part-time,2025-03-04,0.0,1500000.0,3.5,9.0,0.0,9.0,No,Active,3.2,employee760@example.in
+EMP0713,Rahul,Patel,Male,32.0,Kochi,Product,Associate Product Manager,Bachelor's,Full-time,2024-11-23,2.0,54088.0,2.4,22.0,14.0,8.0,No,Active,4.1,employee713@example.in
+EMP0724,Riya,Deshmukh,Female,35.0,Delhi,Data,BI Analyst,Master's,Full-time,2012-02-27,17.0,94105.0,,11.0,0.0,12.0,No,Active,2.8,employee724@example.in
+EMP0686,Aarav,Sharma,Female,45.0,Indore,Data,Data Scientist,Bachelor's,Full-time,2012-01-19,17.0,132254.0,3.5,11.0,18.0,7.0,Hybrid,Active,4.7,employee686@example.in
+EMP0980,Vikram,Nair,Female,33.0,Jaipur,Product,Associate Product Manager,PhD,Full-time,2021-05-25,3.0,72710.0,3.4,5.0,20.0,13.0,Unknown,Active,3.6,employee980@example.in
+EMP0518,Krishna,Deshmukh,Unknown,31.0,Bengaluru,Finance,Finance Manager,Bachelor's,Full-time,2022-02-06,3.0,,3.3,8.0,26.0,15.0,Yes,Active,4.6,employee518@example.in
+EMP0985,Aarav,Rao,Female,36.0,Hyderabad,Sales,Sales Executive,Bachelor's,Contract,2013-11-13,14.0,,2.5,4.0,36.0,14.0,Hybrid,Active,2.8,employee985@example.in
+EMP0046,Ira,Patel,Male,40.0,Chennai,Data,Data Analyst,Bachelor's,Full-time,2024-02-17,3.0,96849.0,4.3,17.0,25.0,15.0,Yes,Active,3.6,employee46@example.in
+EMP0910,Reyansh,Verma,Female,36.0,Nagpur,Operations,Operations Manager,Bachelor's,Full-time,2025-04-02,3.0,51494.0,4.0,23.0,10.0,13.0,No,Active,3.6,employee910@example.in
+EMP0158,Reyansh,Mehta,Female,26.0,Indore,Sales,Account Manager,Bachelor's,Full-time,2024-01-24,1.0,48190.0,2.8,11.0,12.0,13.0,No,Active,3.9,employee158@example.in
+EMP0852,Sai,Kumar,Male,29.0,Kolkata,Operations,Operations Manager,Bachelor's,Full-time,2025-11-23,0.0,,2.5,7.0,14.0,22.0,No,Active,3.4,employee852@example.in
+EMP0172,Nikhil,Patel,Female,29.0,Kochi,Data,Data Scientist,Master's,Full-time,2023-03-10,1.0,69639.0,3.7,11.0,11.0,8.0,Yes,Active,3.6,employee172@example.in
+EMP0017,Pooja,Shah,Male,32.0,Bengaluru,Marketing,Marketing Manager,Bachelor's,Full-time,2024-01-11,4.0,53143.0,3.6,3.0,29.0,13.0,Hybrid,Active,4.3,employee17@example.in
+EMP0512,Vikram,Deshmukh,Male,37.0,Kolkata,Data,BI Analyst,Bachelor's,Full-time,2023-08-17,5.0,87679.0,3.5,10.0,16.0,11.0,Yes,Active,3.6,employee512@example.in
+EMP0049,Rahul,Verma,Non-binary,40.0,Kochi,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2017-12-01,11.0,88179.0,3.0,14.0,12.0,0.0,Hybrid,Active,3.7,employee49@example.in
+EMP0972,Diya,Nair,Male,29.0,Chennai,Sales,Sales Executive,Bachelor's,Full-time,2024-11-26,5.0,50062.0,3.6,11.0,7.0,10.0,Hybrid,Active,3.1,employee972@example.in
+EMP0941,Krishna,Nair,Female,41.0,Mumbai,Engineering,Software Engineer,Bachelor's,Full-time,2014-01-23,13.0,118067.0,3.4,10.0,15.0,3.0,Yes,Active,1.2,employee941@example.in
+EMP0516,Krishna,Gupta,Male,24.0,Chennai,Product,Product Analyst,Bachelor's,Full-time,2025-07-13,4.0,65583.0,3.1,14.0,19.0,15.0,No,On Leave,3.4,employee516@example.in
+EMP0953,Ishaan,Deshmukh,Male,32.0,Chennai,Engineering,QA Engineer,Bachelor's,Full-time,2018-12-25,9.0,65348.0,4.6,3.0,21.0,6.0,No,Active,3.3,employee953@example.in
+EMP0481,Amit,Sharma,Male,29.0,Mumbai,Operations,Operations Analyst,Master's,Full-time,2015-07-27,12.0,91956.0,3.8,23.0,34.0,15.0,No,Active,5.0,employee481@example.in
+EMP0284,Reyansh,Singh,Female,30.0,Chennai,Marketing,Marketing Executive,Bachelor's,Full-time,2019-05-10,9.0,73076.0,2.7,20.0,3.0,20.0,No,Terminated,5.0,employee284@example.in
+EMP0719,Ishita,Deshmukh,Female,21.0,Kochi,Marketing,Marketing Manager,Bachelor's,Full-time,2022-08-25,2.0,,2.6,21.0,17.0,7.0,Hybrid,Active,3.0,employee719@example.in
+EMP0878,Vivaan,Singh,Female,25.0,Nagpur,Customer Support,Support Manager,Bachelor's,Full-time,2023-06-17,3.0,,2.2,22.0,18.0,6.0,No,Active,4.0,employee878@example.in
+EMP0226,Aadhya,Nair,Male,,Kolkata,IT,IT Support Engineer,PhD,Full-time,2012-07-27,16.0,97289.0,2.7,18.0,17.0,10.0,Hybrid,Active,3.8,employee226@example.in
+EMP0027,Sai,Deshmukh,Male,30.0,Kochi,Engineering,Senior Software Engineer,Bachelor's,Full-time,2013-03-26,15.0,108143.0,3.2,0.0,28.0,10.0,Hybrid,Active,3.4,employee27@example.in
+EMP0955,Reyansh,Kulkarni,Male,21.0,Delhi,Sales,Account Manager,Master's,Full-time,2016-11-27,8.0,,4.4,9.0,17.0,13.0,No,On Leave,3.1,employee955@example.in
+EMP0438,Reyansh,Joshi,Female,36.0,Chennai,Engineering,Senior Software Engineer,Bachelor's,Full-time,2014-03-11,10.0,97188.0,3.8,16.0,31.0,11.0,Hybrid,Active,3.7,employee438@example.in
+EMP0952,Rohan,Kumar,Female,38.0,Ahmedabad,Operations,Operations Manager,Bachelor's,Full-time,2022-02-09,7.0,61166.0,3.3,25.0,14.0,8.0,Hybrid,Terminated,4.1,employee952@example.in
+EMP0365,Meera,Reddy,Female,33.0,Kolkata,Sales,Sales Executive,Bachelor's,Full-time,2015-06-02,12.0,81354.0,3.3,10.0,19.0,16.0,Hybrid,Active,3.5,employee365@example.in
+EMP0230,Vikram,Reddy,Male,34.0,Indore,Engineering,Engineering Manager,Master's,Full-time,2013-01-17,16.0,126645.0,2.6,15.0,34.0,13.0,No,Active,2.6,employee230@example.in
+EMP0038,Ishita,Rao,Male,30.0,Ahmedabad,Engineering,QA Engineer,Diploma,Full-time,2015-09-25,9.0,96959.0,4.4,3.0,0.0,20.0,Hybrid,Active,1.8,employee38@example.in
+EMP0872,Aditya,Verma,Male,28.0,Kochi,Data,Data Engineer,Diploma,Full-time,2012-05-27,17.0,122363.0,3.2,5.0,42.0,8.0,No,On Leave,2.1,employee966@example.in
+EMP0375,Rahul,Reddy,Female,40.0,Kochi,Data,Data Analyst,Bachelor's,Full-time,2014-06-08,11.0,87461.0,3.0,2.0,0.0,5.0,No,Active,3.0,employee375@example.in
+EMP0470,Kavya,Gupta,Male,28.0,Indore,IT,IT Support Engineer,Diploma,Full-time,Unknown,8.0,80514.0,2.4,7.0,4.0,5.0,No,Active,3.1,employee470@example.in
+EMP0968,Ananya,Rao,Male,40.0,Unknown,Customer Support,Support Specialist,Bachelor's,Part-time,2017-04-17,7.0,,3.1,15.0,5.0,9.0,Hybrid,Active,4.8,employee968@example.in
+EMP0851,Amit,Reddy,Female,28.0,Hyderabad,Data,Data Engineer,Bachelor's,Full-time,2019-05-02,7.0,84969.0,2.5,0.0,23.0,13.0,Hybrid,Active,2.2,employee851@example.in
+EMP0705,Arjun,Iyer,Male,30.0,Jaipur,Customer Support,Support Specialist,Bachelor's,Full-time,2020-01-03,8.0,,3.0,14.0,26.0,14.0,Hybrid,Active,3.4,employee705@example.in
+EMP0842,Amit,Patel,Male,38.0,Hyderabad,Engineering,Engineering Manager,Bachelor's,Full-time,2020-10-17,6.0,91694.0,3.0,12.0,22.0,9.0,Unknown,Active,3.9,employee842@example.in
+EMP0195,Neha,Nair,Female,32.0,Mumbai,Operations,Operations Executive,Bachelor's,Full-time,2020-04-10,9.0,67263.0,,25.0,25.0,9.0,No,Active,4.4,employee195@example.in
+EMP0855,Meera,Mehta,Male,,Jaipur,IT,IT Support Engineer,Master's,Contract,2013-06-20,16.0,101448.0,3.4,16.0,0.0,8.0,Unknown,On Leave,3.7,employee855@example.in
+EMP0865,Reyansh,Iyer,Male,27.0,Mumbai,Engineering,Software Engineer,Master's,Full-time,2014-10-08,14.0,137731.0,2.7,0.0,42.0,7.0,Yes,Active,2.0,employee865@example.in
+EMP0504,Ananya,Kulkarni,Male,44.0,Delhi,IT,System Administrator,Bachelor's,Full-time,2013-05-08,12.0,97550.0,3.9,7.0,6.0,13.0,No,Active,2.3,employee504@example.in
+EMP0970,Ananya,Mehta,Male,25.0,Nagpur,Finance,Accountant,Bachelor's,Full-time,2020-04-22,6.0,79285.0,5.0,24.0,15.0,14.0,Yes,Active,2.5,employee970@example.in
+EMP0831,Rahul,Shah,Male,41.0,Nagpur,Engineering,Engineering Manager,Bachelor's,Contract,2013-12-22,13.0,inf,3.3,2.0,22.0,15.0,Hybrid,Active,3.4,employee831@example.in
+EMP0580,Arjun,Shah,Female,,Delhi,Marketing,Marketing Executive,Bachelor's,Intern,2022-08-01,3.0,39383.0,3.3,0.0,46.0,9.0,No,Active,5.0,employee580@example.in
+EMP0969,Vihaan,Sharma,Female,29.0,Mumbai,Data,Data Scientist,Bachelor's,Full-time,2019-02-11,6.0,80399.0,4.2,20.0,20.0,13.0,No,Active,5.0,employee969@example.in
+EMP0163,Amit,Patel,Male,,Ahmedabad,Customer Support,Support Manager,Bachelor's,Full-time,2013-10-21,13.0,86900.0,5.0,23.0,9.0,15.0,Yes,Active,4.4,employee163@example.in
+EMP0909,Ishaan,Rao,Male,,Pune,Finance,Financial Analyst,Bachelor's,Full-time,2021-11-15,5.0,56850.0,2.4,5.0,0.0,10.0,No,Active,5.0,employee909@example.in
+EMP0153,Reyansh,Kumar,Male,35.0,Delhi,Customer Support,Support Manager,Bachelor's,Full-time,2025-09-07,1.0,27285.0,3.8,23.0,19.0,11.0,No,Active,0.0,employee153@example.in
+EMP0802,Ishita,Singh,Female,33.0,Chennai,Data,Data Engineer,Master's,Full-time,2021-04-17,5.0,79812.0,3.6,12.0,39.0,8.0,Hybrid,Active,2.2,employee802@example.in
+EMP0072,Saanvi,Reddy,Male,32.0,Bengaluru,Product,Product Analyst,Bachelor's,Full-time,2018-01-06,10.0,116551.0,2.7,1.0,13.0,14.0,Yes,On Leave,2.9,employee72@example.in
+EMP0756,Aditya,Deshmukh,Female,34.0,Bengaluru,Customer Support,Support Manager,Master's,Full-time,2012-12-11,17.0,85687.0,4.3,9.0,22.0,12.0,Yes,Active,4.2,employee756@example.in
+EMP0112,Reyansh,Kumar,Male,32.0,Jaipur,Marketing,Marketing Manager,Bachelor's,Full-time,2014-12-13,15.0,87077.0,4.4,0.0,25.0,19.0,Hybrid,Active,1.7,employee112@example.in
+EMP0227,Rohan,Deshmukh,Female,33.0,Bengaluru,Product,Associate Product Manager,Master's,Full-time,2020-03-15,8.0,96477.0,,6.0,17.0,12.0,Hybrid,Active,4.4,employee227@example.in
+EMP0689,Sai,Rao,Unknown,31.0,Bengaluru,Data,BI Analyst,Bachelor's,Full-time,2018-08-24,10.0,,3.2,16.0,19.0,12.0,Hybrid,Active,3.5,employee689@example.in
+EMP0104,Ira,Patel,Male,35.0,Bengaluru,Marketing,Marketing Manager,Bachelor's,Full-time,2021-10-07,5.0,45458.0,3.8,1.0,24.0,8.0,Yes,Active,3.1,employee104@example.in
+EMP0422,Myra,Joshi,Female,38.0,Ahmedabad,HR,Recruiter,Bachelor's,Contract,2019-11-20,8.0,46950.0,4.1,10.0,26.0,16.0,Unknown,Active,2.9,employee422@example.in
+EMP0420,Priya,Shah,Female,33.0,Bengaluru,Engineering,QA Engineer,Bachelor's,Full-time,2021-07-18,8.0,109448.0,3.9,14.0,27.0,14.0,Hybrid,Active,5.0,employee420@example.in
+EMP0751,Ira,Kumar,Female,37.0,Hyderabad,Data,BI Analyst,Bachelor's,Full-time,2024-06-08,3.0,57668.0,2.8,10.0,47.0,20.0,Hybrid,Active,4.2,employee751@example.in
+EMP0587,Sai,Reddy,Female,36.0,Ahmedabad,Operations,Operations Executive,Bachelor's,Contract,2019-02-18,8.0,78295.0,3.0,16.0,22.0,10.0,No,Active,2.8,employee587@example.in
+EMP0781,Aditya,Verma,Female,23.0,Jaipur,Sales,Sales Executive,Bachelor's,Full-time,2021-04-07,5.0,65016.0,3.8,8.0,6.0,9.0,Hybrid,Active,1.6,employee781@example.in
+EMP0673,Vihaan,Joshi,Male,38.0,Bengaluru,Customer Support,Unknown,Master's,Full-time,2020-04-23,9.0,65088.0,3.0,22.0,20.0,10.0,No,Active,4.5,employee673@example.in
+EMP0120,Aarav,Nair,Male,23.0,Hyderabad,Data,Data Analyst,PhD,Full-time,2025-01-04,0.0,78215.0,3.5,11.0,11.0,14.0,Hybrid,Active,2.8,employee120@example.in
+EMP0054,Aditya,Iyer,Female,23.0,Ahmedabad,Data,Data Analyst,Bachelor's,Full-time,2019-02-24,7.0,75137.0,2.9,5.0,22.0,4.0,No,Active,3.4,employee54@example.in
+EMP0152,Arjun,Gupta,Female,44.0,Unknown,Operations,Operations Analyst,Master's,Full-time,2012-07-14,12.0,650000.0,3.7,8.0,0.0,16.0,Hybrid,Active,3.8,employee152@example.in
+EMP0404,Meera,Mehta,Unknown,31.0,Kolkata,Marketing,Digital Marketing Specialist,Master's,Contract,2019-12-17,6.0,58676.0,4.5,21.0,17.0,6.0,No,Unknown,0.0,employee404@example.in
+EMP0946,Aadhya,Reddy,Male,43.0,Nagpur,Customer Support,Support Specialist,Bachelor's,Contract,2014-02-15,13.0,89801.0,3.5,2.0,17.0,12.0,No,Active,4.1,employee946@example.in
+EMP0208,Arjun,Verma,Female,26.0,Hyderabad,Data,Data Analyst,Master's,Full-time,2022-09-21,7.0,,4.2,10.0,23.0,10.0,Hybrid,On Leave,2.4,employee208@example.in
+EMP0659,Sai,Kumar,Female,37.0,Chennai,HR,HR Manager,Master's,Full-time,2019-08-10,7.0,73349.0,,11.0,48.0,13.0,No,Active,3.0,employee659@example.in
+EMP0844,Rohan,Sharma,Male,35.0,Kolkata,Engineering,Senior Software Engineer,Master's,Full-time,2023-06-18,5.0,88038.0,2.1,0.0,8.0,13.0,Yes,Resigned,1.8,employee844@example.in
+EMP0763,Vivaan,Shah,Female,27.0,Chennai,Sales,Account Manager,Bachelor's,Full-time,2019-01-20,5.0,63853.0,2.3,36.0,32.0,18.0,Hybrid,Active,2.8,employee763@example.in
+EMP0009,Neha,Joshi,Male,36.0,Delhi,IT,System Administrator,Bachelor's,Full-time,2018-10-08,8.0,,2.8,8.0,11.0,11.0,Hybrid,On Leave,3.4,employee9@example.in
+EMP0808,Karan,Shah,Female,32.0,Chennai,Engineering,Senior Software Engineer,Master's,Contract,2020-05-15,6.0,90834.0,3.1,7.0,15.0,9.0,No,Active,2.6,employee808@example.in
+EMP0037,Aditya,Shah,Male,27.0,Indore,Sales,Sales Executive,Diploma,Full-time,2023-12-02,4.0,50117.0,2.7,13.0,3.0,14.0,Hybrid,Active,4.1,employee37@example.in
+EMP0453,Amit,Singh,Female,28.0,Bengaluru,Engineering,Engineering Manager,Master's,Full-time,Unknown,3.0,74858.0,3.6,0.0,26.0,11.0,Yes,Active,3.3,employee453@example.in
+EMP0652,Meera,Sharma,Female,31.0,Pune,Engineering,QA Engineer,Bachelor's,Full-time,2021-11-20,4.0,54014.0,5.0,10.0,21.0,0.0,Yes,Active,3.4,employee652@example.in
+EMP0254,Krishna,Singh,Unknown,29.0,Indore,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,Unknown,6.0,63567.0,3.1,5.0,21.0,17.0,No,Active,2.5,employee254@example.in
+EMP0304,Vihaan,Singh,Female,44.0,Mumbai,Engineering,Senior Software Engineer,Bachelor's,Full-time,2016-12-04,8.0,79457.0,3.4,5.0,26.0,10.0,Unknown,Active,3.3,employee304@example.in
+EMP0747,Ishaan,Nair,Male,34.0,Jaipur,Marketing,Digital Marketing Specialist,Master's,Full-time,2014-05-21,0.0,91249.0,3.5,20.0,22.0,9.0,Yes,Active,3.5,employee747@example.in
+EMP0572,Aarav,Gupta,Male,34.0,Kochi,Engineering,Software Engineer,Bachelor's,Full-time,2012-03-11,16.0,119816.0,3.9,18.0,19.0,16.0,Yes,Active,4.4,employee572@example.in
+EMP0624,Myra,Reddy,Female,31.0,Ahmedabad,HR,HR Manager,Bachelor's,Full-time,2016-11-05,8.0,-inf,2.5,25.0,12.0,16.0,Hybrid,On Leave,3.4,employee624@example.in
+EMP0733,Saanvi,Patel,Male,29.0,Jaipur,IT,System Administrator,Bachelor's,Full-time,2015-05-02,9.0,84328.0,4.0,12.0,21.0,12.0,Hybrid,Unknown,4.9,employee733@example.in
+EMP0892,Ishaan,Nair,Male,35.0,Chennai,Customer Support,Support Specialist,Bachelor's,Full-time,2020-06-20,4.0,38136.0,3.7,3.0,5.0,0.0,Hybrid,Active,3.0,employee892@example.in
+EMP0263,Vihaan,Kulkarni,Female,38.0,Delhi,Marketing,Marketing Manager,Master's,Full-time,2024-09-03,5.0,56310.0,,14.0,31.0,17.0,No,Active,2.9,employee263@example.in
+EMP0611,Ira,Mehta,Male,38.0,Nagpur,Finance,Finance Manager,Bachelor's,Full-time,2015-10-18,13.0,85849.0,3.3,27.0,26.0,8.0,Hybrid,Active,3.4,employee611@example.in
+EMP0298,Sneha,Rao,Male,39.0,Pune,Product,Product Analyst,Bachelor's,Full-time,2013-02-12,11.0,,2.9,15.0,20.0,4.0,Yes,On Leave,2.8,employee298@example.in
+EMP0415,Vihaan,Iyer,Female,30.0,Kolkata,Sales,Account Manager,Bachelor's,Full-time,2021-10-05,0.0,75740.0,3.7,23.0,21.0,19.0,Hybrid,Active,0.0,employee415@example.in
+EMP0151,Ira,Kulkarni,Male,36.0,Nagpur,Data,Data Analyst,Bachelor's,Full-time,2014-09-25,11.0,103837.0,2.3,16.0,24.0,14.0,No,Active,4.2,employee151@example.in
+EMP0789,Vihaan,Kumar,Female,36.0,Hyderabad,Data,BI Analyst,Master's,Intern,2024-12-09,0.0,450000.0,2.5,10.0,20.0,13.0,Yes,Resigned,4.0,employee789@example.in
+EMP0641,Vihaan,Gupta,Male,34.0,Chennai,IT,IT Manager,Bachelor's,Part-time,2022-10-19,4.0,55654.0,3.9,20.0,8.0,12.0,No,Active,3.8,employee641@example.in
+EMP0890,Ishita,Kumar,Male,32.0,Unknown,Engineering,Software Engineer,PhD,Full-time,2021-10-04,8.0,79697.0,3.6,5.0,27.0,17.0,Unknown,Active,3.1,employee890@example.in
+EMP0551,Sai,Reddy,Female,24.0,Nagpur,Engineering,Engineering Manager,Bachelor's,Full-time,2014-05-27,10.0,111108.0,5.0,21.0,12.0,15.0,Yes,Active,2.4,employee551@example.in
+EMP0887,Myra,Joshi,Male,33.0,Hyderabad,Finance,Finance Manager,Bachelor's,Full-time,Unknown,8.0,73451.0,3.3,12.0,17.0,9.0,Hybrid,Active,5.0,employee887@example.in
+EMP0489,Kavya,Singh,Male,33.0,Kochi,Engineering,Software Engineer,Bachelor's,Full-time,2019-07-23,8.0,74508.0,2.8,22.0,14.0,6.0,Hybrid,Active,4.6,employee489@example.in
+EMP0148,Aarav,Kumar,Female,40.0,Kochi,Finance,Financial Analyst,Diploma,Full-time,2021-04-14,6.0,59694.0,4.0,23.0,17.0,16.0,Yes,Active,2.8,employee148@example.in
+EMP0147,Arjun,Rao,Unknown,24.0,Bengaluru,Data,Data Engineer,Bachelor's,Full-time,2023-10-17,3.0,62914.0,3.1,8.0,21.0,14.0,Hybrid,Active,1.7,employee147@example.in
+EMP0721,Sai,Verma,Female,27.0,Kochi,Engineering,Engineering Manager,Master's,Full-time,2014-01-21,11.0,80566.0,4.4,5.0,18.0,16.0,No,Active,3.5,employee721@example.in
+EMP0932,Saanvi,Rao,Male,38.0,Chennai,Engineering,Senior Software Engineer,Bachelor's,Full-time,2020-11-10,7.0,,2.9,10.0,8.0,8.0,Yes,Active,4.4,employee932@example.in
+EMP0740,Kavya,Shah,Male,31.0,Kolkata,Operations,Operations Manager,Bachelor's,Part-time,2022-01-07,7.0,73658.0,,23.0,17.0,12.0,Yes,Active,3.6,employee740@example.in
+EMP0660,Ishita,Rao,Female,32.0,Chennai,Customer Support,Support Manager,Diploma,Full-time,2025-07-13,4.0,41413.0,,14.0,28.0,14.0,No,Active,2.4,employee660@example.in
+EMP0349,Sneha,Gupta,Male,33.0,Unknown,Finance,Finance Manager,Master's,Full-time,2025-07-13,1.0,51274.0,3.7,7.0,0.0,10.0,Hybrid,Active,5.0,employee349@example.in
+EMP0464,Vivaan,Nair,Female,34.0,Ahmedabad,Customer Support,Support Manager,Master's,Contract,2013-10-23,13.0,77788.0,4.9,10.0,23.0,10.0,Hybrid,Resigned,2.1,employee464@example.in
+EMP0326,Sneha,Nair,Male,35.0,Delhi,HR,HR Executive,Diploma,Contract,2020-06-25,8.0,72744.0,3.7,8.0,20.0,6.0,No,Active,4.3,employee326@example.in
+EMP0187,Ananya,Rao,Female,40.0,Jaipur,Unknown,QA Engineer,Master's,Full-time,2013-08-01,14.0,121685.0,3.6,8.0,21.0,16.0,Hybrid,Active,3.7,employee187@example.in
+EMP0124,Aarav,Singh,Female,31.0,Chennai,Data,Data Engineer,Bachelor's,Full-time,2015-04-03,13.0,89957.0,3.7,2.0,19.0,17.0,Hybrid,Active,3.1,employee124@example.in
+EMP0854,Krishna,Kulkarni,Male,33.0,Kochi,Data,Data Engineer,Diploma,Full-time,2016-04-02,12.0,86983.0,4.3,0.0,44.0,10.0,Yes,Active,3.1,employee854@example.in
+EMP0609,Sai,Singh,Male,29.0,Indore,Operations,Operations Manager,Diploma,Full-time,2019-09-07,7.0,63673.0,2.7,11.0,14.0,14.0,No,Active,2.0,employee609@example.in
+EMP0144,Meera,Singh,Male,26.0,Kochi,Finance,Accountant,Bachelor's,Full-time,2013-09-13,13.0,78279.0,1.8,0.0,15.0,19.0,Yes,Active,4.5,employee144@example.in
+EMP0959,Priya,Shah,Female,40.0,Nagpur,Marketing,Marketing Manager,Bachelor's,Contract,2013-11-04,16.0,98285.0,3.7,5.0,18.0,17.0,Hybrid,Active,3.8,employee959@example.in
+EMP0198,Riya,Iyer,Male,35.0,Ahmedabad,Engineering,Software Engineer,Master's,Full-time,2021-05-14,5.0,,,11.0,0.0,10.0,Yes,Active,3.3,employee198@example.in
+EMP0610,Diya,Iyer,Female,33.0,Delhi,Operations,Operations Manager,Unknown,Intern,2023-04-02,2.0,54689.0,3.9,8.0,15.0,11.0,Yes,Active,1.4,employee610@example.in
+EMP0280,Ira,Shah,Male,33.0,Kolkata,Sales,Sales Manager,Master's,Full-time,2020-01-01,6.0,65451.0,,12.0,25.0,0.0,Hybrid,Active,4.2,employee280@example.in
+EMP0294,Karan,Mehta,Female,36.0,Bengaluru,IT,System Administrator,Unknown,Full-time,2015-07-23,13.0,105307.0,3.1,6.0,20.0,3.0,Yes,Active,3.8,employee294@example.in
+EMP0401,Vivaan,Patel,Male,27.0,Mumbai,HR,Recruiter,Diploma,Full-time,2016-07-26,13.0,87344.0,4.0,11.0,14.0,5.0,No,Active,5.0,employee401@example.in
+EMP0123,Ishita,Joshi,Female,25.0,Indore,Operations,Operations Manager,Bachelor's,Full-time,2025-10-15,0.0,29622.0,3.3,19.0,17.0,14.0,No,Active,2.2,employee123@example.in
+EMP0184,Rohan,Rao,Male,24.0,Mumbai,Engineering,QA Engineer,Bachelor's,Full-time,2024-03-03,2.0,59053.0,2.9,26.0,0.0,18.0,Unknown,Active,4.0,employee184@example.in
+EMP0203,Rahul,Kulkarni,Male,40.0,Delhi,Customer Support,Support Manager,Diploma,Part-time,2019-07-17,8.0,61256.0,,9.0,6.0,12.0,No,Active,3.6,employee203@example.in
+EMP0439,Riya,Singh,Male,25.0,Hyderabad,Product,Product Manager,Diploma,Full-time,2017-09-01,8.0,108340.0,3.5,0.0,22.0,18.0,Hybrid,On Leave,4.0,employee439@example.in
+EMP0247,Karan,Nair,Female,22.0,Kolkata,Finance,Financial Analyst,Master's,Full-time,2022-12-06,7.0,73496.0,3.7,5.0,11.0,9.0,No,Active,4.4,employee247@example.in
+EMP0416,Ishita,Sharma,Male,,Indore,Operations,Operations Analyst,Master's,Full-time,2022-05-24,3.0,61891.0,,7.0,13.0,5.0,No,Active,0.0,employee416@example.in
+EMP0933,Priya,Joshi,Female,26.0,Bengaluru,Sales,Account Manager,Unknown,Full-time,2018-05-27,9.0,75706.0,2.6,24.0,36.0,10.0,Hybrid,Terminated,0.0,Unknown
+EMP0766,Arjun,Kumar,Male,29.0,Kolkata,Engineering,Senior Software Engineer,Bachelor's,Full-time,2025-04-25,0.0,41883.0,4.2,9.0,28.0,12.0,Yes,Active,4.6,employee766@example.in
+EMP0907,Priya,Reddy,Female,29.0,Pune,HR,HR Manager,Master's,Full-time,2023-08-21,4.0,41077.0,3.5,15.0,24.0,8.0,No,Active,2.0,employee907@example.in
+EMP0836,Meera,Kulkarni,Female,27.0,Kochi,Engineering,Software Engineer,Master's,Full-time,2022-05-13,5.0,93439.0,3.6,13.0,27.0,16.0,No,Active,3.5,employee836@example.in
+EMP0888,Ishita,Reddy,Unknown,38.0,Indore,Operations,Operations Executive,Master's,Full-time,2015-11-08,12.0,68502.0,3.9,4.0,17.0,10.0,Hybrid,Active,4.2,employee888@example.in
+EMP0130,Sai,Nair,Female,34.0,Kolkata,Sales,Sales Manager,Diploma,Full-time,2017-02-10,0.0,,3.6,0.0,7.0,3.0,Hybrid,Active,3.1,employee130@example.in
+EMP0638,Sneha,Kulkarni,Male,39.0,Ahmedabad,Sales,Account Manager,PhD,Full-time,2022-12-06,2.0,43111.0,1.9,6.0,23.0,11.0,No,Resigned,4.4,employee638@example.in
+EMP0403,Krishna,Sharma,Female,36.0,Indore,Data,Data Analyst,Master's,Full-time,2014-04-19,12.0,inf,3.2,23.0,14.0,8.0,Yes,Active,5.0,employee403@example.in
+EMP0785,Vivaan,Verma,Female,31.0,Unknown,Finance,Finance Manager,Bachelor's,Full-time,2022-02-26,6.0,77498.0,2.9,16.0,0.0,0.0,No,On Leave,3.3,employee785@example.in
+EMP0771,Rahul,Singh,Female,30.0,Bengaluru,Sales,Sales Manager,Master's,Full-time,2019-05-04,9.0,51954.0,3.4,2.0,0.0,11.0,No,Resigned,4.3,employee771@example.in
+EMP0736,Ananya,Mehta,Female,24.0,Delhi,Data,Unknown,Master's,Full-time,2022-09-22,6.0,93853.0,3.1,0.0,0.0,10.0,No,Active,3.1,employee736@example.in
+EMP0914,Rohan,Joshi,Female,29.0,Mumbai,Data,BI Analyst,Bachelor's,Full-time,2025-09-24,3.0,63227.0,3.4,14.0,18.0,5.0,Yes,On Leave,4.0,employee914@example.in
+EMP0220,Aditya,Kulkarni,Male,31.0,Mumbai,Marketing,Digital Marketing Specialist,Master's,Full-time,Unknown,6.0,43938.0,2.7,2.0,17.0,7.0,Hybrid,Active,4.0,employee220@example.in
+EMP0642,Nikhil,Kulkarni,Female,32.0,Kolkata,Sales,Account Manager,Master's,Full-time,2025-02-26,0.0,61000.0,3.4,13.0,27.0,9.0,Hybrid,On Leave,3.3,employee642@example.in
+EMP0916,Aarav,Reddy,Female,22.0,Indore,Finance,Accountant,Bachelor's,Full-time,2024-02-25,2.0,55267.0,5.0,16.0,16.0,10.0,Hybrid,Active,2.8,employee916@example.in
+EMP0753,Reyansh,Singh,Female,25.0,Jaipur,Product,Product Manager,Diploma,Full-time,2014-07-15,0.0,134918.0,3.8,26.0,9.0,22.0,No,Active,2.7,employee753@example.in
+EMP0807,Saanvi,Joshi,Female,23.0,Chennai,Customer Support,Support Associate,Bachelor's,Contract,2015-12-09,13.0,74972.0,,33.0,12.0,17.0,No,Active,3.1,Unknown
+EMP0920,Priya,Patel,Female,30.0,Unknown,Marketing,Digital Marketing Specialist,Master's,Full-time,2022-01-20,2.0,40833.0,3.4,16.0,32.0,6.0,No,Resigned,5.0,employee920@example.in
+EMP0625,Aisha,Reddy,Female,33.0,Chennai,Engineering,Senior Software Engineer,Master's,Full-time,2021-08-26,8.0,109091.0,3.3,16.0,13.0,10.0,No,Active,1.8,employee625@example.in
+EMP0875,Pooja,Rao,Male,31.0,Nagpur,Product,Associate Product Manager,Master's,Full-time,2017-11-23,8.0,65265.0,4.8,12.0,0.0,13.0,No,On Leave,2.7,employee875@example.in
+EMP0761,Meera,Sharma,Male,23.0,Pune,Data,BI Analyst,Master's,Full-time,2025-03-17,0.0,71832.0,,14.0,22.0,22.0,Yes,On Leave,4.5,employee761@example.in
+EMP0387,Myra,Gupta,Male,31.0,Indore,Finance,Financial Analyst,Bachelor's,Full-time,2019-09-24,6.0,60890.0,3.5,0.0,17.0,16.0,Hybrid,Active,4.6,employee387@example.in
+EMP0973,Sai,Sharma,Female,28.0,Indore,Customer Support,Support Manager,Diploma,Full-time,2017-12-18,10.0,62273.0,2.0,8.0,7.0,18.0,Hybrid,Active,3.1,employee973@example.in
+EMP0510,Ishaan,Shah,Male,34.0,Bengaluru,Engineering,QA Engineer,Bachelor's,Full-time,2015-02-18,10.0,95631.0,3.3,8.0,28.0,17.0,No,Active,2.4,employee510@example.in
+EMP0268,Rohan,Reddy,Non-binary,37.0,Indore,Sales,Sales Executive,Bachelor's,Full-time,2014-09-09,15.0,81813.0,4.2,1.0,25.0,8.0,Hybrid,Active,2.6,employee268@example.in
+EMP0820,Saanvi,Patel,Female,29.0,Chennai,Operations,Unknown,Unknown,Full-time,2021-05-16,0.0,69261.0,3.7,11.0,31.0,13.0,Yes,Active,4.6,employee820@example.in
+EMP0442,Karan,Kulkarni,Male,21.0,Hyderabad,Product,Associate Product Manager,Bachelor's,Full-time,2023-01-27,1.0,77210.0,2.5,10.0,10.0,10.0,Hybrid,Active,3.4,employee442@example.in
+EMP0497,Reyansh,Gupta,Female,42.0,Mumbai,Product,Product Analyst,Bachelor's,Full-time,2022-04-09,5.0,112643.0,4.5,21.0,17.0,5.0,No,Active,4.4,employee497@example.in
+EMP0113,Neha,Sharma,Male,24.0,Mumbai,Finance,Accountant,Bachelor's,Full-time,2020-03-02,7.0,,3.0,0.0,22.0,9.0,Hybrid,Resigned,4.5,employee113@example.in
+EMP0692,Ishita,Iyer,Male,33.0,Jaipur,Engineering,Software Engineer,Bachelor's,Full-time,2012-10-27,16.0,105537.0,2.7,15.0,19.0,17.0,Yes,Active,3.9,employee692@example.in
+EMP0233,Priya,Iyer,Male,27.0,Bengaluru,Data,Data Analyst,Bachelor's,Full-time,2014-10-05,13.0,125949.0,3.2,6.0,20.0,13.0,Hybrid,Active,2.5,employee233@example.in
+EMP0870,Sai,Kulkarni,Female,38.0,Nagpur,Sales,Unknown,Bachelor's,Full-time,2016-10-22,9.0,89954.0,3.9,14.0,28.0,13.0,Yes,Active,3.0,employee870@example.in
+EMP0608,Rohan,Verma,Male,31.0,Jaipur,Product,Associate Product Manager,Unknown,Part-time,2017-12-03,7.0,,2.8,10.0,34.0,11.0,Hybrid,Active,0.0,employee608@example.in
+EMP0672,Krishna,Kulkarni,Male,38.0,Kochi,Operations,Operations Executive,Diploma,Full-time,2013-09-23,12.0,86780.0,4.6,18.0,21.0,18.0,No,Active,3.4,employee672@example.in
+EMP0374,Arjun,Verma,Male,32.0,Mumbai,Sales,Sales Executive,Bachelor's,Full-time,2018-02-14,11.0,83950.0,3.9,25.0,27.0,1.0,Hybrid,Active,4.1,employee374@example.in
+EMP0982,Neha,Sharma,Male,35.0,Jaipur,Engineering,Senior Software Engineer,Bachelor's,Full-time,2017-10-21,7.0,100897.0,3.1,3.0,12.0,12.0,Yes,Active,4.9,employee982@example.in
+EMP0843,Aarav,Kumar,Male,33.0,Chennai,Product,Product Analyst,Bachelor's,Part-time,2016-11-02,13.0,122422.0,3.0,10.0,12.0,19.0,No,Active,2.7,employee843@example.in
+EMP0234,Ira,Singh,Female,38.0,Bengaluru,Marketing,Digital Marketing Specialist,Bachelor's,Contract,2015-09-22,13.0,72988.0,4.2,15.0,20.0,17.0,Hybrid,Active,4.8,employee234@example.in
+EMP0786,Aisha,Nair,Female,36.0,Kochi,Engineering,Software Engineer,Bachelor's,Full-time,2019-04-08,0.0,86646.0,3.7,9.0,7.0,8.0,No,Active,4.7,employee786@example.in
+EMP0677,Ananya,Sharma,Female,25.0,Kochi,Data,BI Analyst,Bachelor's,Intern,Unknown,4.0,84931.0,3.8,3.0,0.0,4.0,Yes,Active,3.4,employee677@example.in
+EMP0318,Sai,Kulkarni,Female,39.0,Mumbai,Engineering,Software Engineer,Unknown,Full-time,2021-04-22,5.0,98265.0,3.5,13.0,19.0,1.0,Hybrid,Active,2.4,employee318@example.in
+EMP0649,Priya,Iyer,Female,32.0,Kolkata,Data,Data Analyst,Diploma,Full-time,2016-07-19,10.0,93793.0,3.3,13.0,40.0,12.0,Yes,Active,3.3,employee649@example.in
+EMP0411,Vivaan,Singh,Male,32.0,Kolkata,Engineering,Software Engineer,Unknown,Full-time,Unknown,9.0,110715.0,2.8,12.0,5.0,6.0,Yes,Terminated,4.7,employee411@example.in
+EMP0899,Neha,Joshi,Female,33.0,Kochi,Engineering,Software Engineer,Bachelor's,Full-time,2023-02-14,2.0,,2.8,22.0,25.0,17.0,Hybrid,Active,3.1,employee899@example.in
+EMP0710,Diya,Kumar,Unknown,32.0,Mumbai,Finance,Financial Analyst,Bachelor's,Full-time,2020-07-03,9.0,85568.0,3.3,0.0,14.0,13.0,No,Active,3.4,employee710@example.in
+EMP0359,Ananya,Reddy,Female,37.0,Delhi,HR,HR Manager,Bachelor's,Full-time,2018-03-27,11.0,65327.0,3.6,24.0,32.0,13.0,Yes,Active,3.2,employee359@example.in
+EMP0259,Ira,Verma,Female,35.0,Ahmedabad,Product,Product Manager,Master's,Intern,2013-08-18,16.0,118534.0,3.8,10.0,6.0,12.0,No,Active,2.8,employee259@example.in
+EMP0745,Priya,Sharma,Male,,Hyderabad,HR,Recruiter,Bachelor's,Full-time,2016-12-01,10.0,68071.0,4.0,12.0,28.0,14.0,Hybrid,Resigned,3.1,employee745@example.in
+EMP0628,Aisha,Patel,Female,,Mumbai,Data,BI Analyst,Bachelor's,Contract,Unknown,14.0,98856.0,3.3,16.0,15.0,6.0,Yes,Active,2.6,employee628@example.in
+EMP0633,Aisha,Kulkarni,Female,39.0,Kochi,Engineering,Software Engineer,PhD,Full-time,2021-01-07,7.0,93653.0,4.5,19.0,16.0,6.0,Hybrid,Active,4.4,employee633@example.in
+EMP0283,Ishaan,Verma,Male,35.0,Hyderabad,Finance,Financial Analyst,Master's,Full-time,2012-08-08,15.0,99672.0,2.2,18.0,20.0,14.0,Yes,Active,3.0,employee283@example.in
+EMP0377,Amit,Gupta,Male,31.0,Kolkata,Data,Data Engineer,Master's,Full-time,2016-01-18,12.0,,3.6,0.0,16.0,9.0,Hybrid,Active,4.8,employee377@example.in
+EMP0385,Karan,Sharma,Unknown,36.0,Delhi,Data,Data Analyst,Master's,Full-time,2015-07-16,12.0,103703.0,4.3,19.0,15.0,15.0,Hybrid,Active,4.1,employee385@example.in
+EMP0225,Rahul,Deshmukh,Male,,Hyderabad,Sales,Sales Manager,Bachelor's,Full-time,2012-09-13,17.0,92848.0,2.1,4.0,31.0,21.0,Hybrid,Active,3.5,employee225@example.in
+EMP0954,Ishaan,Mehta,Male,36.0,Nagpur,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2017-07-05,7.0,61811.0,3.7,9.0,7.0,4.0,No,Active,1.5,employee954@example.in
+EMP0815,Vivaan,Patel,Female,23.0,Kolkata,IT,IT Manager,Bachelor's,Full-time,2017-12-11,9.0,74995.0,4.1,15.0,0.0,2.0,No,Active,4.7,employee815@example.in
+EMP0473,Priya,Sharma,Female,41.0,Chennai,Sales,Sales Manager,Master's,Full-time,2020-12-12,9.0,68532.0,,14.0,23.0,15.0,No,Active,4.2,employee473@example.in
+EMP0348,Amit,Sharma,Male,27.0,Jaipur,IT,IT Manager,Bachelor's,Part-time,2015-08-10,13.0,84734.0,,23.0,23.0,11.0,Hybrid,Active,4.1,employee348@example.in
+EMP0506,Aarav,Deshmukh,Female,38.0,Hyderabad,Operations,Operations Manager,Diploma,Full-time,2015-07-14,0.0,71227.0,,28.0,22.0,15.0,No,Active,4.4,employee506@example.in
+EMP0640,Krishna,Gupta,Male,28.0,Kolkata,Engineering,Senior Software Engineer,Bachelor's,Part-time,2025-01-23,0.0,98179.0,,10.0,16.0,13.0,Hybrid,Active,3.5,Unknown
+EMP0988,Aisha,Mehta,Female,33.0,Mumbai,Customer Support,Support Specialist,Bachelor's,Full-time,2023-01-05,5.0,47611.0,3.1,18.0,8.0,12.0,No,Active,3.7,employee988@example.in
+EMP0929,Priya,Joshi,Female,29.0,Pune,Finance,Accountant,Bachelor's,Full-time,2015-03-16,13.0,79234.0,2.7,6.0,6.0,15.0,Hybrid,Active,3.1,employee929@example.in
+EMP0906,Priya,Iyer,Male,35.0,Jaipur,Sales,Sales Manager,Master's,Full-time,2022-08-24,5.0,59078.0,2.6,19.0,29.0,19.0,Hybrid,Active,2.9,employee906@example.in
+EMP0620,Saanvi,Sharma,Male,29.0,Bengaluru,Finance,Accountant,Bachelor's,Full-time,Unknown,13.0,90648.0,4.1,14.0,12.0,12.0,Unknown,Active,3.4,employee620@example.in
+EMP0856,Reyansh,Shah,Male,29.0,Bengaluru,Engineering,QA Engineer,Bachelor's,Full-time,2022-09-27,3.0,,3.2,7.0,17.0,16.0,Yes,Active,4.5,employee856@example.in
+EMP0804,Ishita,Reddy,Male,29.0,Mumbai,Sales,Account Manager,Bachelor's,Full-time,2014-03-01,11.0,77390.0,3.6,3.0,0.0,16.0,Hybrid,Active,3.8,employee804@example.in
+EMP0646,Kavya,Rao,Female,21.0,Chennai,Customer Support,Support Specialist,Master's,Full-time,2020-09-19,8.0,56460.0,3.1,10.0,32.0,7.0,Hybrid,Active,2.2,employee646@example.in
+EMP0847,Neha,Joshi,Female,37.0,Nagpur,IT,Unknown,Bachelor's,Full-time,2022-07-02,6.0,75746.0,3.8,15.0,10.0,8.0,No,Active,2.2,employee847@example.in
+EMP0557,Rahul,Deshmukh,Male,29.0,Pune,Finance,Accountant,Bachelor's,Full-time,2019-06-07,7.0,70867.0,3.7,8.0,19.0,6.0,Hybrid,Active,2.4,employee557@example.in
+EMP0958,Saanvi,Gupta,Unknown,31.0,Nagpur,Sales,Account Manager,Master's,Full-time,Unknown,5.0,,3.6,24.0,17.0,10.0,Hybrid,Active,2.4,employee958@example.in
+EMP0578,Vivaan,Joshi,Female,44.0,Jaipur,Marketing,Digital Marketing Specialist,Master's,Full-time,2020-10-03,8.0,62823.0,3.0,23.0,23.0,11.0,No,Active,3.8,employee578@example.in
+EMP0796,Kavya,Rao,Female,27.0,Kochi,Engineering,QA Engineer,Bachelor's,Contract,2020-05-17,4.0,72004.0,4.2,11.0,10.0,1.0,Yes,Active,2.5,employee796@example.in
+EMP0086,Sai,Mehta,Male,30.0,Mumbai,Data,BI Analyst,Bachelor's,Full-time,2022-12-12,7.0,73828.0,1.3,2.0,29.0,8.0,Yes,Active,4.8,employee86@example.in
+EMP0243,Aisha,Patel,Male,28.0,Ahmedabad,IT,IT Support Engineer,PhD,Full-time,2021-09-25,4.0,55083.0,4.1,11.0,9.0,3.0,Hybrid,Active,5.0,employee243@example.in
+EMP0699,Karan,Kulkarni,Female,23.0,Chennai,Engineering,QA Engineer,PhD,Full-time,2017-05-07,9.0,100484.0,1.6,9.0,17.0,5.0,Hybrid,Active,3.3,employee699@example.in
+EMP0160,Pooja,Mehta,Male,40.0,Chennai,HR,HR Manager,Bachelor's,Full-time,2013-10-14,12.0,78147.0,3.2,22.0,0.0,5.0,Yes,On Leave,3.2,employee160@example.in
+EMP0525,Vikram,Kumar,Male,28.0,Nagpur,Sales,Sales Manager,Bachelor's,Full-time,2021-11-23,0.0,62971.0,3.0,27.0,22.0,14.0,Hybrid,Active,3.4,employee525@example.in
+EMP0036,Kavya,Patel,Female,34.0,Indore,Operations,Operations Manager,Master's,Full-time,2018-08-10,9.0,84323.0,2.2,1.0,13.0,9.0,Hybrid,Active,1.9,employee36@example.in
+EMP0541,Vikram,Kumar,Female,32.0,Pune,Marketing,Marketing Executive,Master's,Full-time,2013-02-03,14.0,85214.0,3.2,9.0,36.0,10.0,Hybrid,Active,3.0,employee541@example.in
+EMP0171,Reyansh,Singh,Unknown,39.0,Kolkata,Finance,Financial Analyst,Bachelor's,Full-time,Unknown,7.0,,3.5,0.0,4.0,9.0,Yes,Active,0.0,employee171@example.in
+EMP0655,Ira,Nair,Male,38.0,Hyderabad,Finance,Finance Manager,Bachelor's,Full-time,2023-04-07,1.0,71293.0,2.3,15.0,23.0,14.0,Unknown,Active,3.3,employee655@example.in
+EMP0891,Aditya,Sharma,Female,40.0,Nagpur,Sales,Sales Manager,Bachelor's,Full-time,2022-08-03,7.0,,3.2,16.0,13.0,20.0,Yes,Active,3.4,employee891@example.in
+EMP0858,Vihaan,Reddy,Female,35.0,Kolkata,Operations,Operations Manager,Bachelor's,Full-time,2019-02-19,7.0,39586.0,3.6,0.0,17.0,17.0,Hybrid,Active,3.4,employee858@example.in
+EMP0848,Pooja,Nair,Male,34.0,Ahmedabad,Finance,Finance Manager,PhD,Full-time,2012-06-20,14.0,95053.0,3.2,9.0,16.0,13.0,Hybrid,Resigned,4.3,employee848@example.in
+EMP0151,Riya,Deshmukh,Female,29.0,Ahmedabad,Finance,Finance Manager,Bachelor's,Full-time,2021-03-23,7.0,75706.0,2.9,17.0,26.0,12.0,Yes,On Leave,3.3,Unknown
+EMP0734,Nikhil,Mehta,Male,32.0,Chennai,Finance,Finance Manager,Master's,Contract,2022-10-05,6.0,64842.0,2.8,12.0,17.0,11.0,No,Active,3.2,employee734@example.in
+EMP0096,Priya,Iyer,Female,35.0,Unknown,Product,Product Analyst,Bachelor's,Full-time,2015-03-08,14.0,136443.0,3.5,10.0,14.0,13.0,No,Active,3.6,employee96@example.in
+EMP0564,Aarav,Kulkarni,Female,39.0,Mumbai,Sales,Account Manager,Unknown,Part-time,2020-06-03,0.0,63235.0,3.3,0.0,10.0,3.0,Yes,Active,3.7,employee564@example.in
+EMP0241,Myra,Kumar,Female,,Kochi,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2012-01-11,12.0,73528.0,4.0,11.0,21.0,9.0,No,Active,4.3,employee241@example.in
+EMP0743,Meera,Patel,Female,33.0,Kochi,Product,Product Analyst,Bachelor's,Full-time,2013-08-11,14.0,106810.0,2.5,17.0,0.0,9.0,No,Active,4.2,employee743@example.in
+EMP0575,Vivaan,Shah,Female,33.0,Bengaluru,Engineering,Software Engineer,Bachelor's,Part-time,2024-09-24,4.0,90160.0,3.8,24.0,34.0,15.0,Yes,On Leave,1.4,employee575@example.in
+EMP0691,Pooja,Joshi,Female,34.0,Ahmedabad,IT,IT Manager,Master's,Full-time,2025-11-06,0.0,56827.0,2.6,1.0,27.0,11.0,No,Active,2.5,employee691@example.in
+EMP0461,Vikram,Verma,Male,37.0,Delhi,Product,Associate Product Manager,Bachelor's,Full-time,2025-12-16,3.0,90495.0,4.5,4.0,28.0,9.0,Yes,Active,0.0,employee461@example.in
+EMP0554,Priya,Shah,Female,26.0,Delhi,HR,HR Manager,Master's,Full-time,2014-07-26,12.0,70635.0,3.3,4.0,21.0,11.0,Hybrid,Active,3.4,employee554@example.in
+EMP0889,Sai,Verma,Male,27.0,Unknown,Engineering,Senior Software Engineer,Bachelor's,Full-time,2021-06-05,4.0,82378.0,3.2,0.0,32.0,13.0,Yes,Active,3.5,employee889@example.in
+EMP0207,Ishaan,Deshmukh,Male,,Indore,Sales,Sales Executive,Bachelor's,Full-time,2019-08-14,6.0,50903.0,3.1,19.0,27.0,18.0,Hybrid,Active,4.2,employee207@example.in
+EMP0393,Neha,Singh,Female,35.0,Bengaluru,Sales,Sales Manager,Bachelor's,Contract,Unknown,13.0,,3.2,10.0,7.0,18.0,Hybrid,Active,4.1,employee393@example.in
+EMP0795,Reyansh,Gupta,Female,34.0,Kochi,Sales,Account Manager,Unknown,Full-time,2014-06-08,10.0,86573.0,,12.0,28.0,16.0,Hybrid,Active,1.7,employee795@example.in
+EMP0398,Aisha,Shah,Female,23.0,Jaipur,Product,Associate Product Manager,Bachelor's,Full-time,2021-07-06,0.0,121688.0,4.6,16.0,0.0,5.0,No,Active,2.0,employee398@example.in
+EMP0767,Ishaan,Nair,Male,33.0,Hyderabad,Customer Support,Support Associate,Unknown,Intern,2014-01-05,10.0,59983.0,4.7,15.0,17.0,0.0,No,Active,4.9,employee767@example.in
+EMP0849,Saanvi,Mehta,Female,45.0,Pune,Data,Data Analyst,Bachelor's,Full-time,2015-04-09,9.0,,4.0,0.0,9.0,14.0,Hybrid,Active,3.6,employee849@example.in
+EMP0218,Myra,Shah,Male,40.0,Hyderabad,Engineering,Software Engineer,Bachelor's,Full-time,2023-11-03,5.0,,3.3,0.0,18.0,6.0,No,Active,3.9,employee218@example.in
+EMP0005,Reyansh,Sharma,Female,32.0,Bengaluru,Engineering,Unknown,Bachelor's,Full-time,2018-06-18,11.0,85257.0,3.1,13.0,24.0,10.0,Hybrid,Active,3.2,Unknown
+EMP0769,Aarav,Kumar,Unknown,29.0,Pune,Customer Support,Support Specialist,Bachelor's,Full-time,Unknown,3.0,inf,3.3,10.0,14.0,9.0,Hybrid,Active,4.9,employee769@example.in
+EMP0643,Pooja,Sharma,Female,24.0,Kolkata,Sales,Sales Executive,Bachelor's,Full-time,2019-10-24,7.0,75946.0,3.9,0.0,18.0,12.0,No,On Leave,3.2,employee643@example.in
+EMP0930,Amit,Kulkarni,Female,43.0,Indore,Data,Data Engineer,Master's,Full-time,2013-10-07,11.0,78361.0,3.2,6.0,14.0,9.0,Hybrid,Active,2.8,employee930@example.in
+EMP0613,Ira,Patel,Male,26.0,Mumbai,Marketing,Marketing Executive,Master's,Full-time,2024-10-10,1.0,39849.0,,16.0,26.0,16.0,Hybrid,Active,4.0,employee613@example.in
+EMP0739,Rohan,Patel,Male,26.0,Mumbai,HR,HR Manager,Master's,Full-time,2025-02-04,4.0,49711.0,3.5,21.0,24.0,3.0,No,Active,3.4,employee739@example.in
+EMP0547,Aarav,Shah,Female,34.0,Ahmedabad,Customer Support,Support Associate,Master's,Full-time,2015-05-16,14.0,86859.0,4.5,5.0,9.0,14.0,Hybrid,Active,4.3,employee547@example.in
+EMP0726,Karan,Singh,Male,25.0,Pune,Unknown,Operations Analyst,Master's,Full-time,2013-04-04,11.0,77446.0,4.3,19.0,0.0,4.0,Yes,Active,4.9,employee726@example.in
+EMP0684,Aisha,Kumar,Female,32.0,Nagpur,HR,HR Executive,Bachelor's,Full-time,2017-08-21,11.0,,,19.0,7.0,13.0,Hybrid,Active,2.3,employee684@example.in
+EMP0099,Sneha,Verma,Male,38.0,Kolkata,Unknown,Sales Manager,Bachelor's,Full-time,2023-06-26,6.0,67955.0,3.9,13.0,41.0,6.0,Hybrid,Active,4.6,employee99@example.in
+EMP0805,Myra,Sharma,Non-binary,33.0,Kochi,Marketing,Unknown,Master's,Full-time,2025-01-23,3.0,52148.0,3.7,9.0,28.0,13.0,No,Active,0.0,employee805@example.in
+EMP0728,Riya,Reddy,Female,37.0,Chennai,Marketing,Marketing Manager,Bachelor's,Full-time,2023-05-03,5.0,55372.0,2.7,12.0,10.0,9.0,Hybrid,Active,3.0,employee728@example.in
+EMP0574,Arjun,Rao,Male,39.0,Jaipur,Finance,Financial Analyst,Bachelor's,Full-time,2017-02-05,11.0,106247.0,3.4,5.0,12.0,6.0,No,Active,3.2,employee574@example.in
+EMP0407,Neha,Nair,Male,44.0,Chennai,Product,Product Analyst,Master's,Full-time,Unknown,9.0,117810.0,2.4,10.0,20.0,16.0,Hybrid,Unknown,3.5,employee407@example.in
+EMP0503,Diya,Patel,Non-binary,31.0,Hyderabad,Marketing,Digital Marketing Specialist,Diploma,Full-time,2015-03-09,13.0,83977.0,3.3,4.0,31.0,19.0,Hybrid,Active,4.2,employee503@example.in
+EMP0048,Vikram,Kumar,Female,27.0,Unknown,Engineering,Engineering Manager,Bachelor's,Full-time,2024-05-18,0.0,49521.0,2.1,11.0,27.0,17.0,Hybrid,Active,2.7,employee48@example.in
+EMP0033,Saanvi,Mehta,Male,28.0,Unknown,Marketing,Marketing Manager,Bachelor's,Full-time,2020-10-21,8.0,,3.5,3.0,25.0,15.0,Hybrid,Active,3.8,employee33@example.in
+EMP0780,Pooja,Joshi,Male,42.0,Kochi,Sales,Account Manager,Master's,Full-time,2015-02-02,14.0,81304.0,3.6,9.0,20.0,21.0,Yes,Active,4.7,employee780@example.in
+EMP0840,Sneha,Shah,Female,29.0,Indore,Sales,Account Manager,Bachelor's,Full-time,2014-06-04,11.0,77439.0,3.2,20.0,8.0,14.0,Hybrid,On Leave,3.2,employee840@example.in
+EMP0201,Rahul,Sharma,Non-binary,,Pune,Data,BI Analyst,Master's,Contract,2023-03-25,1.0,65387.0,3.6,14.0,36.0,8.0,Yes,Active,3.5,employee201@example.in
+EMP0135,Meera,Mehta,Female,34.0,Pune,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2018-02-08,7.0,43579.0,3.8,10.0,0.0,9.0,Yes,Active,4.1,employee135@example.in
+EMP0028,Vihaan,Patel,Female,32.0,Hyderabad,Sales,Unknown,Bachelor's,Full-time,2018-12-12,6.0,64480.0,2.8,0.0,0.0,6.0,Yes,Active,5.0,employee28@example.in
+EMP0881,Aadhya,Shah,Male,,Mumbai,Product,Associate Product Manager,Bachelor's,Full-time,2018-06-23,0.0,112420.0,3.6,5.0,27.0,9.0,Yes,Unknown,3.5,employee881@example.in
+EMP0231,Aditya,Patel,Male,35.0,Mumbai,Data,Unknown,Bachelor's,Full-time,2016-09-06,10.0,81679.0,3.6,21.0,10.0,12.0,No,Active,3.3,Unknown
+EMP0490,Ishaan,Kulkarni,Male,27.0,Indore,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2020-03-08,7.0,53155.0,2.5,7.0,8.0,20.0,No,Active,4.0,employee490@example.in
+EMP0773,Ishita,Rao,Female,36.0,Kochi,Engineering,Software Engineer,Bachelor's,Contract,2019-09-06,10.0,90453.0,4.0,16.0,22.0,3.0,No,Active,2.4,employee773@example.in
+EMP0379,Arjun,Singh,Female,26.0,Jaipur,Engineering,Software Engineer,Bachelor's,Contract,2022-03-13,3.0,105106.0,4.2,5.0,28.0,21.0,Yes,Active,3.0,employee379@example.in
+EMP0289,Saanvi,Reddy,Female,25.0,Pune,Engineering,Engineering Manager,Bachelor's,Full-time,2014-08-17,10.0,83710.0,3.4,9.0,0.0,22.0,No,Active,4.6,employee289@example.in
+EMP0419,Diya,Deshmukh,Male,22.0,Indore,Finance,Unknown,Unknown,Full-time,2021-01-02,3.0,58941.0,3.3,25.0,18.0,9.0,Hybrid,Active,4.0,employee419@example.in
+EMP0675,Reyansh,Gupta,Female,22.0,Delhi,IT,System Administrator,Master's,Full-time,2022-08-12,5.0,50188.0,3.0,12.0,11.0,0.0,Yes,Active,3.5,employee675@example.in
+EMP0392,Rohan,Verma,Female,37.0,Pune,HR,HR Executive,Diploma,Full-time,Unknown,3.0,38901.0,3.7,0.0,13.0,12.0,No,Active,3.2,employee392@example.in
+EMP0593,Vikram,Verma,Female,29.0,Pune,Data,Data Scientist,Diploma,Full-time,2021-12-10,6.0,98948.0,1.5,25.0,24.0,24.0,No,Active,3.5,employee593@example.in
+EMP0499,Neha,Rao,Female,30.0,Kochi,Sales,Sales Manager,Master's,Full-time,2021-09-01,4.0,50744.0,3.5,23.0,16.0,16.0,No,Active,3.5,employee499@example.in
+EMP0139,Vikram,Iyer,Male,42.0,Kolkata,Sales,Sales Executive,Bachelor's,Full-time,2014-07-01,14.0,92565.0,3.1,12.0,45.0,16.0,Hybrid,Active,4.8,employee139@example.in
+EMP0063,Pooja,Joshi,Male,26.0,Delhi,Sales,Sales Executive,Bachelor's,Full-time,2025-05-25,4.0,64998.0,3.8,4.0,22.0,5.0,Hybrid,Active,5.0,employee63@example.in
+EMP0472,Aarav,Kumar,Male,30.0,Jaipur,Operations,Operations Executive,Bachelor's,Full-time,2021-11-26,5.0,41987.0,,11.0,29.0,7.0,No,Active,2.1,employee472@example.in
+EMP0648,Rohan,Kumar,Male,21.0,Mumbai,Engineering,Software Engineer,Bachelor's,Full-time,2025-07-05,1.0,78061.0,2.1,9.0,12.0,19.0,Hybrid,Active,3.1,employee648@example.in
+EMP0129,Priya,Joshi,Non-binary,27.0,Mumbai,Data,Data Analyst,Bachelor's,Part-time,2020-04-14,6.0,75886.0,,21.0,46.0,3.0,Hybrid,Active,2.7,employee129@example.in
+EMP0977,Aisha,Rao,Female,28.0,Delhi,Engineering,QA Engineer,PhD,Contract,2024-05-27,0.0,68380.0,3.5,19.0,15.0,10.0,No,Active,2.8,employee977@example.in
+EMP0521,Neha,Singh,Female,27.0,Kolkata,Engineering,Senior Software Engineer,Bachelor's,Full-time,2022-01-14,7.0,100803.0,2.3,1.0,10.0,1.0,Hybrid,Active,3.5,employee521@example.in
+EMP0839,Amit,Gupta,Male,33.0,Hyderabad,Data,BI Analyst,Bachelor's,Full-time,2024-01-10,2.0,67536.0,3.4,21.0,21.0,10.0,No,Active,5.0,employee839@example.in
+EMP0963,Vivaan,Rao,Female,,Unknown,Engineering,Software Engineer,Diploma,Full-time,2023-10-16,6.0,,3.6,20.0,23.0,15.0,Unknown,Active,3.4,employee963@example.in
+EMP0065,Aisha,Sharma,Male,28.0,Delhi,Engineering,Software Engineer,Master's,Intern,2017-08-02,9.0,99743.0,3.3,15.0,18.0,12.0,Hybrid,Active,2.1,employee65@example.in
+EMP0813,Sneha,Reddy,Female,36.0,Jaipur,Product,Unknown,Bachelor's,Full-time,2023-12-05,6.0,104093.0,2.9,21.0,18.0,7.0,Hybrid,Resigned,4.1,employee813@example.in
+EMP0015,Myra,Patel,Female,28.0,Chennai,Operations,Operations Analyst,Bachelor's,Part-time,2015-04-13,11.0,72957.0,4.9,1.0,7.0,21.0,Yes,Active,3.2,employee15@example.in
+EMP0157,Nikhil,Shah,Male,30.0,Indore,Data,Data Engineer,Bachelor's,Full-time,2019-07-01,5.0,79572.0,3.3,17.0,12.0,14.0,No,Active,2.6,employee157@example.in
+EMP0041,Meera,Mehta,Female,31.0,Bengaluru,Marketing,Marketing Manager,Bachelor's,Part-time,2022-01-08,3.0,44217.0,3.7,15.0,16.0,16.0,No,Terminated,3.0,employee41@example.in
+EMP0493,Diya,Gupta,Female,31.0,Chennai,Finance,Financial Analyst,Master's,Full-time,2019-10-01,5.0,68236.0,3.7,34.0,24.0,17.0,No,Active,3.2,employee493@example.in
+EMP0380,Priya,Nair,Female,24.0,Bengaluru,Data,Data Engineer,Bachelor's,Full-time,2025-12-21,0.0,83972.0,3.5,0.0,24.0,13.0,No,Active,2.7,employee380@example.in
+EMP0188,Sai,Kumar,Female,30.0,Delhi,Operations,Operations Manager,Bachelor's,Full-time,2021-07-05,5.0,51281.0,3.4,16.0,23.0,15.0,Unknown,On Leave,2.7,employee188@example.in
+EMP0764,Vivaan,Deshmukh,Male,40.0,Ahmedabad,Engineering,QA Engineer,Bachelor's,Full-time,2012-09-05,17.0,110628.0,3.7,14.0,11.0,9.0,Yes,Active,3.4,employee764@example.in
+EMP0217,Nikhil,Patel,Male,23.0,Kochi,Customer Support,Support Manager,Master's,Full-time,2023-08-16,6.0,61987.0,3.1,22.0,18.0,19.0,Hybrid,Active,4.1,employee217@example.in
+EMP0792,Riya,Rao,Male,36.0,Hyderabad,Marketing,Marketing Manager,Bachelor's,Full-time,2012-12-17,15.0,114838.0,4.0,7.0,3.0,6.0,Hybrid,Active,4.1,employee792@example.in
+EMP0053,Saanvi,Joshi,Female,38.0,Delhi,Data,Data Analyst,Bachelor's,Full-time,2012-04-21,12.0,104859.0,3.4,13.0,27.0,6.0,Hybrid,Active,3.8,employee53@example.in
+EMP0879,Karan,Patel,Male,34.0,Bengaluru,Operations,Operations Analyst,Bachelor's,Full-time,2016-10-06,10.0,71818.0,3.7,15.0,0.0,20.0,Hybrid,Active,5.0,employee879@example.in
+EMP0338,Priya,Reddy,Male,34.0,Pune,Unknown,Recruiter,Bachelor's,Full-time,2019-08-19,7.0,57858.0,2.2,15.0,20.0,16.0,Yes,Active,3.2,employee338@example.in
+EMP0749,Ishita,Mehta,Male,31.0,Kochi,Data,BI Analyst,Bachelor's,Part-time,2025-10-07,0.0,53003.0,3.2,0.0,18.0,13.0,Hybrid,Active,3.9,employee749@example.in
+EMP0720,Sneha,Verma,Female,24.0,Ahmedabad,Product,Product Analyst,Bachelor's,Intern,2015-03-25,14.0,110040.0,2.8,24.0,14.0,8.0,Unknown,Active,3.1,employee720@example.in
+EMP0725,Reyansh,Reddy,Male,39.0,Kolkata,Finance,Financial Analyst,Master's,Full-time,2018-06-08,10.0,80419.0,3.0,7.0,6.0,8.0,Hybrid,Active,4.0,employee725@example.in
+EMP0296,Meera,Mehta,Female,37.0,Indore,Operations,Operations Manager,Master's,Full-time,2014-09-26,12.0,83184.0,3.2,14.0,16.0,4.0,No,Terminated,3.1,employee296@example.in
+EMP0702,Priya,Shah,Female,32.0,Mumbai,Sales,Account Manager,Master's,Full-time,2019-03-10,8.0,67962.0,3.8,10.0,18.0,18.0,Hybrid,Active,4.1,employee702@example.in
+EMP0252,Vivaan,Shah,Female,41.0,Indore,Engineering,QA Engineer,Master's,Full-time,2019-11-13,6.0,76442.0,4.3,16.0,20.0,0.0,No,Active,3.5,employee252@example.in
+EMP0727,Meera,Nair,Male,33.0,Nagpur,Finance,Financial Analyst,Diploma,Full-time,2021-09-16,4.0,48527.0,3.2,16.0,13.0,12.0,Yes,Active,3.5,employee727@example.in
+EMP0462,Sai,Kumar,Female,23.0,Bengaluru,Marketing,Marketing Manager,Bachelor's,Full-time,2012-12-05,16.0,94003.0,3.5,0.0,17.0,13.0,No,Active,3.7,employee462@example.in
+EMP0456,Rahul,Reddy,Female,31.0,Jaipur,Engineering,Software Engineer,Bachelor's,Full-time,2025-05-21,0.0,,2.3,11.0,17.0,15.0,No,Active,3.1,employee456@example.in
+EMP0346,Arjun,Nair,Female,30.0,Hyderabad,Finance,Financial Analyst,Master's,Full-time,2020-10-18,8.0,65845.0,3.8,19.0,25.0,0.0,No,Active,3.9,employee346@example.in
+EMP0816,Vivaan,Kulkarni,Male,44.0,Indore,Finance,Finance Manager,Bachelor's,Contract,2015-04-13,10.0,99216.0,3.9,0.0,22.0,11.0,No,Active,4.6,employee816@example.in
+EMP0863,Vikram,Iyer,Male,33.0,Delhi,Product,Product Manager,Master's,Full-time,2015-03-10,12.0,95860.0,3.9,3.0,18.0,0.0,No,Active,5.0,employee863@example.in
+EMP0270,Riya,Sharma,Female,31.0,Kolkata,Data,Data Scientist,Bachelor's,Full-time,2015-02-01,13.0,127025.0,3.7,4.0,21.0,6.0,Hybrid,Active,3.7,employee270@example.in
+EMP0202,Rohan,Mehta,Female,,Delhi,Operations,Operations Executive,Bachelor's,Full-time,2020-05-15,6.0,45185.0,3.2,0.0,13.0,13.0,No,Active,0.0,employee202@example.in
+EMP0162,Ananya,Patel,Female,30.0,Hyderabad,Engineering,Software Engineer,Bachelor's,Full-time,2022-02-18,5.0,83466.0,4.3,0.0,19.0,9.0,No,Resigned,3.3,employee162@example.in
+EMP0556,Ira,Sharma,Male,30.0,Hyderabad,IT,IT Manager,Master's,Full-time,2025-07-04,0.0,26563.0,4.0,0.0,18.0,7.0,Yes,Active,2.5,employee556@example.in
+EMP0730,Riya,Deshmukh,Female,38.0,Ahmedabad,Operations,Operations Analyst,Bachelor's,Full-time,2012-07-26,16.0,89882.0,3.1,19.0,11.0,8.0,No,Active,4.2,employee730@example.in
+EMP0402,Diya,Deshmukh,Male,23.0,Jaipur,Operations,Operations Manager,Master's,Contract,2025-12-10,2.0,,3.6,9.0,24.0,11.0,Hybrid,Active,3.4,employee402@example.in
+EMP0703,Sai,Rao,Male,24.0,Jaipur,Data,Data Analyst,Bachelor's,Full-time,2018-11-02,9.0,113450.0,3.1,1.0,25.0,18.0,Yes,Active,3.9,employee703@example.in
+EMP0477,Rahul,Kulkarni,Male,,Indore,HR,Recruiter,Bachelor's,Full-time,Unknown,2.0,33963.0,4.3,8.0,19.0,2.0,No,Active,3.3,employee477@example.in
+EMP0822,Diya,Shah,Male,43.0,Delhi,Operations,Operations Analyst,Bachelor's,Full-time,2015-02-02,0.0,,4.7,14.0,10.0,10.0,No,Active,3.2,employee822@example.in
+EMP0772,Arjun,Nair,Female,29.0,Chennai,Data,Data Scientist,Master's,Full-time,2024-05-13,3.0,69611.0,3.7,8.0,13.0,8.0,Yes,Active,2.5,employee772@example.in
+EMP0106,Ira,Sharma,Male,,Kochi,Engineering,QA Engineer,Bachelor's,Full-time,2015-09-26,10.0,93545.0,2.5,13.0,6.0,19.0,Yes,Unknown,1.3,employee106@example.in
+EMP0566,Saanvi,Kulkarni,Female,36.0,Nagpur,Operations,Operations Manager,Master's,Intern,2012-01-14,15.0,,2.0,5.0,5.0,21.0,No,Active,3.2,employee566@example.in
+EMP0390,Saanvi,Deshmukh,Female,,Jaipur,Engineering,Senior Software Engineer,Bachelor's,Part-time,2018-11-09,11.0,98949.0,3.4,11.0,34.0,0.0,Hybrid,Active,2.5,employee390@example.in
+EMP0002,Ishita,Patel,Male,28.0,Indore,Engineering,QA Engineer,Master's,Full-time,2023-05-13,2.0,62262.0,3.7,15.0,0.0,22.0,Hybrid,Active,2.8,employee2@example.in
+EMP0938,Aditya,Singh,Male,,Kolkata,Data,Data Analyst,Bachelor's,Full-time,Unknown,10.0,113288.0,3.4,15.0,26.0,18.0,Hybrid,Active,3.9,employee938@example.in
+EMP0983,Meera,Joshi,Male,28.0,Indore,Marketing,Unknown,Unknown,Contract,2017-06-19,8.0,66259.0,2.4,0.0,0.0,16.0,Hybrid,Active,4.3,employee983@example.in
+EMP0562,Myra,Sharma,Male,,Nagpur,Marketing,Digital Marketing Specialist,Bachelor's,Full-time,2018-01-24,6.0,49576.0,2.7,17.0,10.0,7.0,No,Active,3.7,employee562@example.in
+EMP0081,Aisha,Shah,Female,43.0,Kolkata,Unknown,Software Engineer,Master's,Full-time,2019-04-26,7.0,94173.0,2.5,14.0,37.0,14.0,No,On Leave,3.1,employee81@example.in
+EMP0206,Meera,Reddy,Male,36.0,Nagpur,Operations,Operations Analyst,Master's,Full-time,2015-02-09,13.0,76407.0,2.4,15.0,38.0,18.0,Hybrid,On Leave,4.3,employee206@example.in
+EMP0035,Meera,Kumar,Male,32.0,Kolkata,Sales,Account Manager,Unknown,Full-time,2016-11-13,8.0,72421.0,3.2,14.0,0.0,6.0,Hybrid,On Leave,4.1,employee35@example.in
+EMP0776,Rohan,Patel,Female,35.0,Bengaluru,Data,BI Analyst,Master's,Intern,2016-03-18,13.0,117229.0,2.5,8.0,18.0,8.0,No,Active,2.8,employee776@example.in
+EMP0509,Riya,Joshi,Male,,Bengaluru,Data,Data Analyst,Bachelor's,Full-time,2022-09-19,6.0,75143.0,2.8,9.0,27.0,19.0,No,Active,5.0,employee509@example.in
+EMP0428,Meera,Mehta,Female,32.0,Kolkata,Engineering,Engineering Manager,Bachelor's,Full-time,2025-07-13,3.0,,3.6,13.0,24.0,8.0,Yes,Active,3.0,employee428@example.in
+EMP0455,Kavya,Reddy,Male,26.0,Jaipur,Finance,Financial Analyst,Bachelor's,Full-time,2015-08-16,13.0,,,11.0,35.0,15.0,Hybrid,Active,3.2,employee455@example.in
+EMP0367,Rahul,Sharma,Female,42.0,Unknown,Operations,Operations Manager,Master's,Contract,2013-11-05,11.0,95464.0,3.0,12.0,13.0,20.0,No,Active,1.1,employee367@example.in
+EMP0092,Meera,Rao,Female,37.0,Mumbai,Marketing,Digital Marketing Specialist,Master's,Part-time,2017-10-27,9.0,61249.0,4.5,9.0,26.0,13.0,No,Active,3.3,employee92@example.in
+EMP0340,Sai,Kulkarni,Male,31.0,Hyderabad,Marketing,Marketing Manager,Bachelor's,Contract,2018-09-26,6.0,52244.0,4.0,0.0,21.0,24.0,Hybrid,Active,3.5,employee340@example.in
+EMP0898,Amit,Mehta,Male,37.0,Delhi,Operations,Operations Executive,Bachelor's,Full-time,2023-12-18,3.0,50645.0,4.2,7.0,19.0,0.0,No,On Leave,2.7,employee898@example.in
+EMP0565,Arjun,Kulkarni,Male,25.0,Mumbai,Sales,Sales Executive,Unknown,Full-time,2017-04-04,7.0,62911.0,3.5,8.0,23.0,7.0,Hybrid,Active,2.4,employee565@example.in
+EMP0346,Arjun,Nair,Female,30.0,Hyderabad,Finance,Financial Analyst,Master's,Full-time,2020-10-18,8.0,65845.0,3.8,19.0,25.0,0.0,No,Active,3.9,employee346@example.in
+EMP0777,Saanvi,Shah,Female,,Pune,Sales,Sales Executive,Diploma,Full-time,2016-11-02,8.0,59177.0,3.1,17.0,27.0,13.0,Hybrid,Active,2.8,employee777@example.in
+EMP0242,Aarav,Joshi,Female,32.0,Delhi,Marketing,Marketing Manager,Bachelor's,Full-time,2020-07-24,4.0,63358.0,3.3,11.0,0.0,10.0,No,Unknown,4.8,employee242@example.in
+EMP0014,Aarav,Mehta,Female,31.0,Mumbai,Data,BI Analyst,Bachelor's,Contract,2024-02-17,2.0,71408.0,2.8,9.0,3.0,0.0,Yes,Active,2.8,employee14@example.in
+EMP0316,Sneha,Verma,Male,38.0,Kochi,Operations,Operations Executive,Bachelor's,Full-time,2012-01-12,17.0,91924.0,3.5,9.0,31.0,15.0,Hybrid,Active,3.9,employee316@example.in
+EMP0601,Myra,Singh,Male,24.0,Unknown,Customer Support,Support Specialist,Bachelor's,Full-time,2016-05-06,8.0,56552.0,3.4,0.0,8.0,5.0,Hybrid,Active,3.0,employee601@example.in
+EMP0388,Rohan,Kulkarni,Female,33.0,Kolkata,Customer Support,Support Associate,Bachelor's,Contract,2017-08-01,8.0,64426.0,2.9,15.0,16.0,2.0,Hybrid,Active,2.7,Unknown
+EMP0274,Ishaan,Iyer,Female,43.0,Bengaluru,Sales,Sales Executive,Master's,Full-time,2013-04-17,16.0,100218.0,3.1,14.0,29.0,21.0,No,Active,3.5,employee274@example.in
+EMP0167,Rohan,Mehta,Female,28.0,Mumbai,Sales,Sales Manager,Bachelor's,Contract,2019-03-01,6.0,60601.0,4.6,0.0,20.0,5.0,Yes,Active,3.1,employee167@example.in
+EMP0841,Rahul,Shah,Male,44.0,Unknown,Operations,Operations Manager,Bachelor's,Full-time,2014-03-17,14.0,100439.0,2.2,22.0,12.0,4.0,Hybrid,Active,2.8,employee841@example.in
+EMP0609,Sai,Singh,Male,29.0,Indore,Operations,Operations Manager,Diploma,Full-time,2019-09-07,7.0,63673.0,2.7,11.0,14.0,14.0,No,Active,2.0,employee609@example.in
+EMP0647,Ira,Patel,Male,35.0,Chennai,Engineering,Software Engineer,Bachelor's,Full-time,2023-04-18,2.0,106278.0,3.9,2.0,21.0,13.0,Hybrid,Active,4.6,employee647@example.in
+EMP0819,Vivaan,Shah,Female,31.0,Mumbai,Customer Support,Support Associate,Bachelor's,Full-time,2017-05-21,8.0,57852.0,,0.0,0.0,18.0,Hybrid,Active,2.4,employee819@example.in
+EMP0485,Karan,Patel,Female,29.0,Jaipur,Finance,Accountant,Bachelor's,Full-time,2019-04-19,8.0,,2.7,17.0,22.0,19.0,Yes,Unknown,3.9,employee485@example.in
+EMP0981,Karan,Rao,Female,28.0,Ahmedabad,Finance,Financial Analyst,Bachelor's,Part-time,2013-06-09,13.0,116452.0,3.1,7.0,15.0,14.0,Yes,Active,2.9,employee981@example.in
+EMP0505,Ananya,Reddy,Male,30.0,Mumbai,Product,Product Analyst,Master's,Full-time,2012-10-21,12.0,94008.0,4.5,13.0,1.0,13.0,Hybrid,Active,3.5,employee505@example.in
+EMP0832,Sai,Rao,Male,39.0,Mumbai,Sales,Sales Manager,Bachelor's,Full-time,2018-03-11,7.0,65339.0,,9.0,3.0,12.0,Yes,Active,0.0,employee832@example.in
+EMP0244,Saanvi,Rao,Male,39.0,Ahmedabad,Engineering,Software Engineer,Bachelor's,Full-time,2012-12-04,17.0,99265.0,3.5,5.0,36.0,10.0,Hybrid,Active,4.6,employee244@example.in
+EMP0567,Aisha,Kulkarni,Female,35.0,Jaipur,Data,Data Analyst,Bachelor's,Full-time,2017-04-18,11.0,86077.0,3.5,12.0,13.0,9.0,Hybrid,Active,4.1,Unknown
+EMP0876,Pooja,Joshi,Female,34.0,Pune,Engineering,QA Engineer,Master's,Full-time,2015-04-23,14.0,89994.0,4.2,13.0,22.0,13.0,Yes,Active,3.3,Unknown
+EMP0563,Aditya,Rao,Male,24.0,Indore,Data,Data Engineer,Master's,Full-time,2023-03-27,4.0,93825.0,2.8,15.0,15.0,22.0,No,Active,4.1,employee563@example.in
+EMP0687,Sai,Reddy,Female,28.0,Delhi,HR,HR Manager,Bachelor's,Full-time,2021-06-21,8.0,75070.0,3.7,7.0,31.0,0.0,Hybrid,Active,3.6,employee687@example.in
+EMP0190,Rahul,Mehta,Female,30.0,Chennai,Engineering,Software Engineer,Bachelor's,Full-time,2013-05-26,0.0,98390.0,3.3,20.0,4.0,10.0,Hybrid,Active,3.0,employee190@example.in
+EMP0783,Rohan,Shah,Female,21.0,Mumbai,Data,BI Analyst,Master's,Full-time,2016-03-08,9.0,89396.0,2.7,11.0,18.0,15.0,No,Active,4.5,employee783@example.in
+EMP0700,Vivaan,Nair,Female,45.0,Jaipur,Engineering,Engineering Manager,Bachelor's,Full-time,2017-08-09,9.0,107162.0,3.5,14.0,0.0,13.0,No,Unknown,3.7,employee700@example.in
+EMP0476,Kavya,Joshi,Male,25.0,Unknown,Finance,Accountant,Bachelor's,Full-time,2020-11-07,5.0,67757.0,3.4,11.0,14.0,12.0,Hybrid,Active,3.8,employee476@example.in
+EMP0682,Myra,Gupta,Male,36.0,Jaipur,Engineering,Engineering Manager,Diploma,Full-time,2017-08-10,7.0,,4.0,17.0,10.0,2.0,No,Resigned,2.7,employee682@example.in
+EMP0511,Amit,Nair,Male,26.0,Delhi,IT,System Administrator,Master's,Full-time,2021-04-17,5.0,55411.0,3.7,0.0,18.0,20.0,Yes,Active,3.8,employee511@example.in
+EMP0059,Sneha,Joshi,Male,27.0,Delhi,Finance,Financial Analyst,Bachelor's,Full-time,2017-08-26,7.0,61500.0,2.3,13.0,25.0,13.0,Yes,Active,3.8,employee59@example.in
+EMP0475,Vikram,Shah,Female,23.0,Chennai,HR,HR Executive,Bachelor's,Full-time,2025-04-07,0.0,49930.0,3.5,15.0,15.0,15.0,Yes,Active,5.0,employee475@example.in
+EMP0561,Nikhil,Gupta,Female,34.0,Indore,Data,Data Analyst,Bachelor's,Full-time,2017-04-01,8.0,82001.0,3.9,15.0,9.0,10.0,Hybrid,Unknown,2.4,employee561@example.in
+EMP0857,Sai,Joshi,Male,43.0,Bengaluru,Marketing,Digital Marketing Specialist,Diploma,Full-time,2021-12-21,8.0,77811.0,3.2,16.0,17.0,6.0,Hybrid,Active,0.0,employee857@example.in
+EMP0748,Myra,Sharma,Male,21.0,Chennai,Unknown,Product Manager,Bachelor's,Full-time,2016-06-15,12.0,137845.0,2.9,6.0,23.0,22.0,Hybrid,Resigned,3.2,employee748@example.in
+EMP0253,Krishna,Rao,Male,26.0,Kochi,Engineering,Engineering Manager,Bachelor's,Part-time,2019-07-05,5.0,71745.0,4.4,9.0,13.0,14.0,Hybrid,Resigned,4.4,employee253@example.in
+EMP0022,Rahul,Mehta,Female,35.0,Kochi,Sales,Sales Manager,Bachelor's,Full-time,2022-04-05,3.0,54651.0,3.7,19.0,7.0,11.0,Hybrid,Active,0.0,employee22@example.in
+EMP0314,Kavya,Sharma,Female,28.0,Delhi,Sales,Sales Executive,Bachelor's,Full-time,2025-04-09,0.0,,3.0,16.0,11.0,2.0,No,Active,3.1,employee314@example.in
+EMP0460,Rohan,Gupta,Male,27.0,Indore,Engineering,QA Engineer,Master's,Full-time,2025-05-17,4.0,93749.0,4.2,11.0,4.0,5.0,Yes,Active,1.6,employee460@example.in
+EMP0161,Rahul,Gupta,Female,32.0,Indore,Customer Support,Support Specialist,Bachelor's,Full-time,2021-08-26,6.0,53595.0,3.5,10.0,22.0,0.0,Yes,Active,3.5,employee161@example.in
+EMP0277,Aadhya,Singh,Male,39.0,Indore,Product,Product Analyst,Bachelor's,Contract,2019-10-14,7.0,85051.0,2.9,13.0,15.0,7.0,Yes,Active,3.1,employee277@example.in
+EMP0956,Saanvi,Sharma,Male,29.0,Chennai,Customer Support,Support Associate,Bachelor's,Full-time,2019-02-21,5.0,51729.0,3.1,19.0,20.0,9.0,No,Active,2.8,employee956@example.in
+EMP0192,Nikhil,Mehta,Female,32.0,Delhi,Marketing,Marketing Executive,Master's,Full-time,2018-06-07,6.0,46378.0,3.8,0.0,13.0,19.0,Yes,Resigned,3.1,employee192@example.in
+EMP0386,Priya,Kulkarni,Male,39.0,Unknown,Data,Data Engineer,Bachelor's,Full-time,2013-09-17,16.0,121398.0,,7.0,15.0,10.0,No,Active,5.0,employee386@example.in
+EMP0806,Pooja,Rao,Female,37.0,Kochi,Engineering,QA Engineer,Unknown,Full-time,2017-11-04,0.0,95175.0,1.8,15.0,0.0,0.0,Yes,Active,4.7,employee806@example.in
+EMP0414,Vikram,Singh,Male,30.0,Bengaluru,Marketing,Marketing Manager,Bachelor's,Full-time,2023-04-26,4.0,46689.0,4.8,18.0,31.0,15.0,No,Active,4.4,employee414@example.in
+EMP0492,Rahul,Rao,Male,27.0,Mumbai,Engineering,Software Engineer,Bachelor's,Full-time,2018-04-26,9.0,115217.0,3.3,13.0,23.0,8.0,Hybrid,Active,2.1,employee492@example.in
+EMP0344,Ishita,Joshi,Unknown,33.0,Indore,Product,Product Manager,Bachelor's,Full-time,Unknown,4.0,83163.0,4.3,7.0,15.0,0.0,No,Active,3.4,employee344@example.in
+EMP0770,Sai,Reddy,Male,,Jaipur,Sales,Sales Executive,Bachelor's,Full-time,2023-05-18,0.0,40551.0,1.7,8.0,29.0,11.0,No,Active,1.0,employee770@example.in
+EMP0309,Aarav,Rao,Female,32.0,Bengaluru,Operations,Operations Analyst,Bachelor's,Full-time,2016-12-10,8.0,92707.0,3.5,0.0,19.0,14.0,Hybrid,Active,4.8,employee309@example.in
+EMP0662,Ishita,Kumar,Male,36.0,Kochi,Product,Product Analyst,Master's,Full-time,2016-09-12,10.0,117657.0,3.4,5.0,9.0,8.0,Hybrid,Active,2.2,employee662@example.in
+EMP0131,Ishaan,Deshmukh,Female,27.0,Hyderabad,Sales,Sales Manager,Bachelor's,Full-time,2019-04-17,7.0,57267.0,3.2,5.0,12.0,0.0,No,Active,4.5,employee131@example.in
+EMP0664,Arjun,Rao,Female,41.0,Ahmedabad,Customer Support,Support Associate,Bachelor's,Full-time,2022-12-12,4.0,46693.0,,0.0,19.0,4.0,Yes,Active,4.5,employee664@example.in
+EMP0872,Priya,Joshi,Male,32.0,Kochi,IT,System Administrator,Master's,Full-time,2019-08-12,5.0,57259.0,3.1,0.0,31.0,6.0,Hybrid,Active,3.2,employee872@example.in
+EMP0100,Vikram,Kulkarni,Male,34.0,Chennai,Engineering,Engineering Manager,Master's,Full-time,2017-03-21,10.0,90008.0,2.3,19.0,21.0,8.0,Yes,Active,2.6,Unknown
+EMP0373,Ira,Singh,Female,36.0,Mumbai,Engineering,Senior Software Engineer,Bachelor's,Part-time,2022-08-19,5.0,74328.0,2.7,7.0,22.0,10.0,Yes,Active,2.5,employee373@example.in
+EMP0088,Aadhya,Sharma,Female,38.0,Kolkata,IT,IT Manager,Bachelor's,Full-time,2017-05-04,10.0,80398.0,4.2,11.0,0.0,11.0,No,Active,2.2,employee88@example.in
+EMP0459,Rohan,Kulkarni,Female,38.0,Chennai,Data,Data Engineer,Bachelor's,Full-time,2012-06-18,12.0,115157.0,,10.0,0.0,10.0,No,Active,5.0,employee459@example.in
+EMP0331,Meera,Gupta,Female,38.0,Pune,Sales,Sales Manager,Master's,Contract,2014-04-15,14.0,89539.0,3.7,7.0,4.0,20.0,Yes,On Leave,2.3,employee331@example.in
+EMP0215,Aditya,Rao,Female,36.0,Delhi,Engineering,Software Engineer,Diploma,Full-time,2020-01-12,7.0,88943.0,3.5,0.0,26.0,17.0,Yes,Active,3.3,employee215@example.in
+EMP0467,Sai,Patel,Female,,Chennai,Data,Data Scientist,Bachelor's,Full-time,2020-11-20,7.0,102216.0,4.2,2.0,4.0,18.0,No,Active,0.0,employee467@example.in
+EMP0122,Ananya,Kulkarni,Male,43.0,Chennai,Data,Data Scientist,Bachelor's,Full-time,2016-01-25,10.0,86586.0,2.6,18.0,5.0,17.0,Yes,Active,3.5,employee122@example.in
+EMP0615,Pooja,Shah,Female,35.0,Kochi,Engineering,QA Engineer,Bachelor's,Full-time,2023-11-05,1.0,69583.0,4.2,20.0,6.0,18.0,No,Active,3.3,employee615@example.in
+EMP0021,Aditya,Sharma,Male,32.0,Ahmedabad,Data,Data Scientist,Unknown,Full-time,2020-12-22,4.0,91758.0,4.5,0.0,12.0,14.0,Yes,Active,3.8,employee21@example.in
+EMP0701,Neha,Mehta,Male,32.0,Nagpur,Engineering,Senior Software Engineer,Bachelor's,Full-time,2020-12-16,6.0,73071.0,4.2,19.0,0.0,9.0,Yes,Active,2.2,employee701@example.in
+EMP0072,Saanvi,Reddy,Male,32.0,Bengaluru,Product,Product Analyst,Bachelor's,Full-time,2018-01-06,10.0,116551.0,2.7,1.0,13.0,14.0,Yes,On Leave,2.9,employee72@example.in
+EMP0107,Saanvi,Deshmukh,Female,38.0,Bengaluru,Product,Product Manager,Diploma,Full-time,2018-08-12,9.0,76982.0,3.2,0.0,14.0,10.0,Yes,Resigned,3.1,employee107@example.in
+EMP0271,Karan,Gupta,Male,30.0,Nagpur,Sales,Sales Executive,Bachelor's,Full-time,2023-06-05,4.0,31107.0,2.9,14.0,35.0,20.0,No,Active,0.0,employee271@example.in
+EMP0861,Sneha,Mehta,Male,33.0,Jaipur,Operations,Operations Analyst,Master's,Full-time,2015-02-12,10.0,-inf,4.0,10.0,32.0,8.0,Hybrid,Active,3.3,employee861@example.in
+EMP0436,Aisha,Sharma,Male,30.0,Nagpur,Engineering,Software Engineer,Bachelor's,Full-time,2025-07-18,1.0,58054.0,3.1,11.0,5.0,11.0,Unknown,Active,1.2,employee436@example.in
+EMP0103,Rohan,Patel,Female,33.0,Unknown,Product,Associate Product Manager,Diploma,Intern,2024-02-02,4.0,63388.0,3.5,4.0,12.0,12.0,Hybrid,On Leave,3.5,employee103@example.in
