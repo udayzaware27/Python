@@ -10,9 +10,9 @@ data = {
 df = pd.DataFrame(data)
 
 #SORT single column
-df.sort_values("Age", ascending=False, inplace=True)
+df.sort_values(by="Age", ascending=False, inplace=True)
 print(df)
 
 #SORT multiple columns
-df.sort_values(["Age", "Salary"], ascending=[True,False], inplace=True)
+df.sort_values(by=["Age", "Salary"], ascending=[True,False], inplace=True)
 print(df)
