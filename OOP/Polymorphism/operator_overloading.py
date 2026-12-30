@@ -13,8 +13,8 @@ class Cart:
 
 c1 = Cart(10)
 c2 = Cart(20)
-print(c1+c2)
+print(c1 + c2)
 
 c3 = Cart("Machine ")
 c4 = Cart("Learning")
-print(c3+c4)
+print(c3 + c4)
