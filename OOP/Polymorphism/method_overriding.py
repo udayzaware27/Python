@@ -4,7 +4,7 @@ class Employee:
 
 class Manager:
     def calculate_s(self):
-        return 50000+10000
+        return 50000 + 10000
 
 emp = Employee()
 mana = Manager()
