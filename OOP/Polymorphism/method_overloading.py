@@ -7,7 +7,7 @@ class Calculator:
 
 #python does not support traditional method overloading based on different arguments
     def add(self, a, b=0, c=0):
-        return a+b+c
+        return a + b + c
 
 calc = Calculator()
 
